@@ -1,0 +1,343 @@
+const STORAGE_KEYS = {
+  scriptMode: "chinise-cafe-textbook:scriptMode",
+  difficulty: "chinise-cafe-textbook:difficulty",
+  lastLesson: "chinise-cafe-textbook:lastLesson",
+};
+
+const state = {
+  lessons: [],
+  scriptMode: localStorage.getItem(STORAGE_KEYS.scriptMode) || "simplified",
+  difficulty: localStorage.getItem(STORAGE_KEYS.difficulty) || "beginner",
+  search: "",
+  converter: null,
+  converterFailed: false,
+  revealed: new Set(),
+};
+
+const app = document.querySelector("#app");
+const notice = document.querySelector("#converterNotice");
+
+function escapeHtml(value) {
+  return String(value)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#039;");
+}
+
+function convertChinese(text) {
+  if (state.scriptMode !== "traditional") return text;
+  if (!state.converter) return text;
+  try {
+    return state.converter(text);
+  } catch {
+    state.converterFailed = true;
+    updateNotice();
+    return text;
+  }
+}
+
+function updateNotice() {
+  notice.hidden = !(state.scriptMode === "traditional" && state.converterFailed);
+}
+
+function syncControls() {
+  document.querySelectorAll("[data-script-mode]").forEach((button) => {
+    button.setAttribute("aria-pressed", String(button.dataset.scriptMode === state.scriptMode));
+  });
+  document.querySelectorAll("[data-difficulty]").forEach((button) => {
+    button.setAttribute("aria-pressed", String(button.dataset.difficulty === state.difficulty));
+  });
+  updateNotice();
+}
+
+async function loadConverter() {
+  try {
+    const module = await import(
+      "https://cdn.jsdelivr.net/npm/opencc-js@1.4.2/dist/esm/full.js"
+    );
+    const OpenCC = module.default || module;
+    state.converter = OpenCC.Converter({ from: "cn", to: "tw" });
+    state.converterFailed = false;
+  } catch {
+    state.converter = null;
+    state.converterFailed = true;
+  }
+  syncControls();
+  render();
+}
+
+function currentRoute() {
+  const hash = window.location.hash || "#/";
+  const match = hash.match(/^#\/lesson\/(\d{3})$/);
+  if (match) return { name: "lesson", id: match[1] };
+  return { name: "list" };
+}
+
+function lessonById(id) {
+  return state.lessons.find((lesson) => lesson.id === id);
+}
+
+function difficultyNote() {
+  if (state.difficulty === "beginner") {
+    return "初級: 中国語・ピンイン・日本語訳・単語をすべて表示します。";
+  }
+  if (state.difficulty === "intermediate") {
+    return "中級: 日本語訳は隠れています。発話をタップすると表示されます。";
+  }
+  return "上級: 中国語だけを表示します。発話をタップするとピンインと日本語訳が表示されます。";
+}
+
+function renderList() {
+  const query = state.search.trim().toLowerCase();
+  const lastLessonId = localStorage.getItem(STORAGE_KEYS.lastLesson);
+  const lastLesson = lastLessonId ? lessonById(lastLessonId) : null;
+  const filtered = state.lessons.filter((lesson) => {
+    if (!query) return true;
+    const haystack = [
+      lesson.id,
+      lesson.title,
+      convertChinese(lesson.title),
+      ...lesson.vocabulary.map((item) => item.zh),
+    ]
+      .join(" ")
+      .toLowerCase();
+    return haystack.includes(query);
+  });
+
+  app.innerHTML = `
+    <section class="hero">
+      <div class="hero-card">
+        <p class="eyebrow">Chinese cafe textbook</p>
+        <h1>カフェで話す中国語、100本。</h1>
+        <p>日常会話から旅行・仕事・健康まで、中国語・ピンイン・日本語訳の順で読める会話テキストです。簡体字と繁体字、初級・中級・上級を切り替えて練習できます。</p>
+      </div>
+      <aside class="resume-card">
+        <p class="eyebrow">Continue</p>
+        ${
+          lastLesson
+            ? `<h2>${escapeHtml(lastLesson.id)} ${escapeHtml(convertChinese(lastLesson.title))}</h2>
+               <p>前回読んだレッスンから続けられます。</p>
+               <a href="#/lesson/${escapeHtml(lastLesson.id)}">続きを読む</a>`
+            : `<h2>まずは001から</h2>
+               <p>減肥の会話から始めましょう。</p>
+               <a href="#/lesson/001">001を開く</a>`
+        }
+      </aside>
+    </section>
+
+    <div class="toolbar">
+      <h2>レッスン一覧</h2>
+      <label class="search">
+        <span class="sr-only">レッスンを検索</span>
+        <input id="searchInput" type="search" placeholder="番号・タイトルで検索" value="${escapeHtml(state.search)}">
+      </label>
+    </div>
+
+    ${
+      filtered.length
+        ? `<section class="lesson-grid" aria-label="レッスン一覧">
+            ${filtered
+              .map(
+                (lesson) => `
+                  <a class="lesson-card" href="#/lesson/${escapeHtml(lesson.id)}">
+                    <span class="lesson-number">${escapeHtml(lesson.id)}</span>
+                    <strong>${escapeHtml(convertChinese(lesson.title))}</strong>
+                    <span>会話14発話・単語8件</span>
+                  </a>
+                `,
+              )
+              .join("")}
+          </section>`
+        : `<p class="empty">一致するレッスンがありません。</p>`
+    }
+  `;
+
+  const searchInput = document.querySelector("#searchInput");
+  searchInput.addEventListener("input", (event) => {
+    state.search = event.target.value;
+    const cursor = event.target.selectionStart;
+    renderList();
+    const nextInput = document.querySelector("#searchInput");
+    nextInput.focus();
+    nextInput.setSelectionRange(cursor, cursor);
+  });
+}
+
+function utteranceHtml(lesson, item, index) {
+  const key = `${lesson.id}:${index}`;
+  const revealed = state.revealed.has(key);
+  const showPinyin = state.difficulty !== "advanced" || revealed;
+  const showJapanese = state.difficulty === "beginner" || revealed;
+  const toggleable = state.difficulty !== "beginner";
+  const hint =
+    toggleable && !revealed
+      ? `<span class="reveal-hint">タップで${state.difficulty === "advanced" ? "ピンインと日本語訳" : "日本語訳"}を表示</span>`
+      : "";
+
+  return `
+    <button
+      type="button"
+      class="utterance ${toggleable ? "is-toggleable" : ""}"
+      data-speaker="${escapeHtml(item.speaker)}"
+      data-utterance-key="${escapeHtml(key)}"
+      aria-expanded="${toggleable ? String(revealed) : "true"}"
+      ${toggleable ? "" : "disabled"}
+    >
+      <span class="speaker-row">
+        <span class="speaker" aria-hidden="true">${escapeHtml(item.speaker)}</span>
+        <span>
+          <span class="zh" lang="zh">${escapeHtml(item.speaker)}：${escapeHtml(convertChinese(item.zh))}</span>
+          ${showPinyin ? `<span class="pinyin">${escapeHtml(item.pinyin)}</span>` : ""}
+          ${showJapanese ? `<span class="ja">${escapeHtml(item.ja)}</span>` : ""}
+          ${hint}
+        </span>
+      </span>
+    </button>
+  `;
+}
+
+function vocabularyHtml(lesson) {
+  const cards = lesson.vocabulary
+    .map(
+      (item) => `
+        <article class="vocab-card">
+          <strong lang="zh">${escapeHtml(convertChinese(item.zh))}</strong>
+          <span class="pinyin">${escapeHtml(item.pinyin)}</span>
+          <span class="ja">${escapeHtml(item.ja)}</span>
+        </article>
+      `,
+    )
+    .join("");
+
+  if (state.difficulty === "advanced") {
+    return `
+      <details class="vocabulary-details">
+        <summary>単語を表示する</summary>
+        <div class="vocabulary-grid">${cards}</div>
+      </details>
+    `;
+  }
+
+  return `<div class="vocabulary-grid">${cards}</div>`;
+}
+
+function renderLesson(id) {
+  const lesson = lessonById(id);
+  if (!lesson) {
+    app.innerHTML = `
+      <p class="error">レッスンが見つかりませんでした。</p>
+      <p><a class="back-link" href="#/">一覧へ戻る</a></p>
+    `;
+    return;
+  }
+
+  localStorage.setItem(STORAGE_KEYS.lastLesson, lesson.id);
+  const index = state.lessons.findIndex((item) => item.id === lesson.id);
+  const previous = state.lessons[index - 1];
+  const next = state.lessons[index + 1];
+
+  app.innerHTML = `
+    <div class="detail-top">
+      <a class="back-link" href="#/">← 一覧へ</a>
+      <span class="lesson-number">${escapeHtml(lesson.id)} / 100</span>
+    </div>
+
+    <article class="detail-card">
+      <p class="eyebrow">Lesson ${escapeHtml(lesson.id)}</p>
+      <h1 class="detail-title" lang="zh">${escapeHtml(convertChinese(lesson.title))}</h1>
+      <p class="mode-note">${escapeHtml(difficultyNote())}</p>
+
+      <h2 class="section-title">会話文</h2>
+      <section class="dialogue" aria-label="会話文">
+        ${lesson.dialogue.map((item, itemIndex) => utteranceHtml(lesson, item, itemIndex)).join("")}
+      </section>
+
+      <h2 class="section-title">単語</h2>
+      ${vocabularyHtml(lesson)}
+    </article>
+
+    <nav class="detail-nav" aria-label="レッスン移動">
+      ${
+        previous
+          ? `<a class="nav-link" href="#/lesson/${escapeHtml(previous.id)}">← ${escapeHtml(previous.id)} ${escapeHtml(convertChinese(previous.title))}</a>`
+          : `<span class="nav-link" aria-disabled="true">← 前のレッスンなし</span>`
+      }
+      ${
+        next
+          ? `<a class="nav-link" href="#/lesson/${escapeHtml(next.id)}">${escapeHtml(next.id)} ${escapeHtml(convertChinese(next.title))} →</a>`
+          : `<span class="nav-link" aria-disabled="true">次のレッスンなし →</span>`
+      }
+    </nav>
+  `;
+
+  document.querySelectorAll("[data-utterance-key]").forEach((button) => {
+    button.addEventListener("click", () => {
+      if (state.difficulty === "beginner") return;
+      const key = button.dataset.utteranceKey;
+      if (state.revealed.has(key)) {
+        state.revealed.delete(key);
+      } else {
+        state.revealed.add(key);
+      }
+      renderLesson(id);
+    });
+  });
+}
+
+function render() {
+  syncControls();
+  if (!state.lessons.length) {
+    app.innerHTML = `<p class="loading">読み込み中…</p>`;
+    return;
+  }
+  const route = currentRoute();
+  if (route.name === "lesson") {
+    renderLesson(route.id);
+  } else {
+    renderList();
+  }
+}
+
+document.querySelectorAll("[data-script-mode]").forEach((button) => {
+  button.addEventListener("click", () => {
+    state.scriptMode = button.dataset.scriptMode;
+    localStorage.setItem(STORAGE_KEYS.scriptMode, state.scriptMode);
+    render();
+  });
+});
+
+document.querySelectorAll("[data-difficulty]").forEach((button) => {
+  button.addEventListener("click", () => {
+    state.difficulty = button.dataset.difficulty;
+    localStorage.setItem(STORAGE_KEYS.difficulty, state.difficulty);
+    state.revealed.clear();
+    render();
+  });
+});
+
+window.addEventListener("hashchange", () => {
+  state.revealed.clear();
+  render();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
+
+async function init() {
+  syncControls();
+  loadConverter();
+  try {
+    const response = await fetch("data/lessons.json");
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const data = await response.json();
+    state.lessons = data.lessons || [];
+    render();
+  } catch (error) {
+    app.innerHTML = `
+      <p class="error">レッスンデータを読み込めませんでした。data/lessons.json が生成されているか確認してください。</p>
+    `;
+    console.error(error);
+  }
+}
+
+init();

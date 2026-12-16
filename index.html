@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>中国カフェ会話テキスト</title>
+  <meta name="description" content="中国カフェで使う中国語会話テキスト100本。簡体字・繁体字と難易度を切り替えられます。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#/">
+        <span class="brand-mark">茶</span>
+        <span>
+          <strong>中国カフェ会話テキスト</strong>
+          <small>100 lessons</small>
+        </span>
+      </a>
+      <div class="controls" aria-label="表示設定">
+        <div class="segmented" role="group" aria-label="文字">
+          <button type="button" data-script-mode="simplified">简体字</button>
+          <button type="button" data-script-mode="traditional">繁體字</button>
+        </div>
+        <div class="segmented" role="group" aria-label="難易度">
+          <button type="button" data-difficulty="beginner">初級</button>
+          <button type="button" data-difficulty="intermediate">中級</button>
+          <button type="button" data-difficulty="advanced">上級</button>
+        </div>
+      </div>
+    </div>
+    <p id="converterNotice" class="notice" hidden>繁体字変換を読み込めなかったため、簡体字で表示しています。</p>
+  </header>
+
+  <main id="app" class="app" aria-live="polite">
+    <p class="loading">読み込み中…</p>
+  </main>
+
+  <footer class="site-footer">
+    <p>元データはMarkdownレッスンです。表示設定はこのブラウザに保存されます。</p>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

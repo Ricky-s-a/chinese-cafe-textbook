@@ -4,6 +4,31 @@
 
 設計メモ: [docs/design.md](docs/design.md)
 
+## Webページ
+
+GitHub Pagesを有効化すると、次のURLで読めます。
+
+https://ricky-s-a.github.io/chinise-cafe-textbook/
+
+有効化手順: GitHubのリポジトリで **Settings -> Pages -> Build and deployment -> Source: Deploy from a branch -> Branch: main -> /(root)** を選んで保存します。
+
+Webページでは次を切り替えられます。
+
+- 簡体字 / 繁体字
+- 初級: 中国語・ピンイン・日本語訳・単語を表示
+- 中級: 日本語訳を隠し、発話をタップすると表示
+- 上級: 中国語だけを表示し、発話をタップするとピンインと日本語訳を表示
+
+## データ生成
+
+レッスンMarkdownを編集したら、次を実行して `data/lessons.json` を再生成します。
+
+```bash
+python3 scripts/build_lessons_json.py
+```
+
+スクリプトは、100レッスン、番号001〜100、各14発話、各単語8件、READMEのレッスンリンク100件を検証します。
+
 ## レッスン一覧
 
 - [001 減肥](lessons/001-%E6%B8%9B%E8%82%A5.md)
