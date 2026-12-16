@@ -387,7 +387,7 @@ async function init() {
   syncControls();
   loadConverter();
   try {
-    const response = await fetch("data/lessons.json?v=20261217-0017", { cache: "no-cache" });
+    const response = await fetch("data/lessons.json?v=20261217-0019", { cache: "no-cache" });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
     state.lessons = data.lessons || [];

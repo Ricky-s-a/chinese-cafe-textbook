@@ -602,3 +602,164 @@ h3 {
   clip: rect(0, 0, 0, 0);
   white-space: nowrap;
 }
+
+/* Dense reading layout: keep a whole lesson close to one phone screen. */
+.detail-top {
+  margin-bottom: 0.45rem;
+}
+
+.detail-card {
+  border-radius: 18px;
+  box-shadow: none;
+  padding: 0.75rem 0.85rem;
+}
+
+.detail-title {
+  display: inline-block;
+  margin: 0 0.55rem 0.15rem 0;
+  font-size: 1.45rem;
+  line-height: 1.25;
+  vertical-align: middle;
+}
+
+.detail-category {
+  display: inline-block;
+  margin: 0;
+  vertical-align: middle;
+}
+
+.mode-note {
+  font-size: 0.84rem;
+  line-height: 1.4;
+  margin: 0.25rem 0 0.45rem;
+}
+
+.section-title {
+  margin: 0.7rem 0 0.35rem;
+  font-size: 1rem;
+}
+
+.dialogue {
+  gap: 0;
+}
+
+.utterance {
+  border: 0;
+  border-bottom: 1px solid rgba(228, 213, 195, 0.72);
+  border-radius: 0;
+  background: transparent;
+  padding: 0.34rem 0;
+}
+
+.utterance:last-child {
+  border-bottom: 0;
+}
+
+.speaker-row {
+  display: block;
+}
+
+.speaker {
+  display: none;
+}
+
+.zh {
+  font-size: 1rem;
+  line-height: 1.38;
+}
+
+.pinyin {
+  font-size: 0.88rem;
+  line-height: 1.35;
+  margin-top: 0;
+}
+
+.ja {
+  font-size: 0.9rem;
+  line-height: 1.38;
+  margin-top: 0;
+}
+
+.reveal-hint {
+  font-size: 0.8rem;
+  margin-top: 0.12rem;
+}
+
+.vocabulary-grid {
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 0.35rem 0.8rem;
+}
+
+.vocab-card {
+  border: 0;
+  border-bottom: 1px solid rgba(228, 213, 195, 0.72);
+  border-radius: 0;
+  background: transparent;
+  padding: 0.32rem 0;
+}
+
+.vocab-card strong {
+  display: inline;
+  font-size: 1rem;
+  margin-right: 0.45rem;
+}
+
+.vocab-card .pinyin,
+.vocab-card .ja {
+  display: inline;
+  font-size: 0.88rem;
+  margin-right: 0.35rem;
+}
+
+.vocabulary-details {
+  border-radius: 14px;
+  padding: 0.55rem 0.7rem;
+}
+
+@media (max-width: 760px) {
+  .app {
+    padding: 0.55rem 0.55rem 1.4rem;
+  }
+
+  .header-inner {
+    gap: 0.45rem;
+    padding: 0.45rem 0.65rem;
+  }
+
+  .brand-mark {
+    width: 1.9rem;
+    height: 1.9rem;
+    font-size: 1rem;
+  }
+
+  .brand strong {
+    font-size: 0.98rem;
+    line-height: 1.25;
+  }
+
+  .brand small {
+    font-size: 0.68rem;
+    line-height: 1.25;
+  }
+
+  .controls {
+    gap: 0.4rem;
+  }
+
+  .segmented {
+    padding: 0.16rem;
+  }
+
+  .segmented button {
+    font-size: 0.86rem;
+    padding: 0.26rem 0.5rem;
+  }
+
+  .detail-card {
+    padding: 0.65rem 0.7rem;
+  }
+
+  .vocabulary-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
