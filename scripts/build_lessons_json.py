@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import json
+from collections import Counter
 import re
 import sys
 from pathlib import Path
@@ -18,6 +19,122 @@ TITLE_RE = re.compile(r"^#\s+(\d{3})\s+(.+?)\s*$")
 SPEAKER_RE = re.compile(r"^([AB])：(.+?)\s*$")
 VOCAB_RE = re.compile(r"^-\s+(.+?)（(.+?)）：(.+?)\s*$")
 README_LINK_RE = re.compile(r"\]\((lessons/[^)]+\.md)\)")
+
+CATEGORIES = (
+    "カフェ・食事",
+    "日常・暮らし",
+    "買い物",
+    "旅行・交通",
+    "仕事・勉強",
+    "健康・運動",
+    "趣味・娯楽",
+    "家族・人間関係",
+    "季節・イベント",
+)
+
+# Each lesson has exactly one primary category for browsing/filtering.
+LESSON_CATEGORIES = {
+    "001": "健康・運動",
+    "002": "カフェ・食事",
+    "003": "日常・暮らし",
+    "004": "日常・暮らし",
+    "005": "日常・暮らし",
+    "006": "買い物",
+    "007": "旅行・交通",
+    "008": "旅行・交通",
+    "009": "趣味・娯楽",
+    "010": "カフェ・食事",
+    "011": "健康・運動",
+    "012": "仕事・勉強",
+    "013": "仕事・勉強",
+    "014": "旅行・交通",
+    "015": "旅行・交通",
+    "016": "健康・運動",
+    "017": "日常・暮らし",
+    "018": "家族・人間関係",
+    "019": "季節・イベント",
+    "020": "日常・暮らし",
+    "021": "趣味・娯楽",
+    "022": "趣味・娯楽",
+    "023": "趣味・娯楽",
+    "024": "趣味・娯楽",
+    "025": "買い物",
+    "026": "カフェ・食事",
+    "027": "カフェ・食事",
+    "028": "カフェ・食事",
+    "029": "カフェ・食事",
+    "030": "カフェ・食事",
+    "031": "カフェ・食事",
+    "032": "カフェ・食事",
+    "033": "カフェ・食事",
+    "034": "買い物",
+    "035": "カフェ・食事",
+    "036": "日常・暮らし",
+    "037": "日常・暮らし",
+    "038": "日常・暮らし",
+    "039": "家族・人間関係",
+    "040": "日常・暮らし",
+    "041": "日常・暮らし",
+    "042": "日常・暮らし",
+    "043": "日常・暮らし",
+    "044": "日常・暮らし",
+    "045": "日常・暮らし",
+    "046": "日常・暮らし",
+    "047": "日常・暮らし",
+    "048": "買い物",
+    "049": "買い物",
+    "050": "買い物",
+    "051": "仕事・勉強",
+    "052": "仕事・勉強",
+    "053": "仕事・勉強",
+    "054": "仕事・勉強",
+    "055": "仕事・勉強",
+    "056": "仕事・勉強",
+    "057": "仕事・勉強",
+    "058": "仕事・勉強",
+    "059": "仕事・勉強",
+    "060": "仕事・勉強",
+    "061": "仕事・勉強",
+    "062": "仕事・勉強",
+    "063": "仕事・勉強",
+    "064": "買い物",
+    "065": "日常・暮らし",
+    "066": "日常・暮らし",
+    "067": "趣味・娯楽",
+    "068": "趣味・娯楽",
+    "069": "健康・運動",
+    "070": "健康・運動",
+    "071": "健康・運動",
+    "072": "健康・運動",
+    "073": "趣味・娯楽",
+    "074": "趣味・娯楽",
+    "075": "趣味・娯楽",
+    "076": "趣味・娯楽",
+    "077": "趣味・娯楽",
+    "078": "趣味・娯楽",
+    "079": "趣味・娯楽",
+    "080": "趣味・娯楽",
+    "081": "趣味・娯楽",
+    "082": "旅行・交通",
+    "083": "旅行・交通",
+    "084": "旅行・交通",
+    "085": "趣味・娯楽",
+    "086": "季節・イベント",
+    "087": "季節・イベント",
+    "088": "季節・イベント",
+    "089": "季節・イベント",
+    "090": "季節・イベント",
+    "091": "季節・イベント",
+    "092": "日常・暮らし",
+    "093": "日常・暮らし",
+    "094": "日常・暮らし",
+    "095": "家族・人間関係",
+    "096": "家族・人間関係",
+    "097": "家族・人間関係",
+    "098": "家族・人間関係",
+    "099": "家族・人間関係",
+    "100": "日常・暮らし",
+}
 
 
 class ValidationError(Exception):
@@ -91,9 +208,16 @@ def parse_lesson(path: Path) -> dict:
     if len(vocabulary) != 8:
         raise ValidationError(f"{path.name}: expected 8 vocabulary items, got {len(vocabulary)}")
 
+    category = LESSON_CATEGORIES.get(lesson_id)
+    if not category:
+        raise ValidationError(f"{path.name}: category is not assigned")
+    if category not in CATEGORIES:
+        raise ValidationError(f"{path.name}: unknown category {category!r}")
+
     return {
         "id": lesson_id,
         "title": title.strip(),
+        "category": category,
         "dialogue": dialogue,
         "vocabulary": vocabulary,
     }
@@ -110,6 +234,21 @@ def main() -> int:
     if ids != expected_ids:
         raise ValidationError(f"lesson ids are not 001-100 in order: {ids}")
 
+    mapped_ids = sorted(LESSON_CATEGORIES)
+    if mapped_ids != expected_ids:
+        raise ValidationError(
+            f"category mapping ids are not 001-100: {mapped_ids}"
+        )
+    unknown_categories = sorted(set(LESSON_CATEGORIES.values()) - set(CATEGORIES))
+    if unknown_categories:
+        raise ValidationError(f"unknown categories in mapping: {unknown_categories}")
+    category_counts = Counter(lesson["category"] for lesson in lessons)
+    if sum(category_counts.values()) != len(lessons):
+        raise ValidationError("category counts do not add up to lesson count")
+    missing_categories = [category for category in CATEGORIES if category_counts[category] == 0]
+    if missing_categories:
+        raise ValidationError(f"categories with no lessons: {missing_categories}")
+
     readme_text = README.read_text(encoding="utf-8")
     readme_links = [unquote(link) for link in README_LINK_RE.findall(readme_text)]
     if len(readme_links) != 100:
@@ -120,13 +259,28 @@ def main() -> int:
 
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(
-        json.dumps({"lessons": lessons}, ensure_ascii=False, indent=2) + "\n",
+        json.dumps(
+            {
+                "categories": [
+                    {"name": category, "count": category_counts[category]}
+                    for category in CATEGORIES
+                ],
+                "lessons": lessons,
+            },
+            ensure_ascii=False,
+            indent=2,
+        )
+        + "\n",
         encoding="utf-8",
     )
     print(f"Wrote {OUTPUT.relative_to(ROOT)}: {len(lessons)} lessons")
     print(
         "Validated: ids 001-100, 14 dialogue utterances each, "
-        "8 vocabulary items each, README links 100"
+        "8 vocabulary items each, README links 100, one known category each"
+    )
+    print(
+        "Categories: "
+        + ", ".join(f"{category} {category_counts[category]}" for category in CATEGORIES)
     )
     return 0
 

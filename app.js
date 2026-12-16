@@ -2,10 +2,13 @@ const STORAGE_KEYS = {
   scriptMode: "chinise-cafe-textbook:scriptMode",
   difficulty: "chinise-cafe-textbook:difficulty",
   lastLesson: "chinise-cafe-textbook:lastLesson",
+  category: "chinise-cafe-textbook:category",
 };
 
 const state = {
   lessons: [],
+  categories: [],
+  category: localStorage.getItem(STORAGE_KEYS.category) || "all",
   scriptMode: localStorage.getItem(STORAGE_KEYS.scriptMode) || "simplified",
   difficulty: localStorage.getItem(STORAGE_KEYS.difficulty) || "beginner",
   search: "",
@@ -79,6 +82,48 @@ function lessonById(id) {
   return state.lessons.find((lesson) => lesson.id === id);
 }
 
+function categoryOptions() {
+  const counts = new Map();
+  state.lessons.forEach((lesson) => {
+    if (lesson.category) counts.set(lesson.category, (counts.get(lesson.category) || 0) + 1);
+  });
+  const ordered = state.categories.length
+    ? state.categories.map((category) => category.name).filter((name) => counts.has(name))
+    : [...counts.keys()];
+  const extras = [...counts.keys()].filter((name) => !ordered.includes(name));
+  return [...ordered, ...extras].map((name) => ({ name, count: counts.get(name) }));
+}
+
+function categoryFilterHtml() {
+  const options = [
+    { value: "all", label: "すべて", count: state.lessons.length },
+    ...categoryOptions().map((category) => ({
+      value: category.name,
+      label: category.name,
+      count: category.count,
+    })),
+  ];
+  return `
+    <div class="category-filter" role="group" aria-label="カテゴリーで絞り込む">
+      ${options
+        .map(
+          (option) => `
+            <button
+              type="button"
+              class="category-chip"
+              data-category="${escapeHtml(option.value)}"
+              aria-pressed="${String(state.category === option.value)}"
+            >
+              <span>${escapeHtml(option.label)}</span>
+              <span class="category-count">${escapeHtml(option.count)}</span>
+            </button>
+          `,
+        )
+        .join("")}
+    </div>
+  `;
+}
+
 function difficultyNote() {
   if (state.difficulty === "beginner") {
     return "初級: 中国語・ピンイン・日本語訳・単語をすべて表示します。";
@@ -94,10 +139,12 @@ function renderList() {
   const lastLessonId = localStorage.getItem(STORAGE_KEYS.lastLesson);
   const lastLesson = lastLessonId ? lessonById(lastLessonId) : null;
   const filtered = state.lessons.filter((lesson) => {
+    if (state.category !== "all" && lesson.category !== state.category) return false;
     if (!query) return true;
     const haystack = [
       lesson.id,
       lesson.title,
+      lesson.category || "",
       convertChinese(lesson.title),
       ...lesson.vocabulary.map((item) => item.zh),
     ]
@@ -135,6 +182,9 @@ function renderList() {
       </label>
     </div>
 
+    ${categoryFilterHtml()}
+    <p class="result-count">${escapeHtml(filtered.length)}件のレッスン</p>
+
     ${
       filtered.length
         ? `<section class="lesson-grid" aria-label="レッスン一覧">
@@ -142,9 +192,12 @@ function renderList() {
               .map(
                 (lesson) => `
                   <a class="lesson-card" href="#/lesson/${escapeHtml(lesson.id)}">
-                    <span class="lesson-number">${escapeHtml(lesson.id)}</span>
+                    <span class="lesson-card-meta">
+                      <span class="lesson-number">${escapeHtml(lesson.id)}</span>
+                      <span class="category-badge">${escapeHtml(lesson.category || "未分類")}</span>
+                    </span>
                     <strong>${escapeHtml(convertChinese(lesson.title))}</strong>
-                    <span>会話14発話・単語8件</span>
+                    <span class="lesson-card-note">会話14発話・単語8件</span>
                   </a>
                 `,
               )
@@ -153,6 +206,14 @@ function renderList() {
         : `<p class="empty">一致するレッスンがありません。</p>`
     }
   `;
+
+  document.querySelectorAll("[data-category]").forEach((button) => {
+    button.addEventListener("click", () => {
+      state.category = button.dataset.category;
+      localStorage.setItem(STORAGE_KEYS.category, state.category);
+      renderList();
+    });
+  });
 
   const searchInput = document.querySelector("#searchInput");
   searchInput.addEventListener("input", (event) => {
@@ -247,6 +308,7 @@ function renderLesson(id) {
     <article class="detail-card">
       <p class="eyebrow">Lesson ${escapeHtml(lesson.id)}</p>
       <h1 class="detail-title" lang="zh">${escapeHtml(convertChinese(lesson.title))}</h1>
+      <p class="detail-category"><span class="category-badge">${escapeHtml(lesson.category || "未分類")}</span></p>
       <p class="mode-note">${escapeHtml(difficultyNote())}</p>
 
       <h2 class="section-title">会話文</h2>
@@ -331,6 +393,14 @@ async function init() {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
     state.lessons = data.lessons || [];
+    state.categories = data.categories || [];
+    if (
+      state.category !== "all" &&
+      !state.lessons.some((lesson) => lesson.category === state.category)
+    ) {
+      state.category = "all";
+      localStorage.setItem(STORAGE_KEYS.category, state.category);
+    }
     render();
   } catch (error) {
     app.innerHTML = `
