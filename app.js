@@ -1,8 +1,8 @@
 const STORAGE_KEYS = {
-  scriptMode: "chinise-cafe-textbook:scriptMode",
-  difficulty: "chinise-cafe-textbook:difficulty",
-  lastLesson: "chinise-cafe-textbook:lastLesson",
-  category: "chinise-cafe-textbook:category",
+  scriptMode: "chinese-cafe-textbook:scriptMode",
+  difficulty: "chinese-cafe-textbook:difficulty",
+  lastLesson: "chinese-cafe-textbook:lastLesson",
+  category: "chinese-cafe-textbook:category",
 };
 
 const state = {
@@ -487,7 +487,7 @@ async function init() {
   syncControls();
   loadConverter();
   try {
-    const response = await fetch("data/lessons.json?v=20261217-0832", { cache: "no-cache" });
+    const response = await fetch("data/lessons.json?v=20261217-0857", { cache: "no-cache" });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
     state.lessons = data.lessons || [];

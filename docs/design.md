@@ -1,4 +1,4 @@
-# chinise-cafe-textbook 設計メモ
+# chinese-cafe-textbook 設計メモ
 
 ## 目的
 

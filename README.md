@@ -1,4 +1,4 @@
-# chinise-cafe-textbook
+# chinese-cafe-textbook
 
 中国カフェで使うための例文格納用のリポジトリです。
 
@@ -8,7 +8,7 @@
 
 GitHub Pagesを有効化すると、次のURLで読めます。
 
-https://ricky-s-a.github.io/chinise-cafe-textbook/
+https://ricky-s-a.github.io/chinese-cafe-textbook/
 
 有効化手順: GitHubのリポジトリで **Settings -> Pages -> Build and deployment -> Source: Deploy from a branch -> Branch: main -> /(root)** を選んで保存します。
 
