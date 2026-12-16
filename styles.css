@@ -921,3 +921,15 @@ h3 {
   color: var(--muted);
   margin: 0.25rem 0;
 }
+
+/* Keep utterance cards neutral; only A/B markers carry color. */
+.utterance,
+.utterance[data-speaker="B"] {
+  border-color: var(--line);
+  background: var(--surface-strong);
+}
+
+.utterance:last-child,
+.utterance[data-speaker="B"]:last-child {
+  border-bottom-color: var(--line);
+}
