@@ -104,23 +104,20 @@ function categoryFilterHtml() {
     })),
   ];
   return `
-    <div class="category-filter" role="group" aria-label="カテゴリーで絞り込む">
-      ${options
-        .map(
-          (option) => `
-            <button
-              type="button"
-              class="category-chip"
-              data-category="${escapeHtml(option.value)}"
-              aria-pressed="${String(state.category === option.value)}"
-            >
-              <span>${escapeHtml(option.label)}</span>
-              <span class="category-count">${escapeHtml(option.count)}</span>
-            </button>
-          `,
-        )
-        .join("")}
-    </div>
+    <label class="category-select">
+      <span class="sr-only">カテゴリーで絞り込む</span>
+      <select id="categorySelect" aria-label="カテゴリーで絞り込む">
+        ${options
+          .map(
+            (option) => `
+              <option value="${escapeHtml(option.value)}" ${state.category === option.value ? "selected" : ""}>
+                ${escapeHtml(option.label)}（${escapeHtml(option.count)}）
+              </option>
+            `,
+          )
+          .join("")}
+      </select>
+    </label>
   `;
 }
 
@@ -176,13 +173,15 @@ function renderList() {
 
     <div class="toolbar">
       <h2>レッスン一覧</h2>
-      <label class="search">
-        <span class="sr-only">レッスンを検索</span>
-        <input id="searchInput" type="search" placeholder="番号・タイトルで検索" value="${escapeHtml(state.search)}">
-      </label>
+      <div class="search-controls">
+        ${categoryFilterHtml()}
+        <label class="search">
+          <span class="sr-only">レッスンを検索</span>
+          <input id="searchInput" type="search" placeholder="番号・タイトルで検索" value="${escapeHtml(state.search)}">
+        </label>
+      </div>
     </div>
 
-    ${categoryFilterHtml()}
     <p class="result-count">${escapeHtml(filtered.length)}件のレッスン</p>
 
     ${
@@ -207,12 +206,11 @@ function renderList() {
     }
   `;
 
-  document.querySelectorAll("[data-category]").forEach((button) => {
-    button.addEventListener("click", () => {
-      state.category = button.dataset.category;
-      localStorage.setItem(STORAGE_KEYS.category, state.category);
-      renderList();
-    });
+  const categorySelect = document.querySelector("#categorySelect");
+  categorySelect.addEventListener("change", (event) => {
+    state.category = event.target.value;
+    localStorage.setItem(STORAGE_KEYS.category, state.category);
+    renderList();
   });
 
   const searchInput = document.querySelector("#searchInput");
