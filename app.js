@@ -15,6 +15,7 @@ const state = {
   converter: null,
   converterFailed: false,
   revealed: new Set(),
+  selectedVocab: null,
 };
 
 const app = document.querySelector("#app");
@@ -257,29 +258,109 @@ function utteranceHtml(lesson, item, index) {
   `;
 }
 
-function vocabularyHtml(lesson) {
-  const cards = lesson.vocabulary
-    .map(
-      (item) => `
-        <article class="vocab-card">
+function vocabExamples(lesson, item) {
+  const inLesson = lesson.dialogue
+    .filter((utterance) => utterance.zh.includes(item.zh))
+    .map((utterance) => ({ lesson, utterance }));
+  if (inLesson.length) return inLesson.slice(0, 2);
+
+  const elsewhere = [];
+  for (const otherLesson of state.lessons) {
+    if (otherLesson.id === lesson.id) continue;
+    for (const utterance of otherLesson.dialogue) {
+      if (utterance.zh.includes(item.zh)) {
+        elsewhere.push({ lesson: otherLesson, utterance });
+        if (elsewhere.length >= 2) return elsewhere;
+      }
+    }
+  }
+  return elsewhere;
+}
+
+function highlightedChinese(text, word) {
+  const convertedText = convertChinese(text);
+  const convertedWord = convertChinese(word);
+  const escapedText = escapeHtml(convertedText);
+  const escapedWord = escapeHtml(convertedWord);
+  if (!escapedWord || !escapedText.includes(escapedWord)) return escapedText;
+  return escapedText.replaceAll(escapedWord, `<mark>${escapedWord}</mark>`);
+}
+
+function vocabDetailHtml(lesson) {
+  const selected = state.selectedVocab;
+  if (!selected || selected.lessonId !== lesson.id) return "";
+  const item = lesson.vocabulary[selected.index];
+  if (!item) return "";
+  const examples = vocabExamples(lesson, item);
+
+  return `
+    <section class="vocab-detail" aria-label="単語の詳細">
+      <div class="vocab-detail-head">
+        <div>
           <strong lang="zh">${escapeHtml(convertChinese(item.zh))}</strong>
           <span class="pinyin">${escapeHtml(item.pinyin)}</span>
           <span class="ja">${escapeHtml(item.ja)}</span>
-        </article>
-      `,
-    )
+        </div>
+        <button type="button" class="vocab-close" data-vocab-close aria-label="単語の詳細を閉じる">閉じる</button>
+      </div>
+      <p class="vocab-detail-meta">${escapeHtml(lesson.id)} ${escapeHtml(convertChinese(lesson.title))}・${escapeHtml(lesson.category || "未分類")}</p>
+      <h3>例文</h3>
+      ${
+        examples.length
+          ? examples
+              .map(
+                ({ lesson: exampleLesson, utterance }) => `
+                  <article class="vocab-example">
+                    <p class="zh" lang="zh">${escapeHtml(utterance.speaker)}：${highlightedChinese(utterance.zh, item.zh)}</p>
+                    <p class="pinyin">${escapeHtml(utterance.pinyin)}</p>
+                    <p class="ja">${escapeHtml(utterance.ja)}</p>
+                    ${
+                      exampleLesson.id === lesson.id
+                        ? ""
+                        : `<a href="#/lesson/${escapeHtml(exampleLesson.id)}">${escapeHtml(exampleLesson.id)} ${escapeHtml(convertChinese(exampleLesson.title))}で見る</a>`
+                    }
+                  </article>
+                `,
+              )
+              .join("")
+          : `<p class="vocab-no-example">この単語を使った例文は、まだ会話文の中にありません。</p>`
+      }
+    </section>
+  `;
+}
+
+function vocabularyHtml(lesson) {
+  const cards = lesson.vocabulary
+    .map((item, index) => {
+      const selected =
+        state.selectedVocab?.lessonId === lesson.id && state.selectedVocab?.index === index;
+      return `
+        <button
+          type="button"
+          class="vocab-card ${selected ? "is-selected" : ""}"
+          data-vocab-index="${index}"
+          aria-expanded="${String(selected)}"
+        >
+          <strong lang="zh">${escapeHtml(convertChinese(item.zh))}</strong>
+          <span class="pinyin">${escapeHtml(item.pinyin)}</span>
+          <span class="ja">${escapeHtml(item.ja)}</span>
+        </button>
+      `;
+    })
     .join("");
+  const detail = vocabDetailHtml(lesson);
 
   if (state.difficulty === "advanced") {
     return `
-      <details class="vocabulary-details">
+      <details class="vocabulary-details" ${detail ? "open" : ""}>
         <summary>単語を表示する</summary>
         <div class="vocabulary-grid">${cards}</div>
+        ${detail}
       </details>
     `;
   }
 
-  return `<div class="vocabulary-grid">${cards}</div>`;
+  return `<div class="vocabulary-grid">${cards}</div>${detail}`;
 }
 
 function renderLesson(id) {
@@ -332,6 +413,24 @@ function renderLesson(id) {
     </nav>
   `;
 
+  document.querySelectorAll("[data-vocab-index]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const index = Number(button.dataset.vocabIndex);
+      const alreadySelected =
+        state.selectedVocab?.lessonId === lesson.id && state.selectedVocab?.index === index;
+      state.selectedVocab = alreadySelected ? null : { lessonId: lesson.id, index };
+      renderLesson(id);
+      if (!alreadySelected) {
+        document.querySelector(".vocab-detail")?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+      }
+    });
+  });
+
+  document.querySelector("[data-vocab-close]")?.addEventListener("click", () => {
+    state.selectedVocab = null;
+    renderLesson(id);
+  });
+
   document.querySelectorAll("[data-utterance-key]").forEach((button) => {
     button.addEventListener("click", () => {
       if (state.difficulty === "beginner") return;
@@ -379,6 +478,7 @@ document.querySelectorAll("[data-difficulty]").forEach((button) => {
 
 window.addEventListener("hashchange", () => {
   state.revealed.clear();
+  state.selectedVocab = null;
   render();
   window.scrollTo({ top: 0, behavior: "smooth" });
 });
@@ -387,7 +487,7 @@ async function init() {
   syncControls();
   loadConverter();
   try {
-    const response = await fetch("data/lessons.json?v=20261217-0825", { cache: "no-cache" });
+    const response = await fetch("data/lessons.json?v=20261217-0827", { cache: "no-cache" });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
     state.lessons = data.lessons || [];

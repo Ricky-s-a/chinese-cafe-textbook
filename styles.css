@@ -818,3 +818,106 @@ h3 {
 .vocabulary-details {
   background: rgba(255, 253, 248, 0.88);
 }
+
+.vocab-card {
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  text-align: left;
+}
+
+.vocab-card:hover,
+.vocab-card:focus-visible {
+  border-color: rgba(154, 75, 47, 0.55);
+  outline: none;
+}
+
+.vocab-card.is-selected {
+  border-color: var(--green);
+  background: var(--green-soft);
+  box-shadow: 0 6px 16px rgba(49, 92, 77, 0.16);
+}
+
+.vocab-detail {
+  margin-top: 0.55rem;
+  border: 1px solid rgba(49, 92, 77, 0.24);
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(220, 235, 226, 0.82), rgba(255, 253, 248, 0.98));
+  padding: 0.65rem 0.75rem;
+}
+
+.vocab-detail-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.7rem;
+}
+
+.vocab-detail-head strong {
+  display: inline;
+  font-size: 1.35rem;
+  margin-right: 0.5rem;
+}
+
+.vocab-detail-head .pinyin,
+.vocab-detail-head .ja {
+  display: inline;
+  margin-right: 0.45rem;
+}
+
+.vocab-close {
+  flex: 0 0 auto;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.82);
+  color: var(--accent-dark);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.84rem;
+  font-weight: 800;
+  padding: 0.28rem 0.65rem;
+}
+
+.vocab-detail-meta {
+  color: var(--muted);
+  font-size: 0.86rem;
+  margin: 0.2rem 0 0.45rem;
+}
+
+.vocab-detail h3 {
+  font-size: 0.98rem;
+  margin: 0.45rem 0 0.3rem;
+}
+
+.vocab-example {
+  border-top: 1px solid rgba(49, 92, 77, 0.16);
+  padding: 0.42rem 0;
+}
+
+.vocab-example p {
+  margin: 0;
+}
+
+.vocab-example .zh {
+  font-size: 1rem;
+}
+
+.vocab-example a {
+  color: var(--accent-dark);
+  display: inline-block;
+  font-size: 0.86rem;
+  font-weight: 800;
+  margin-top: 0.2rem;
+}
+
+.vocab-example mark {
+  border-radius: 0.25rem;
+  background: #ffe08a;
+  color: inherit;
+  padding: 0 0.12rem;
+}
+
+.vocab-no-example {
+  color: var(--muted);
+  margin: 0.25rem 0;
+}
