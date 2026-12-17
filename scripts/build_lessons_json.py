@@ -295,19 +295,24 @@ def update_asset_versions() -> dict[str, str]:
 
 def main() -> int:
     lesson_paths = sorted(LESSONS_DIR.glob("*.md"))
-    if len(lesson_paths) != 100:
-        raise ValidationError(f"expected 100 lesson files, got {len(lesson_paths)}")
+    if not lesson_paths:
+        raise ValidationError("no lesson files found")
 
     lessons = [parse_lesson(path) for path in lesson_paths]
     ids = [lesson["id"] for lesson in lessons]
-    expected_ids = [f"{number:03d}" for number in range(1, 101)]
+    # Lesson count is not fixed: ids must be contiguous from 001, so adding
+    # lesson 101 (or beyond) only needs the new file, its category entry in
+    # LESSON_CATEGORIES, and a README link.
+    expected_ids = [f"{number:03d}" for number in range(1, len(lesson_paths) + 1)]
     if ids != expected_ids:
-        raise ValidationError(f"lesson ids are not 001-100 in order: {ids}")
+        raise ValidationError(
+            f"lesson ids are not contiguous from 001 to {expected_ids[-1]}: {ids}"
+        )
 
     mapped_ids = sorted(LESSON_CATEGORIES)
     if mapped_ids != expected_ids:
         raise ValidationError(
-            f"category mapping ids are not 001-100: {mapped_ids}"
+            f"category mapping ids do not match lesson ids: {mapped_ids}"
         )
     unknown_categories = sorted(set(LESSON_CATEGORIES.values()) - set(CATEGORIES))
     if unknown_categories:
@@ -321,8 +326,10 @@ def main() -> int:
 
     readme_text = README.read_text(encoding="utf-8")
     readme_links = [unquote(link) for link in README_LINK_RE.findall(readme_text)]
-    if len(readme_links) != 100:
-        raise ValidationError(f"expected 100 README lesson links, got {len(readme_links)}")
+    if len(readme_links) != len(lesson_paths):
+        raise ValidationError(
+            f"expected {len(lesson_paths)} README lesson links, got {len(readme_links)}"
+        )
     expected_links = [f"lessons/{path.name}" for path in lesson_paths]
     if readme_links != expected_links:
         raise ValidationError("README lesson links do not match lesson files in order")
@@ -350,9 +357,9 @@ def main() -> int:
         + ", ".join(f"{asset}={version}" for asset, version in versions.items())
     )
     print(
-        "Validated: ids 001-100, 14 dialogue utterances each, "
+        f"Validated: ids 001-{ids[-1]}, 14 dialogue utterances each, "
         "8 vocabulary items each, all vocabulary in own dialogue, "
-        "README links 100, one known category each"
+        f"README links {len(readme_links)}, one known category each"
     )
     print(
         "Categories: "
