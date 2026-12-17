@@ -211,8 +211,12 @@ def parse_lesson(path: Path) -> dict:
 
     if len(dialogue) != 14:
         raise ValidationError(f"{path.name}: expected 14 dialogue utterances, got {len(dialogue)}")
-    if len(vocabulary) != 8:
-        raise ValidationError(f"{path.name}: expected 8 vocabulary items, got {len(vocabulary)}")
+    # Vocabulary count may vary by lesson; 1-20 is a sanity range that
+    # catches truncated or runaway lists without forcing exactly 8.
+    if not 1 <= len(vocabulary) <= 20:
+        raise ValidationError(
+            f"{path.name}: expected 1-20 vocabulary items, got {len(vocabulary)}"
+        )
 
     dialogue_text = "\n".join(item["zh"] for item in dialogue)
     missing_vocab = [item["zh"] for item in vocabulary if item["zh"] not in dialogue_text]
@@ -432,7 +436,7 @@ def main(check: bool = False) -> int:
     )
     print(
         f"Validated: ids 001-{ids[-1]}, 14 dialogue utterances each, "
-        "8 vocabulary items each, all vocabulary in own dialogue, "
+        "1-20 vocabulary items each, all vocabulary in own dialogue, "
         f"README links {len(readme_links)}, one known category each"
     )
     print(

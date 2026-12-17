@@ -5,7 +5,7 @@ const STORAGE_KEYS = {
   category: "chinese-cafe-textbook:category",
 };
 
-const DATA_VERSION = "ce24f431c93a";
+const DATA_VERSION = "c2f589042c06";
 
 // Traditional conversion exceptions. OpenCC sometimes picks the wrong
 // Traditional form for a Simplified character whose correct form depends on

@@ -176,6 +176,54 @@
           "pinyin": "shòu",
           "ja": "痩せている・痩せる",
           "hskLevel": 3
+        },
+        {
+          "zh": "最近",
+          "pinyin": "zuìjìn",
+          "ja": "最近",
+          "hskLevel": 3
+        },
+        {
+          "zh": "打算",
+          "pinyin": "dǎsuàn",
+          "ja": "〜するつもりだ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "加油",
+          "pinyin": "jiāyóu",
+          "ja": "頑張って",
+          "hskLevel": 4
+        },
+        {
+          "zh": "周末",
+          "pinyin": "zhōumò",
+          "ja": "週末",
+          "hskLevel": 3
+        },
+        {
+          "zh": "健身房",
+          "pinyin": "jiànshēnfáng",
+          "ja": "ジム",
+          "hskLevel": 4
+        },
+        {
+          "zh": "蔬菜",
+          "pinyin": "shūcài",
+          "ja": "野菜",
+          "hskLevel": 5
+        },
+        {
+          "zh": "饮料",
+          "pinyin": "yǐnliào",
+          "ja": "飲み物",
+          "hskLevel": 3
+        },
+        {
+          "zh": "称",
+          "pinyin": "chēng",
+          "ja": "量る",
+          "hskLevel": 5
         }
       ]
     },
@@ -317,6 +365,54 @@
           "pinyin": "zhīfù",
           "ja": "支払う",
           "hskLevel": 4
+        },
+        {
+          "zh": "冰",
+          "pinyin": "bīng",
+          "ja": "アイス・氷",
+          "hskLevel": 3
+        },
+        {
+          "zh": "糖",
+          "pinyin": "táng",
+          "ja": "砂糖",
+          "hskLevel": 3
+        },
+        {
+          "zh": "需要",
+          "pinyin": "xūyào",
+          "ja": "必要だ・〜する必要がある",
+          "hskLevel": 3
+        },
+        {
+          "zh": "不用",
+          "pinyin": "búyòng",
+          "ja": "〜しなくてよい",
+          "hskLevel": 3
+        },
+        {
+          "zh": "蛋糕",
+          "pinyin": "dàngāo",
+          "ja": "ケーキ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "受欢迎",
+          "pinyin": "shòu huānyíng",
+          "ja": "人気がある",
+          "hskLevel": null
+        },
+        {
+          "zh": "带走",
+          "pinyin": "dài zǒu",
+          "ja": "持ち帰る",
+          "hskLevel": null
+        },
+        {
+          "zh": "稍等",
+          "pinyin": "shāo děng",
+          "ja": "少々お待ちください",
+          "hskLevel": null
         }
       ]
     },
@@ -458,6 +554,48 @@
           "pinyin": "jìxù nǔlì",
           "ja": "努力を続ける",
           "hskLevel": null
+        },
+        {
+          "zh": "平时",
+          "pinyin": "píngshí",
+          "ja": "普段",
+          "hskLevel": 3
+        },
+        {
+          "zh": "周末",
+          "pinyin": "zhōumò",
+          "ja": "週末",
+          "hskLevel": 3
+        },
+        {
+          "zh": "公园",
+          "pinyin": "gōngyuán",
+          "ja": "公園",
+          "hskLevel": 3
+        },
+        {
+          "zh": "做饭",
+          "pinyin": "zuòfàn",
+          "ja": "料理する",
+          "hskLevel": 1
+        },
+        {
+          "zh": "跑步",
+          "pinyin": "pǎobù",
+          "ja": "ランニングする",
+          "hskLevel": 2
+        },
+        {
+          "zh": "下次",
+          "pinyin": "xià cì",
+          "ja": "次回・今度",
+          "hskLevel": null
+        },
+        {
+          "zh": "不错",
+          "pinyin": "búcuò",
+          "ja": "なかなかよい",
+          "hskLevel": 2
         }
       ]
     },
@@ -598,6 +736,54 @@
           "zh": "天气预报",
           "pinyin": "tiānqì yùbào",
           "ja": "天気予報",
+          "hskLevel": null
+        },
+        {
+          "zh": "需要",
+          "pinyin": "xūyào",
+          "ja": "必要だ・〜する必要がある",
+          "hskLevel": 3
+        },
+        {
+          "zh": "最好",
+          "pinyin": "zuìhǎo",
+          "ja": "〜するのが一番よい",
+          "hskLevel": 3
+        },
+        {
+          "zh": "打算",
+          "pinyin": "dǎsuàn",
+          "ja": "〜するつもりだ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "自行车",
+          "pinyin": "zìxíngchē",
+          "ja": "自転車",
+          "hskLevel": 3
+        },
+        {
+          "zh": "比较",
+          "pinyin": "bǐjiào",
+          "ja": "比較的・かなり",
+          "hskLevel": 3
+        },
+        {
+          "zh": "厚",
+          "pinyin": "hòu",
+          "ja": "厚い",
+          "hskLevel": 4
+        },
+        {
+          "zh": "外套",
+          "pinyin": "wàitào",
+          "ja": "上着・コート",
+          "hskLevel": 4
+        },
+        {
+          "zh": "爬山",
+          "pinyin": "pá shān",
+          "ja": "登山する",
           "hskLevel": null
         }
       ]
@@ -740,6 +926,48 @@
           "pinyin": "zhènghǎo",
           "ja": "ちょうど",
           "hskLevel": 4
+        },
+        {
+          "zh": "周末",
+          "pinyin": "zhōumò",
+          "ja": "週末",
+          "hskLevel": 3
+        },
+        {
+          "zh": "最近",
+          "pinyin": "zuìjìn",
+          "ja": "最近",
+          "hskLevel": 3
+        },
+        {
+          "zh": "需要",
+          "pinyin": "xūyào",
+          "ja": "必要だ・〜する必要がある",
+          "hskLevel": 3
+        },
+        {
+          "zh": "好好",
+          "pinyin": "hǎohǎo",
+          "ja": "しっかり・ゆっくり",
+          "hskLevel": 4
+        },
+        {
+          "zh": "要不要",
+          "pinyin": "yào bu yào",
+          "ja": "〜しませんか",
+          "hskLevel": null
+        },
+        {
+          "zh": "餐厅",
+          "pinyin": "cāntīng",
+          "ja": "レストラン",
+          "hskLevel": 4
+        },
+        {
+          "zh": "陪",
+          "pinyin": "péi",
+          "ja": "付き添う・一緒に行く",
+          "hskLevel": 4
         }
       ]
     },
@@ -881,6 +1109,54 @@
           "pinyin": "zhíjiē",
           "ja": "直接、そのまま",
           "hskLevel": 4
+        },
+        {
+          "zh": "外套",
+          "pinyin": "wàitào",
+          "ja": "上着・コート",
+          "hskLevel": 4
+        },
+        {
+          "zh": "平时",
+          "pinyin": "píngshí",
+          "ja": "普段",
+          "hskLevel": 3
+        },
+        {
+          "zh": "中号",
+          "pinyin": "zhōnghào",
+          "ja": "Mサイズ",
+          "hskLevel": null
+        },
+        {
+          "zh": "精神",
+          "pinyin": "jīngshen",
+          "ja": "生き生きしている",
+          "hskLevel": 5
+        },
+        {
+          "zh": "全场",
+          "pinyin": "quán chǎng",
+          "ja": "全品・店内すべて",
+          "hskLevel": null
+        },
+        {
+          "zh": "八折",
+          "pinyin": "bā zhé",
+          "ja": "2割引",
+          "hskLevel": null
+        },
+        {
+          "zh": "需要",
+          "pinyin": "xūyào",
+          "ja": "必要だ・〜する必要がある",
+          "hskLevel": 3
+        },
+        {
+          "zh": "不用",
+          "pinyin": "búyòng",
+          "ja": "〜しなくてよい",
+          "hskLevel": 3
         }
       ]
     },
@@ -1022,6 +1298,54 @@
           "pinyin": "shùnlì",
           "ja": "順調に",
           "hskLevel": 4
+        },
+        {
+          "zh": "图书馆",
+          "pinyin": "túshūguǎn",
+          "ja": "図書館",
+          "hskLevel": 3
+        },
+        {
+          "zh": "一直",
+          "pinyin": "yìzhí",
+          "ja": "ずっと・まっすぐ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "桥",
+          "pinyin": "qiáo",
+          "ja": "橋",
+          "hskLevel": 4
+        },
+        {
+          "zh": "对面",
+          "pinyin": "duìmiàn",
+          "ja": "向かい側",
+          "hskLevel": 4
+        },
+        {
+          "zh": "不过",
+          "pinyin": "búguò",
+          "ja": "ただし・でも",
+          "hskLevel": 4
+        },
+        {
+          "zh": "信号",
+          "pinyin": "xìnhào",
+          "ja": "電波・信号",
+          "hskLevel": 4
+        },
+        {
+          "zh": "刚才",
+          "pinyin": "gāngcái",
+          "ja": "さっき",
+          "hskLevel": 3
+        },
+        {
+          "zh": "走错",
+          "pinyin": "zǒu cuò",
+          "ja": "道を間違える",
+          "hskLevel": null
         }
       ]
     },
@@ -1163,6 +1487,54 @@
           "pinyin": "chēxiāng",
           "ja": "車両",
           "hskLevel": 5
+        },
+        {
+          "zh": "应该",
+          "pinyin": "yīnggāi",
+          "ja": "〜すべきだ・〜のはずだ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "需要",
+          "pinyin": "xūyào",
+          "ja": "必要だ・〜する必要がある",
+          "hskLevel": 3
+        },
+        {
+          "zh": "刚",
+          "pinyin": "gāng",
+          "ja": "〜したばかり",
+          "hskLevel": 3
+        },
+        {
+          "zh": "结束",
+          "pinyin": "jiéshù",
+          "ja": "終わる",
+          "hskLevel": 3
+        },
+        {
+          "zh": "最好",
+          "pinyin": "zuìhǎo",
+          "ja": "〜するのが一番よい",
+          "hskLevel": 3
+        },
+        {
+          "zh": "一共",
+          "pinyin": "yígòng",
+          "ja": "全部で",
+          "hskLevel": 3
+        },
+        {
+          "zh": "大概",
+          "pinyin": "dàgài",
+          "ja": "だいたい・約",
+          "hskLevel": 3
+        },
+        {
+          "zh": "跟着",
+          "pinyin": "gēnzhe",
+          "ja": "〜に従って",
+          "hskLevel": null
         }
       ]
     },
@@ -1303,6 +1675,54 @@
           "zh": "迟到",
           "pinyin": "chídào",
           "ja": "遅刻する",
+          "hskLevel": 3
+        },
+        {
+          "zh": "最近",
+          "pinyin": "zuìjìn",
+          "ja": "最近",
+          "hskLevel": 3
+        },
+        {
+          "zh": "网上",
+          "pinyin": "wǎngshang",
+          "ja": "ネットで",
+          "hskLevel": 2
+        },
+        {
+          "zh": "中间",
+          "pinyin": "zhōngjiān",
+          "ja": "真ん中",
+          "hskLevel": 3
+        },
+        {
+          "zh": "位置",
+          "pinyin": "wèizhì",
+          "ja": "位置・席",
+          "hskLevel": 5
+        },
+        {
+          "zh": "当然",
+          "pinyin": "dāngrán",
+          "ja": "もちろん",
+          "hskLevel": 3
+        },
+        {
+          "zh": "提前",
+          "pinyin": "tíqián",
+          "ja": "早めに・前もって",
+          "hskLevel": 4
+        },
+        {
+          "zh": "广告",
+          "pinyin": "guǎnggào",
+          "ja": "広告",
+          "hskLevel": 4
+        },
+        {
+          "zh": "结束",
+          "pinyin": "jiéshù",
+          "ja": "終わる",
           "hskLevel": 3
         }
       ]
@@ -1445,6 +1865,54 @@
           "pinyin": "kāifàn",
           "ja": "食事を始める",
           "hskLevel": null
+        },
+        {
+          "zh": "番茄",
+          "pinyin": "fānqié",
+          "ja": "トマト",
+          "hskLevel": 5
+        },
+        {
+          "zh": "炒",
+          "pinyin": "chǎo",
+          "ja": "炒める",
+          "hskLevel": 5
+        },
+        {
+          "zh": "汤",
+          "pinyin": "tāng",
+          "ja": "スープ",
+          "hskLevel": 4
+        },
+        {
+          "zh": "小心",
+          "pinyin": "xiǎoxīn",
+          "ja": "気をつける",
+          "hskLevel": 3
+        },
+        {
+          "zh": "先",
+          "pinyin": "xiān",
+          "ja": "まず・先に",
+          "hskLevel": 3
+        },
+        {
+          "zh": "应该",
+          "pinyin": "yīnggāi",
+          "ja": "〜すべきだ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "放",
+          "pinyin": "fàng",
+          "ja": "入れる・置く",
+          "hskLevel": 3
+        },
+        {
+          "zh": "香",
+          "pinyin": "xiāng",
+          "ja": "香ばしい・いい香りがする",
+          "hskLevel": 4
         }
       ]
     },
@@ -1585,6 +2053,54 @@
           "zh": "伙伴",
           "pinyin": "huǒbàn",
           "ja": "仲間",
+          "hskLevel": 5
+        },
+        {
+          "zh": "最近",
+          "pinyin": "zuìjìn",
+          "ja": "最近",
+          "hskLevel": 3
+        },
+        {
+          "zh": "练",
+          "pinyin": "liàn",
+          "ja": "鍛える・練習する",
+          "hskLevel": 3
+        },
+        {
+          "zh": "腿",
+          "pinyin": "tuǐ",
+          "ja": "脚",
+          "hskLevel": 3
+        },
+        {
+          "zh": "需要",
+          "pinyin": "xūyào",
+          "ja": "必要だ・〜する必要がある",
+          "hskLevel": 3
+        },
+        {
+          "zh": "公里",
+          "pinyin": "gōnglǐ",
+          "ja": "キロメートル",
+          "hskLevel": 4
+        },
+        {
+          "zh": "着急",
+          "pinyin": "zháojí",
+          "ja": "焦る",
+          "hskLevel": 3
+        },
+        {
+          "zh": "注意",
+          "pinyin": "zhùyì",
+          "ja": "注意する・気をつける",
+          "hskLevel": 3
+        },
+        {
+          "zh": "睡眠",
+          "pinyin": "shuìmián",
+          "ja": "睡眠",
           "hskLevel": 5
         }
       ]
@@ -1727,6 +2243,54 @@
           "pinyin": "lìjù",
           "ja": "例文",
           "hskLevel": null
+        },
+        {
+          "zh": "大概",
+          "pinyin": "dàgài",
+          "ja": "だいたい・約",
+          "hskLevel": 3
+        },
+        {
+          "zh": "难",
+          "pinyin": "nán",
+          "ja": "難しい",
+          "hskLevel": 3
+        },
+        {
+          "zh": "方法",
+          "pinyin": "fāngfǎ",
+          "ja": "方法",
+          "hskLevel": 3
+        },
+        {
+          "zh": "练习",
+          "pinyin": "liànxí",
+          "ja": "練習する",
+          "hskLevel": 3
+        },
+        {
+          "zh": "记",
+          "pinyin": "jì",
+          "ja": "覚える・書き留める",
+          "hskLevel": 3
+        },
+        {
+          "zh": "参加",
+          "pinyin": "cānjiā",
+          "ja": "参加する・受ける",
+          "hskLevel": 3
+        },
+        {
+          "zh": "目标",
+          "pinyin": "mùbiāo",
+          "ja": "目標",
+          "hskLevel": 4
+        },
+        {
+          "zh": "清楚",
+          "pinyin": "qīngchu",
+          "ja": "はっきりしている",
+          "hskLevel": 3
         }
       ]
     },
@@ -1868,6 +2432,54 @@
           "pinyin": "jìyào",
           "ja": "議事録",
           "hskLevel": "7-9"
+        },
+        {
+          "zh": "会议",
+          "pinyin": "huìyì",
+          "ja": "会議",
+          "hskLevel": 3
+        },
+        {
+          "zh": "数据",
+          "pinyin": "shùjù",
+          "ja": "データ",
+          "hskLevel": 5
+        },
+        {
+          "zh": "分析",
+          "pinyin": "fēnxī",
+          "ja": "分析する",
+          "hskLevel": 5
+        },
+        {
+          "zh": "预计",
+          "pinyin": "yùjì",
+          "ja": "予定する・見込む",
+          "hskLevel": 5
+        },
+        {
+          "zh": "如果",
+          "pinyin": "rúguǒ",
+          "ja": "もし〜なら",
+          "hskLevel": 3
+        },
+        {
+          "zh": "任务",
+          "pinyin": "rènwu",
+          "ja": "タスク・任務",
+          "hskLevel": 4
+        },
+        {
+          "zh": "完成",
+          "pinyin": "wánchéng",
+          "ja": "完了する",
+          "hskLevel": 3
+        },
+        {
+          "zh": "确认",
+          "pinyin": "quèrèn",
+          "ja": "確認する",
+          "hskLevel": 5
         }
       ]
     },
@@ -2009,6 +2621,48 @@
           "pinyin": "qǔxiāo zhèngcè",
           "ja": "キャンセルポリシー",
           "hskLevel": null
+        },
+        {
+          "zh": "需要",
+          "pinyin": "xūyào",
+          "ja": "必要だ・〜する必要がある",
+          "hskLevel": 3
+        },
+        {
+          "zh": "早餐",
+          "pinyin": "zǎocān",
+          "ja": "朝食",
+          "hskLevel": 4
+        },
+        {
+          "zh": "提前",
+          "pinyin": "tíqián",
+          "ja": "早めに・前もって",
+          "hskLevel": 4
+        },
+        {
+          "zh": "如果",
+          "pinyin": "rúguǒ",
+          "ja": "もし〜なら",
+          "hskLevel": 3
+        },
+        {
+          "zh": "取消",
+          "pinyin": "qǔxiāo",
+          "ja": "キャンセルする",
+          "hskLevel": 4
+        },
+        {
+          "zh": "免费",
+          "pinyin": "miǎnfèi",
+          "ja": "無料",
+          "hskLevel": 4
+        },
+        {
+          "zh": "姓名",
+          "pinyin": "xìngmíng",
+          "ja": "氏名",
+          "hskLevel": 2
         }
       ]
     },
@@ -2150,6 +2804,54 @@
           "pinyin": "yánwù",
           "ja": "遅れる",
           "hskLevel": "7-9"
+        },
+        {
+          "zh": "护照",
+          "pinyin": "hùzhào",
+          "ja": "パスポート",
+          "hskLevel": 3
+        },
+        {
+          "zh": "需要",
+          "pinyin": "xūyào",
+          "ja": "必要だ・〜する必要がある",
+          "hskLevel": 3
+        },
+        {
+          "zh": "液体",
+          "pinyin": "yètǐ",
+          "ja": "液体",
+          "hskLevel": 6
+        },
+        {
+          "zh": "单独",
+          "pinyin": "dāndú",
+          "ja": "別々に・単独で",
+          "hskLevel": 5
+        },
+        {
+          "zh": "目前",
+          "pinyin": "mùqián",
+          "ja": "現在・目下",
+          "hskLevel": 4
+        },
+        {
+          "zh": "准时",
+          "pinyin": "zhǔnshí",
+          "ja": "定刻どおり",
+          "hskLevel": 4
+        },
+        {
+          "zh": "起飞",
+          "pinyin": "qǐfēi",
+          "ja": "離陸する",
+          "hskLevel": 3
+        },
+        {
+          "zh": "一路平安",
+          "pinyin": "yí lù píng'ān",
+          "ja": "よい旅を・道中無事に",
+          "hskLevel": null
         }
       ]
     },
@@ -2291,6 +2993,54 @@
           "pinyin": "fùchá",
           "ja": "再診する",
           "hskLevel": "7-9"
+        },
+        {
+          "zh": "痛",
+          "pinyin": "tòng",
+          "ja": "痛い",
+          "hskLevel": 4
+        },
+        {
+          "zh": "暂时",
+          "pinyin": "zànshí",
+          "ja": "一時的に・今のところ",
+          "hskLevel": 4
+        },
+        {
+          "zh": "不用",
+          "pinyin": "búyòng",
+          "ja": "〜しなくてよい",
+          "hskLevel": 3
+        },
+        {
+          "zh": "感冒",
+          "pinyin": "gǎnmào",
+          "ja": "風邪",
+          "hskLevel": 3
+        },
+        {
+          "zh": "应该",
+          "pinyin": "yīnggāi",
+          "ja": "〜すべきだ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "如果",
+          "pinyin": "rúguǒ",
+          "ja": "もし〜なら",
+          "hskLevel": 3
+        },
+        {
+          "zh": "怎么办",
+          "pinyin": "zěnme bàn",
+          "ja": "どうすればよいか",
+          "hskLevel": 3
+        },
+        {
+          "zh": "饭后",
+          "pinyin": "fàn hòu",
+          "ja": "食後",
+          "hskLevel": null
         }
       ]
     },
@@ -2432,6 +3182,54 @@
           "pinyin": "tóngbù",
           "ja": "同期する",
           "hskLevel": "7-9"
+        },
+        {
+          "zh": "单词",
+          "pinyin": "dāncí",
+          "ja": "単語",
+          "hskLevel": null
+        },
+        {
+          "zh": "特别",
+          "pinyin": "tèbié",
+          "ja": "特別な・特に",
+          "hskLevel": 3
+        },
+        {
+          "zh": "情况",
+          "pinyin": "qíngkuàng",
+          "ja": "状況",
+          "hskLevel": 4
+        },
+        {
+          "zh": "免费",
+          "pinyin": "miǎnfèi",
+          "ja": "無料",
+          "hskLevel": 4
+        },
+        {
+          "zh": "简单",
+          "pinyin": "jiǎndān",
+          "ja": "簡単だ・シンプルだ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "复杂",
+          "pinyin": "fùzá",
+          "ja": "複雑だ",
+          "hskLevel": 4
+        },
+        {
+          "zh": "自动",
+          "pinyin": "zìdòng",
+          "ja": "自動で",
+          "hskLevel": 5
+        },
+        {
+          "zh": "下载",
+          "pinyin": "xiàzài",
+          "ja": "ダウンロードする",
+          "hskLevel": 5
         }
       ]
     },
@@ -2573,6 +3371,54 @@
           "pinyin": "rénshǒu",
           "ja": "人手",
           "hskLevel": "7-9"
+        },
+        {
+          "zh": "周末",
+          "pinyin": "zhōumò",
+          "ja": "週末",
+          "hskLevel": 3
+        },
+        {
+          "zh": "父母",
+          "pinyin": "fùmǔ",
+          "ja": "両親",
+          "hskLevel": 4
+        },
+        {
+          "zh": "饺子",
+          "pinyin": "jiǎozi",
+          "ja": "餃子",
+          "hskLevel": 1
+        },
+        {
+          "zh": "需要",
+          "pinyin": "xūyào",
+          "ja": "必要だ・〜する必要がある",
+          "hskLevel": 3
+        },
+        {
+          "zh": "游戏",
+          "pinyin": "yóuxì",
+          "ja": "ゲーム",
+          "hskLevel": 3
+        },
+        {
+          "zh": "聊天",
+          "pinyin": "liáotiān",
+          "ja": "おしゃべりする",
+          "hskLevel": null
+        },
+        {
+          "zh": "提前",
+          "pinyin": "tíqián",
+          "ja": "早めに・前もって",
+          "hskLevel": 4
+        },
+        {
+          "zh": "厨房",
+          "pinyin": "chúfáng",
+          "ja": "キッチン",
+          "hskLevel": 4
         }
       ]
     },
@@ -2714,6 +3560,54 @@
           "pinyin": "bǎomì",
           "ja": "秘密にする",
           "hskLevel": "7-9"
+        },
+        {
+          "zh": "办",
+          "pinyin": "bàn",
+          "ja": "開く・行う",
+          "hskLevel": 3
+        },
+        {
+          "zh": "客厅",
+          "pinyin": "kètīng",
+          "ja": "リビング",
+          "hskLevel": 4
+        },
+        {
+          "zh": "需要",
+          "pinyin": "xūyào",
+          "ja": "必要だ・〜する必要がある",
+          "hskLevel": 3
+        },
+        {
+          "zh": "蛋糕",
+          "pinyin": "dàngāo",
+          "ja": "ケーキ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "饮料",
+          "pinyin": "yǐnliào",
+          "ja": "飲み物",
+          "hskLevel": 3
+        },
+        {
+          "zh": "放心",
+          "pinyin": "fàngxīn",
+          "ja": "安心する",
+          "hskLevel": 3
+        },
+        {
+          "zh": "礼物",
+          "pinyin": "lǐwù",
+          "ja": "プレゼント",
+          "hskLevel": 3
+        },
+        {
+          "zh": "布置",
+          "pinyin": "bùzhì",
+          "ja": "飾り付ける・準備する",
+          "hskLevel": 6
         }
       ]
     },
@@ -2855,6 +3749,54 @@
           "pinyin": "línjū",
           "ja": "隣人",
           "hskLevel": 3
+        },
+        {
+          "zh": "养",
+          "pinyin": "yǎng",
+          "ja": "飼う",
+          "hskLevel": 3
+        },
+        {
+          "zh": "需要",
+          "pinyin": "xūyào",
+          "ja": "必要だ・〜する必要がある",
+          "hskLevel": 3
+        },
+        {
+          "zh": "陪",
+          "pinyin": "péi",
+          "ja": "一緒にいる・付き合う",
+          "hskLevel": 4
+        },
+        {
+          "zh": "不然",
+          "pinyin": "bùrán",
+          "ja": "そうでないと",
+          "hskLevel": 5
+        },
+        {
+          "zh": "沙发",
+          "pinyin": "shāfā",
+          "ja": "ソファ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "以前",
+          "pinyin": "yǐqián",
+          "ja": "以前",
+          "hskLevel": 3
+        },
+        {
+          "zh": "旅行",
+          "pinyin": "lǚxíng",
+          "ja": "旅行する",
+          "hskLevel": 4
+        },
+        {
+          "zh": "喂",
+          "pinyin": "wèi",
+          "ja": "餌をやる",
+          "hskLevel": 1
         }
       ]
     },
@@ -2995,6 +3937,54 @@
           "zh": "句子",
           "pinyin": "jùzi",
           "ja": "文",
+          "hskLevel": 3
+        },
+        {
+          "zh": "最近",
+          "pinyin": "zuìjìn",
+          "ja": "最近",
+          "hskLevel": 3
+        },
+        {
+          "zh": "小说",
+          "pinyin": "xiǎoshuō",
+          "ja": "小説",
+          "hskLevel": 4
+        },
+        {
+          "zh": "故事",
+          "pinyin": "gùshi",
+          "ja": "物語",
+          "hskLevel": 3
+        },
+        {
+          "zh": "遇到",
+          "pinyin": "yùdào",
+          "ja": "出会う・遭遇する",
+          "hskLevel": 3
+        },
+        {
+          "zh": "查",
+          "pinyin": "chá",
+          "ja": "調べる・引く",
+          "hskLevel": 3
+        },
+        {
+          "zh": "词典",
+          "pinyin": "cídiǎn",
+          "ja": "辞書",
+          "hskLevel": 3
+        },
+        {
+          "zh": "笔记",
+          "pinyin": "bǐjì",
+          "ja": "メモ・ノート",
+          "hskLevel": 3
+        },
+        {
+          "zh": "借",
+          "pinyin": "jiè",
+          "ja": "借りる・貸す",
           "hskLevel": 3
         }
       ]
@@ -3137,6 +4127,54 @@
           "pinyin": "yǎnchànghuì",
           "ja": "コンサート",
           "hskLevel": null
+        },
+        {
+          "zh": "迷上",
+          "pinyin": "mí shàng",
+          "ja": "〜にはまる",
+          "hskLevel": null
+        },
+        {
+          "zh": "推荐",
+          "pinyin": "tuījiàn",
+          "ja": "おすすめする",
+          "hskLevel": 5
+        },
+        {
+          "zh": "听力",
+          "pinyin": "tīnglì",
+          "ja": "リスニング",
+          "hskLevel": 4
+        },
+        {
+          "zh": "简单",
+          "pinyin": "jiǎndān",
+          "ja": "簡単だ・シンプルだ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "适合",
+          "pinyin": "shìhé",
+          "ja": "合っている・向いている",
+          "hskLevel": 4
+        },
+        {
+          "zh": "印象",
+          "pinyin": "yìnxiàng",
+          "ja": "印象",
+          "hskLevel": 4
+        },
+        {
+          "zh": "软件",
+          "pinyin": "ruǎnjiàn",
+          "ja": "アプリ・ソフト",
+          "hskLevel": 5
+        },
+        {
+          "zh": "口语",
+          "pinyin": "kǒuyǔ",
+          "ja": "口語・会話",
+          "hskLevel": 4
         }
       ]
     },
@@ -3278,6 +4316,54 @@
           "pinyin": "nèicún",
           "ja": "容量、メモリ",
           "hskLevel": "7-9"
+        },
+        {
+          "zh": "照片",
+          "pinyin": "zhàopiàn",
+          "ja": "写真",
+          "hskLevel": 3
+        },
+        {
+          "zh": "傍晚",
+          "pinyin": "bàngwǎn",
+          "ja": "夕方",
+          "hskLevel": 5
+        },
+        {
+          "zh": "柔和",
+          "pinyin": "róuhé",
+          "ja": "柔らかい",
+          "hskLevel": "7-9"
+        },
+        {
+          "zh": "屏幕",
+          "pinyin": "píngmù",
+          "ja": "画面・スクリーン",
+          "hskLevel": 5
+        },
+        {
+          "zh": "原来",
+          "pinyin": "yuánlái",
+          "ja": "なるほど・もともと",
+          "hskLevel": 4
+        },
+        {
+          "zh": "风景",
+          "pinyin": "fēngjǐng",
+          "ja": "風景",
+          "hskLevel": 4
+        },
+        {
+          "zh": "修图",
+          "pinyin": "xiū tú",
+          "ja": "写真を加工する",
+          "hskLevel": null
+        },
+        {
+          "zh": "稍微",
+          "pinyin": "shāowēi",
+          "ja": "少し",
+          "hskLevel": 4
         }
       ]
     },
@@ -3419,6 +4505,54 @@
           "pinyin": "yěcān diàn",
           "ja": "レジャーシート",
           "hskLevel": null
+        },
+        {
+          "zh": "公园",
+          "pinyin": "gōngyuán",
+          "ja": "公園",
+          "hskLevel": 3
+        },
+        {
+          "zh": "好像",
+          "pinyin": "hǎoxiàng",
+          "ja": "〜のようだ・みたいだ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "相机",
+          "pinyin": "xiàngjī",
+          "ja": "カメラ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "顺便",
+          "pinyin": "shùnbiàn",
+          "ja": "ついでに",
+          "hskLevel": 4
+        },
+        {
+          "zh": "照片",
+          "pinyin": "zhàopiàn",
+          "ja": "写真",
+          "hskLevel": 3
+        },
+        {
+          "zh": "大概",
+          "pinyin": "dàgài",
+          "ja": "だいたい・約",
+          "hskLevel": 3
+        },
+        {
+          "zh": "容易",
+          "pinyin": "róngyì",
+          "ja": "〜しやすい・簡単だ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "饼干",
+          "pinyin": "bǐnggān",
+          "ja": "ビスケット・クッキー",
+          "hskLevel": 4
         }
       ]
     },
@@ -3560,6 +4694,54 @@
           "pinyin": "jīfēn",
           "ja": "ポイント",
           "hskLevel": null
+        },
+        {
+          "zh": "免得",
+          "pinyin": "miǎnde",
+          "ja": "〜しないように",
+          "hskLevel": "7-9"
+        },
+        {
+          "zh": "洗发水",
+          "pinyin": "xǐfàshuǐ",
+          "ja": "シャンプー",
+          "hskLevel": null
+        },
+        {
+          "zh": "纸巾",
+          "pinyin": "zhǐjīn",
+          "ja": "ティッシュ",
+          "hskLevel": 4
+        },
+        {
+          "zh": "蔬菜",
+          "pinyin": "shūcài",
+          "ja": "野菜",
+          "hskLevel": 5
+        },
+        {
+          "zh": "冰箱",
+          "pinyin": "bīngxiāng",
+          "ja": "冷蔵庫",
+          "hskLevel": 3
+        },
+        {
+          "zh": "剩",
+          "pinyin": "shèng",
+          "ja": "残る・残っている",
+          "hskLevel": 4
+        },
+        {
+          "zh": "抵",
+          "pinyin": "dǐ",
+          "ja": "（ポイントを）充当する",
+          "hskLevel": "7-9"
+        },
+        {
+          "zh": "现金",
+          "pinyin": "xiànjīn",
+          "ja": "現金",
+          "hskLevel": 4
         }
       ]
     },
@@ -3701,6 +4883,54 @@
           "pinyin": "shāo děng",
           "ja": "少々待つ",
           "hskLevel": null
+        },
+        {
+          "zh": "服务员",
+          "pinyin": "fúwùyuán",
+          "ja": "店員、ウェーター",
+          "hskLevel": null
+        },
+        {
+          "zh": "推荐",
+          "pinyin": "tuījiàn",
+          "ja": "おすすめする",
+          "hskLevel": 5
+        },
+        {
+          "zh": "辣",
+          "pinyin": "là",
+          "ja": "辛い",
+          "hskLevel": 4
+        },
+        {
+          "zh": "放心",
+          "pinyin": "fàngxīn",
+          "ja": "安心する",
+          "hskLevel": 3
+        },
+        {
+          "zh": "汤",
+          "pinyin": "tāng",
+          "ja": "スープ",
+          "hskLevel": 4
+        },
+        {
+          "zh": "最好",
+          "pinyin": "zuìhǎo",
+          "ja": "できれば～がよい",
+          "hskLevel": 3
+        },
+        {
+          "zh": "饮料",
+          "pinyin": "yǐnliào",
+          "ja": "飲み物",
+          "hskLevel": 3
+        },
+        {
+          "zh": "重复",
+          "pinyin": "chóngfù",
+          "ja": "繰り返す、確認する",
+          "hskLevel": 5
         }
       ]
     },
@@ -3841,6 +5071,54 @@
           "zh": "失眠",
           "pinyin": "shīmián",
           "ja": "不眠になる",
+          "hskLevel": 5
+        },
+        {
+          "zh": "特别",
+          "pinyin": "tèbié",
+          "ja": "特別に、独特だ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "苦",
+          "pinyin": "kǔ",
+          "ja": "苦い",
+          "hskLevel": 4
+        },
+        {
+          "zh": "重要",
+          "pinyin": "zhòngyào",
+          "ja": "重要だ、大事だ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "原来",
+          "pinyin": "yuánlái",
+          "ja": "なるほど、もともと",
+          "hskLevel": 4
+        },
+        {
+          "zh": "味道",
+          "pinyin": "wèidào",
+          "ja": "味",
+          "hskLevel": 4
+        },
+        {
+          "zh": "寄",
+          "pinyin": "jì",
+          "ja": "送る、郵送する",
+          "hskLevel": 4
+        },
+        {
+          "zh": "因人而异",
+          "pinyin": "yīnrén’éryì",
+          "ja": "人によって異なる",
+          "hskLevel": "7-9"
+        },
+        {
+          "zh": "淡",
+          "pinyin": "dàn",
+          "ja": "薄い、あっさりした",
           "hskLevel": 5
         }
       ]
@@ -3983,6 +5261,54 @@
           "pinyin": "dīyīn kāfēi",
           "ja": "デカフェコーヒー",
           "hskLevel": null
+        },
+        {
+          "zh": "差不多",
+          "pinyin": "chàbuduō",
+          "ja": "ほぼ、だいたい",
+          "hskLevel": 3
+        },
+        {
+          "zh": "精神",
+          "pinyin": "jīngshen",
+          "ja": "元気、精神",
+          "hskLevel": 5
+        },
+        {
+          "zh": "一般",
+          "pinyin": "yìbān",
+          "ja": "普段、一般に",
+          "hskLevel": 3
+        },
+        {
+          "zh": "糖",
+          "pinyin": "táng",
+          "ja": "砂糖",
+          "hskLevel": 3
+        },
+        {
+          "zh": "区别",
+          "pinyin": "qūbié",
+          "ja": "違い、区別",
+          "hskLevel": 4
+        },
+        {
+          "zh": "厚",
+          "pinyin": "hòu",
+          "ja": "厚い",
+          "hskLevel": 4
+        },
+        {
+          "zh": "甜",
+          "pinyin": "tián",
+          "ja": "甘い",
+          "hskLevel": 3
+        },
+        {
+          "zh": "请客",
+          "pinyin": "qǐngkè",
+          "ja": "おごる、招待する",
+          "hskLevel": 3
         }
       ]
     },
@@ -4124,6 +5450,54 @@
           "pinyin": "bùdīng",
           "ja": "プリン",
           "hskLevel": null
+        },
+        {
+          "zh": "有名",
+          "pinyin": "yǒumíng",
+          "ja": "有名だ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "蛋糕",
+          "pinyin": "dàngāo",
+          "ja": "ケーキ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "偶尔",
+          "pinyin": "ǒu’ěr",
+          "ja": "たまに",
+          "hskLevel": 4
+        },
+        {
+          "zh": "失败",
+          "pinyin": "shībài",
+          "ja": "失敗する",
+          "hskLevel": 4
+        },
+        {
+          "zh": "控制",
+          "pinyin": "kòngzhì",
+          "ja": "管理する、コントロールする",
+          "hskLevel": 5
+        },
+        {
+          "zh": "温度",
+          "pinyin": "wēndù",
+          "ja": "温度",
+          "hskLevel": 4
+        },
+        {
+          "zh": "简单",
+          "pinyin": "jiǎndān",
+          "ja": "簡単だ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "需要",
+          "pinyin": "xūyào",
+          "ja": "必要だ、要る",
+          "hskLevel": 3
         }
       ]
     },
@@ -4265,6 +5639,54 @@
           "pinyin": "jiānbǐng guǒzi",
           "ja": "煎餅果子",
           "hskLevel": null
+        },
+        {
+          "zh": "平时",
+          "pinyin": "píngshí",
+          "ja": "普段",
+          "hskLevel": 3
+        },
+        {
+          "zh": "方便",
+          "pinyin": "fāngbiàn",
+          "ja": "便利だ、手軽だ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "习惯",
+          "pinyin": "xíguàn",
+          "ja": "慣れる、習慣",
+          "hskLevel": 3
+        },
+        {
+          "zh": "听说",
+          "pinyin": "tīngshuō",
+          "ja": "～と聞く",
+          "hskLevel": 3
+        },
+        {
+          "zh": "周末",
+          "pinyin": "zhōumò",
+          "ja": "週末",
+          "hskLevel": 3
+        },
+        {
+          "zh": "便利店",
+          "pinyin": "biànlìdiàn",
+          "ja": "コンビニ",
+          "hskLevel": 5
+        },
+        {
+          "zh": "排队",
+          "pinyin": "páiduì",
+          "ja": "列に並ぶ",
+          "hskLevel": 4
+        },
+        {
+          "zh": "精神",
+          "pinyin": "jīngshen",
+          "ja": "元気、精神",
+          "hskLevel": 5
         }
       ]
     },
@@ -4406,6 +5828,54 @@
           "pinyin": "bǎowēn",
           "ja": "保温する",
           "hskLevel": null
+        },
+        {
+          "zh": "健康",
+          "pinyin": "jiànkāng",
+          "ja": "健康的だ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "营养",
+          "pinyin": "yíngyǎng",
+          "ja": "栄養",
+          "hskLevel": 5
+        },
+        {
+          "zh": "稍微",
+          "pinyin": "shāowēi",
+          "ja": "少し",
+          "hskLevel": 4
+        },
+        {
+          "zh": "煮",
+          "pinyin": "zhǔ",
+          "ja": "茹でる、煮る",
+          "hskLevel": 5
+        },
+        {
+          "zh": "加热",
+          "pinyin": "jiārè",
+          "ja": "温める、加熱する",
+          "hskLevel": 5
+        },
+        {
+          "zh": "排队",
+          "pinyin": "páiduì",
+          "ja": "列に並ぶ",
+          "hskLevel": 4
+        },
+        {
+          "zh": "提前",
+          "pinyin": "tíqián",
+          "ja": "前もって、早めに",
+          "hskLevel": 4
+        },
+        {
+          "zh": "主意",
+          "pinyin": "zhǔyi",
+          "ja": "考え、アイデア",
+          "hskLevel": 4
         }
       ]
     },
@@ -4547,6 +6017,54 @@
           "pinyin": "rènào",
           "ja": "賑やかである",
           "hskLevel": 4
+        },
+        {
+          "zh": "需要",
+          "pinyin": "xūyào",
+          "ja": "必要だ、要る",
+          "hskLevel": 3
+        },
+        {
+          "zh": "不用",
+          "pinyin": "búyòng",
+          "ja": "～しなくてよい",
+          "hskLevel": 3
+        },
+        {
+          "zh": "辣",
+          "pinyin": "là",
+          "ja": "辛い",
+          "hskLevel": 4
+        },
+        {
+          "zh": "或者",
+          "pinyin": "huòzhě",
+          "ja": "あるいは、または",
+          "hskLevel": 3
+        },
+        {
+          "zh": "感谢",
+          "pinyin": "gǎnxiè",
+          "ja": "感謝する",
+          "hskLevel": 4
+        },
+        {
+          "zh": "菜单",
+          "pinyin": "càidān",
+          "ja": "メニュー、献立",
+          "hskLevel": 3
+        },
+        {
+          "zh": "打算",
+          "pinyin": "dǎsuàn",
+          "ja": "～するつもりだ、予定",
+          "hskLevel": 3
+        },
+        {
+          "zh": "简单",
+          "pinyin": "jiǎndān",
+          "ja": "簡単だ",
+          "hskLevel": 3
         }
       ]
     },
@@ -4688,6 +6206,54 @@
           "pinyin": "dāngjì",
           "ja": "旬である",
           "hskLevel": null
+        },
+        {
+          "zh": "麻烦",
+          "pinyin": "máfan",
+          "ja": "面倒だ、手間がかかる",
+          "hskLevel": 4
+        },
+        {
+          "zh": "西瓜",
+          "pinyin": "xīguā",
+          "ja": "スイカ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "受欢迎",
+          "pinyin": "shòu huānyíng",
+          "ja": "人気がある",
+          "hskLevel": null
+        },
+        {
+          "zh": "新鲜",
+          "pinyin": "xīnxiān",
+          "ja": "新鮮だ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "最近",
+          "pinyin": "zuìjìn",
+          "ja": "最近",
+          "hskLevel": 3
+        },
+        {
+          "zh": "确实",
+          "pinyin": "quèshí",
+          "ja": "確かに",
+          "hskLevel": 4
+        },
+        {
+          "zh": "折扣",
+          "pinyin": "zhékòu",
+          "ja": "割引",
+          "hskLevel": 5
+        },
+        {
+          "zh": "喉咙",
+          "pinyin": "hóulóng",
+          "ja": "喉",
+          "hskLevel": "7-9"
         }
       ]
     },
@@ -4828,6 +6394,54 @@
           "zh": "调料",
           "pinyin": "tiáoliào",
           "ja": "調味料",
+          "hskLevel": "7-9"
+        },
+        {
+          "zh": "价格",
+          "pinyin": "jiàgé",
+          "ja": "価格、値段",
+          "hskLevel": 4
+        },
+        {
+          "zh": "老板",
+          "pinyin": "lǎobǎn",
+          "ja": "店主、社長",
+          "hskLevel": 5
+        },
+        {
+          "zh": "西红柿",
+          "pinyin": "xīhóngshì",
+          "ja": "トマト",
+          "hskLevel": 4
+        },
+        {
+          "zh": "随便",
+          "pinyin": "suíbiàn",
+          "ja": "適当に、自由に",
+          "hskLevel": 4
+        },
+        {
+          "zh": "新鲜",
+          "pinyin": "xīnxiān",
+          "ja": "新鮮だ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "叶子",
+          "pinyin": "yèzi",
+          "ja": "葉",
+          "hskLevel": 4
+        },
+        {
+          "zh": "葱姜蒜",
+          "pinyin": "cōng jiāng suàn",
+          "ja": "ネギ・生姜・ニンニク",
+          "hskLevel": null
+        },
+        {
+          "zh": "顺路",
+          "pinyin": "shùnlù",
+          "ja": "ついでに、道すがら",
           "hskLevel": "7-9"
         }
       ]
@@ -4970,6 +6584,54 @@
           "pinyin": "wěihào",
           "ja": "電話番号の下4桁",
           "hskLevel": null
+        },
+        {
+          "zh": "好久",
+          "pinyin": "hǎojiǔ",
+          "ja": "久しい、長い間",
+          "hskLevel": 3
+        },
+        {
+          "zh": "蔬菜",
+          "pinyin": "shūcài",
+          "ja": "野菜",
+          "hskLevel": 5
+        },
+        {
+          "zh": "豆腐",
+          "pinyin": "dòufu",
+          "ja": "豆腐",
+          "hskLevel": 5
+        },
+        {
+          "zh": "小吃",
+          "pinyin": "xiǎochī",
+          "ja": "軽食、小吃",
+          "hskLevel": 4
+        },
+        {
+          "zh": "预计",
+          "pinyin": "yùjì",
+          "ja": "～の予定だ、見込む",
+          "hskLevel": 5
+        },
+        {
+          "zh": "小区",
+          "pinyin": "xiǎoqū",
+          "ja": "住宅団地、マンション群",
+          "hskLevel": 3
+        },
+        {
+          "zh": "核对",
+          "pinyin": "héduì",
+          "ja": "確認する、照合する",
+          "hskLevel": "7-9"
+        },
+        {
+          "zh": "放心",
+          "pinyin": "fàngxīn",
+          "ja": "安心する",
+          "hskLevel": 3
         }
       ]
     },
@@ -5110,6 +6772,54 @@
           "zh": "打包",
           "pinyin": "dǎbāo",
           "ja": "梱包する",
+          "hskLevel": 5
+        },
+        {
+          "zh": "显示",
+          "pinyin": "xiǎnshì",
+          "ja": "表示される",
+          "hskLevel": 5
+        },
+        {
+          "zh": "短信",
+          "pinyin": "duǎnxìn",
+          "ja": "SMS、ショートメッセージ",
+          "hskLevel": 4
+        },
+        {
+          "zh": "顺便",
+          "pinyin": "shùnbiàn",
+          "ja": "ついでに",
+          "hskLevel": 4
+        },
+        {
+          "zh": "寄",
+          "pinyin": "jì",
+          "ja": "送る、郵送する",
+          "hskLevel": 4
+        },
+        {
+          "zh": "压缩",
+          "pinyin": "yāsuō",
+          "ja": "圧縮する",
+          "hskLevel": 6
+        },
+        {
+          "zh": "普通",
+          "pinyin": "pǔtōng",
+          "ja": "普通だ、通常の",
+          "hskLevel": 4
+        },
+        {
+          "zh": "地址",
+          "pinyin": "dìzhǐ",
+          "ja": "住所",
+          "hskLevel": 4
+        },
+        {
+          "zh": "确认",
+          "pinyin": "quèrèn",
+          "ja": "確認する",
           "hskLevel": 5
         }
       ]
@@ -5252,6 +6962,54 @@
           "pinyin": "fángdōng",
           "ja": "大家",
           "hskLevel": 4
+        },
+        {
+          "zh": "最近",
+          "pinyin": "zuìjìn",
+          "ja": "最近",
+          "hskLevel": 3
+        },
+        {
+          "zh": "搬家",
+          "pinyin": "bānjiā",
+          "ja": "引っ越す",
+          "hskLevel": 3
+        },
+        {
+          "zh": "预算",
+          "pinyin": "yùsuàn",
+          "ja": "予算",
+          "hskLevel": "7-9"
+        },
+        {
+          "zh": "靠近",
+          "pinyin": "kàojìn",
+          "ja": "近い、近づく",
+          "hskLevel": 5
+        },
+        {
+          "zh": "隔音",
+          "pinyin": "géyīn",
+          "ja": "防音、遮音",
+          "hskLevel": null
+        },
+        {
+          "zh": "睡眠",
+          "pinyin": "shuìmián",
+          "ja": "睡眠",
+          "hskLevel": 5
+        },
+        {
+          "zh": "合同",
+          "pinyin": "hétóng",
+          "ja": "契約、契約書",
+          "hskLevel": 5
+        },
+        {
+          "zh": "条款",
+          "pinyin": "tiáokuǎn",
+          "ja": "条項",
+          "hskLevel": "7-9"
         }
       ]
     },
@@ -5393,6 +7151,54 @@
           "pinyin": "lóucéng",
           "ja": "階数、フロア",
           "hskLevel": null
+        },
+        {
+          "zh": "当然",
+          "pinyin": "dāngrán",
+          "ja": "もちろん",
+          "hskLevel": 3
+        },
+        {
+          "zh": "其他",
+          "pinyin": "qítā",
+          "ja": "その他、他の",
+          "hskLevel": 3
+        },
+        {
+          "zh": "打包",
+          "pinyin": "dǎbāo",
+          "ja": "梱包する、包む",
+          "hskLevel": 5
+        },
+        {
+          "zh": "清楚",
+          "pinyin": "qīngchu",
+          "ja": "はっきりしている",
+          "hskLevel": 3
+        },
+        {
+          "zh": "麻烦",
+          "pinyin": "máfan",
+          "ja": "面倒だ、大変だ",
+          "hskLevel": 4
+        },
+        {
+          "zh": "单独",
+          "pinyin": "dāndú",
+          "ja": "個別に、単独で",
+          "hskLevel": 5
+        },
+        {
+          "zh": "电梯",
+          "pinyin": "diàntī",
+          "ja": "エレベーター",
+          "hskLevel": 3
+        },
+        {
+          "zh": "放心",
+          "pinyin": "fàngxīn",
+          "ja": "安心する",
+          "hskLevel": 3
         }
       ]
     },
@@ -5534,6 +7340,54 @@
           "pinyin": "dǎ zhāohu",
           "ja": "挨拶する",
           "hskLevel": 4
+        },
+        {
+          "zh": "关系",
+          "pinyin": "guānxì",
+          "ja": "関係",
+          "hskLevel": 3
+        },
+        {
+          "zh": "阿姨",
+          "pinyin": "āyí",
+          "ja": "おばさん（年上女性への呼びかけ）",
+          "hskLevel": 3
+        },
+        {
+          "zh": "礼貌",
+          "pinyin": "lǐmào",
+          "ja": "礼儀正しい、礼儀",
+          "hskLevel": 4
+        },
+        {
+          "zh": "语气",
+          "pinyin": "yǔqì",
+          "ja": "言い方、口調",
+          "hskLevel": 5
+        },
+        {
+          "zh": "客气",
+          "pinyin": "kèqi",
+          "ja": "丁寧だ、遠慮する",
+          "hskLevel": 4
+        },
+        {
+          "zh": "钥匙",
+          "pinyin": "yàoshi",
+          "ja": "鍵",
+          "hskLevel": 4
+        },
+        {
+          "zh": "熟悉",
+          "pinyin": "shúxi",
+          "ja": "親しくなる、よく知っている",
+          "hskLevel": 4
+        },
+        {
+          "zh": "心意",
+          "pinyin": "xīnyì",
+          "ja": "気持ち、心遣い",
+          "hskLevel": "7-9"
         }
       ]
     },
@@ -5675,6 +7529,54 @@
           "pinyin": "tōulǎn",
           "ja": "サボる",
           "hskLevel": "7-9"
+        },
+        {
+          "zh": "周末",
+          "pinyin": "zhōumò",
+          "ja": "週末",
+          "hskLevel": 3
+        },
+        {
+          "zh": "窗户",
+          "pinyin": "chuānghu",
+          "ja": "窓",
+          "hskLevel": 4
+        },
+        {
+          "zh": "整理",
+          "pinyin": "zhěnglǐ",
+          "ja": "整理する、片付ける",
+          "hskLevel": 4
+        },
+        {
+          "zh": "打扫",
+          "pinyin": "dǎsǎo",
+          "ja": "掃除する",
+          "hskLevel": 3
+        },
+        {
+          "zh": "扔",
+          "pinyin": "rēng",
+          "ja": "捨てる、投げる",
+          "hskLevel": 4
+        },
+        {
+          "zh": "卫生间",
+          "pinyin": "wèishēngjiān",
+          "ja": "トイレ、浴室",
+          "hskLevel": 3
+        },
+        {
+          "zh": "干净",
+          "pinyin": "gānjìng",
+          "ja": "きれいだ、清潔だ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "轮流",
+          "pinyin": "lúnliú",
+          "ja": "交代で、順番に",
+          "hskLevel": 6
         }
       ]
     },
@@ -5816,6 +7718,54 @@
           "pinyin": "zhězhòu",
           "ja": "シワ",
           "hskLevel": null
+        },
+        {
+          "zh": "必须",
+          "pinyin": "bìxū",
+          "ja": "必ず～しなければならない",
+          "hskLevel": 3
+        },
+        {
+          "zh": "分开",
+          "pinyin": "fēnkāi",
+          "ja": "分ける、別々にする",
+          "hskLevel": 3
+        },
+        {
+          "zh": "洗衣机",
+          "pinyin": "xǐyījī",
+          "ja": "洗濯機",
+          "hskLevel": 3
+        },
+        {
+          "zh": "阳台",
+          "pinyin": "yángtái",
+          "ja": "ベランダ、バルコニー",
+          "hskLevel": 5
+        },
+        {
+          "zh": "空间",
+          "pinyin": "kōngjiān",
+          "ja": "スペース、空間",
+          "hskLevel": 5
+        },
+        {
+          "zh": "缩水",
+          "pinyin": "suōshuǐ",
+          "ja": "（洗濯で）縮む",
+          "hskLevel": "7-9"
+        },
+        {
+          "zh": "闹钟",
+          "pinyin": "nàozhōng",
+          "ja": "目覚まし時計、アラーム",
+          "hskLevel": 5
+        },
+        {
+          "zh": "熨",
+          "pinyin": "yùn",
+          "ja": "アイロンをかける",
+          "hskLevel": "7-9"
         }
       ]
     },
@@ -5957,6 +7907,54 @@
           "pinyin": "bèifèn",
           "ja": "バックアップする",
           "hskLevel": "7-9"
+        },
+        {
+          "zh": "大概",
+          "pinyin": "dàgài",
+          "ja": "だいたい、約",
+          "hskLevel": 3
+        },
+        {
+          "zh": "需要",
+          "pinyin": "xūyào",
+          "ja": "必要だ、要る",
+          "hskLevel": 3
+        },
+        {
+          "zh": "换",
+          "pinyin": "huàn",
+          "ja": "交換する、替える",
+          "hskLevel": 3
+        },
+        {
+          "zh": "包括",
+          "pinyin": "bāokuò",
+          "ja": "含む、含まれている",
+          "hskLevel": 5
+        },
+        {
+          "zh": "办法",
+          "pinyin": "bànfǎ",
+          "ja": "方法",
+          "hskLevel": 3
+        },
+        {
+          "zh": "普通",
+          "pinyin": "pǔtōng",
+          "ja": "普通の",
+          "hskLevel": 4
+        },
+        {
+          "zh": "质量",
+          "pinyin": "zhìliàng",
+          "ja": "品質",
+          "hskLevel": 4
+        },
+        {
+          "zh": "资料",
+          "pinyin": "zīliào",
+          "ja": "データ、資料",
+          "hskLevel": 4
         }
       ]
     },
@@ -6098,6 +8096,54 @@
           "pinyin": "qiānmíng",
           "ja": "署名する",
           "hskLevel": 5
+        },
+        {
+          "zh": "银行",
+          "pinyin": "yínháng",
+          "ja": "銀行",
+          "hskLevel": 3
+        },
+        {
+          "zh": "护照",
+          "pinyin": "hùzhào",
+          "ja": "パスポート",
+          "hskLevel": 3
+        },
+        {
+          "zh": "文件",
+          "pinyin": "wénjiàn",
+          "ja": "書類、ファイル",
+          "hskLevel": 4
+        },
+        {
+          "zh": "地址",
+          "pinyin": "dìzhǐ",
+          "ja": "住所",
+          "hskLevel": 4
+        },
+        {
+          "zh": "工资",
+          "pinyin": "gōngzī",
+          "ja": "給料",
+          "hskLevel": 4
+        },
+        {
+          "zh": "支付",
+          "pinyin": "zhīfù",
+          "ja": "支払う、決済する",
+          "hskLevel": 4
+        },
+        {
+          "zh": "现金",
+          "pinyin": "xiànjīn",
+          "ja": "現金",
+          "hskLevel": 4
+        },
+        {
+          "zh": "密码",
+          "pinyin": "mìmǎ",
+          "ja": "暗証番号、パスワード",
+          "hskLevel": 4
         }
       ]
     },
@@ -6239,6 +8285,54 @@
           "pinyin": "jīn'é",
           "ja": "金額",
           "hskLevel": 6
+        },
+        {
+          "zh": "左右",
+          "pinyin": "zuǒyòu",
+          "ja": "約、～ほど",
+          "hskLevel": 4
+        },
+        {
+          "zh": "不过",
+          "pinyin": "búguò",
+          "ja": "ただし、しかし",
+          "hskLevel": 4
+        },
+        {
+          "zh": "好像",
+          "pinyin": "hǎoxiàng",
+          "ja": "～のようだ、みたいだ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "银行",
+          "pinyin": "yínháng",
+          "ja": "銀行",
+          "hskLevel": 3
+        },
+        {
+          "zh": "需要",
+          "pinyin": "xūyào",
+          "ja": "必要だ、要る",
+          "hskLevel": 3
+        },
+        {
+          "zh": "手续费",
+          "pinyin": "shǒuxùfèi",
+          "ja": "手数料",
+          "hskLevel": null
+        },
+        {
+          "zh": "正好",
+          "pinyin": "zhènghǎo",
+          "ja": "ちょうど",
+          "hskLevel": 4
+        },
+        {
+          "zh": "愉快",
+          "pinyin": "yúkuài",
+          "ja": "楽しい、愉快だ",
+          "hskLevel": 4
         }
       ]
     },
@@ -6380,6 +8474,54 @@
           "pinyin": "shōujiànrén",
           "ja": "受取人",
           "hskLevel": null
+        },
+        {
+          "zh": "普通",
+          "pinyin": "pǔtōng",
+          "ja": "普通の、通常の",
+          "hskLevel": 4
+        },
+        {
+          "zh": "安全",
+          "pinyin": "ānquán",
+          "ja": "安全だ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "一般",
+          "pinyin": "yìbān",
+          "ja": "一般に、通常",
+          "hskLevel": 3
+        },
+        {
+          "zh": "照片",
+          "pinyin": "zhàopiàn",
+          "ja": "写真",
+          "hskLevel": 3
+        },
+        {
+          "zh": "邮费",
+          "pinyin": "yóufèi",
+          "ja": "郵送料",
+          "hskLevel": null
+        },
+        {
+          "zh": "地址",
+          "pinyin": "dìzhǐ",
+          "ja": "住所",
+          "hskLevel": 4
+        },
+        {
+          "zh": "联系",
+          "pinyin": "liánxì",
+          "ja": "連絡する",
+          "hskLevel": 4
+        },
+        {
+          "zh": "保存",
+          "pinyin": "bǎocún",
+          "ja": "保管する、保存する",
+          "hskLevel": 5
         }
       ]
     },
@@ -6521,6 +8663,54 @@
           "pinyin": "qīngshuǎng",
           "ja": "爽やかな、すっきりした",
           "hskLevel": null
+        },
+        {
+          "zh": "短",
+          "pinyin": "duǎn",
+          "ja": "短い",
+          "hskLevel": 3
+        },
+        {
+          "zh": "留",
+          "pinyin": "liú",
+          "ja": "残す",
+          "hskLevel": 4
+        },
+        {
+          "zh": "最近",
+          "pinyin": "zuìjìn",
+          "ja": "最近",
+          "hskLevel": 3
+        },
+        {
+          "zh": "头发",
+          "pinyin": "tóufa",
+          "ja": "髪",
+          "hskLevel": 3
+        },
+        {
+          "zh": "建议",
+          "pinyin": "jiànyì",
+          "ja": "アドバイス、おすすめする",
+          "hskLevel": 4
+        },
+        {
+          "zh": "注意",
+          "pinyin": "zhùyì",
+          "ja": "気をつける",
+          "hskLevel": 3
+        },
+        {
+          "zh": "想象",
+          "pinyin": "xiǎngxiàng",
+          "ja": "想像する",
+          "hskLevel": 5
+        },
+        {
+          "zh": "优惠",
+          "pinyin": "yōuhuì",
+          "ja": "割引、特典",
+          "hskLevel": 5
         }
       ]
     },
@@ -6662,6 +8852,54 @@
           "pinyin": "áoyè",
           "ja": "夜更かしする",
           "hskLevel": 5
+        },
+        {
+          "zh": "最近",
+          "pinyin": "zuìjìn",
+          "ja": "最近",
+          "hskLevel": 3
+        },
+        {
+          "zh": "注意",
+          "pinyin": "zhùyì",
+          "ja": "気をつける",
+          "hskLevel": 3
+        },
+        {
+          "zh": "成分",
+          "pinyin": "chéngfèn",
+          "ja": "成分",
+          "hskLevel": 5
+        },
+        {
+          "zh": "简单",
+          "pinyin": "jiǎndān",
+          "ja": "シンプルだ、簡単だ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "紫外线",
+          "pinyin": "zǐwàixiàn",
+          "ja": "紫外線",
+          "hskLevel": null
+        },
+        {
+          "zh": "忘记",
+          "pinyin": "wàngjì",
+          "ja": "忘れる",
+          "hskLevel": 3
+        },
+        {
+          "zh": "睡眠",
+          "pinyin": "shuìmián",
+          "ja": "睡眠",
+          "hskLevel": 5
+        },
+        {
+          "zh": "有效",
+          "pinyin": "yǒuxiào",
+          "ja": "効果がある",
+          "hskLevel": 4
         }
       ]
     },
@@ -6802,6 +9040,54 @@
           "zh": "打折",
           "pinyin": "dǎzhé",
           "ja": "割引する",
+          "hskLevel": 4
+        },
+        {
+          "zh": "平时",
+          "pinyin": "píngshí",
+          "ja": "普段",
+          "hskLevel": 3
+        },
+        {
+          "zh": "公里",
+          "pinyin": "gōnglǐ",
+          "ja": "キロメートル",
+          "hskLevel": 4
+        },
+        {
+          "zh": "建议",
+          "pinyin": "jiànyì",
+          "ja": "おすすめする、アドバイス",
+          "hskLevel": 4
+        },
+        {
+          "zh": "软",
+          "pinyin": "ruǎn",
+          "ja": "柔らかい",
+          "hskLevel": 5
+        },
+        {
+          "zh": "碰",
+          "pinyin": "pèng",
+          "ja": "当たる、触れる",
+          "hskLevel": 5
+        },
+        {
+          "zh": "感觉",
+          "pinyin": "gǎnjué",
+          "ja": "感触、感じる",
+          "hskLevel": 4
+        },
+        {
+          "zh": "袜子",
+          "pinyin": "wàzi",
+          "ja": "靴下",
+          "hskLevel": 4
+        },
+        {
+          "zh": "支付",
+          "pinyin": "zhīfù",
+          "ja": "支払う、決済する",
           "hskLevel": 4
         }
       ]
@@ -6944,6 +9230,54 @@
           "pinyin": "lánguāng",
           "ja": "ブルーライト",
           "hskLevel": null
+        },
+        {
+          "zh": "检查",
+          "pinyin": "jiǎnchá",
+          "ja": "検査する、確認する",
+          "hskLevel": 3
+        },
+        {
+          "zh": "最近",
+          "pinyin": "zuìjìn",
+          "ja": "最近",
+          "hskLevel": 3
+        },
+        {
+          "zh": "增加",
+          "pinyin": "zēngjiā",
+          "ja": "増える、上がる",
+          "hskLevel": 4
+        },
+        {
+          "zh": "难怪",
+          "pinyin": "nánguài",
+          "ja": "どうりで～なわけだ",
+          "hskLevel": "7-9"
+        },
+        {
+          "zh": "金属",
+          "pinyin": "jīnshǔ",
+          "ja": "金属",
+          "hskLevel": 6
+        },
+        {
+          "zh": "塑料",
+          "pinyin": "sùliào",
+          "ja": "プラスチック",
+          "hskLevel": 4
+        },
+        {
+          "zh": "调整",
+          "pinyin": "tiáozhěng",
+          "ja": "調整する",
+          "hskLevel": 5
+        },
+        {
+          "zh": "免费",
+          "pinyin": "miǎnfèi",
+          "ja": "無料だ",
+          "hskLevel": 4
         }
       ]
     },
@@ -7085,6 +9419,54 @@
           "pinyin": "hèkǎ",
           "ja": "メッセージカード",
           "hskLevel": null
+        },
+        {
+          "zh": "传统",
+          "pinyin": "chuántǒng",
+          "ja": "伝統的だ、伝統",
+          "hskLevel": 5
+        },
+        {
+          "zh": "适合",
+          "pinyin": "shìhé",
+          "ja": "合う、ふさわしい",
+          "hskLevel": 4
+        },
+        {
+          "zh": "金属",
+          "pinyin": "jīnshǔ",
+          "ja": "金属",
+          "hskLevel": 6
+        },
+        {
+          "zh": "防水",
+          "pinyin": "fángshuǐ",
+          "ja": "防水",
+          "hskLevel": null
+        },
+        {
+          "zh": "价格",
+          "pinyin": "jiàgé",
+          "ja": "価格、値段",
+          "hskLevel": 4
+        },
+        {
+          "zh": "包装",
+          "pinyin": "bāozhuāng",
+          "ja": "包装する",
+          "hskLevel": 5
+        },
+        {
+          "zh": "祝福",
+          "pinyin": "zhùfú",
+          "ja": "お祝い、祝福する",
+          "hskLevel": 6
+        },
+        {
+          "zh": "感动",
+          "pinyin": "gǎndòng",
+          "ja": "感動する",
+          "hskLevel": 4
         }
       ]
     },
@@ -7225,6 +9607,54 @@
           "zh": "排队",
           "pinyin": "páiduì",
           "ja": "列に並ぶ",
+          "hskLevel": 4
+        },
+        {
+          "zh": "最近",
+          "pinyin": "zuìjìn",
+          "ja": "最近",
+          "hskLevel": 3
+        },
+        {
+          "zh": "作业",
+          "pinyin": "zuòyè",
+          "ja": "課題・宿題",
+          "hskLevel": 3
+        },
+        {
+          "zh": "清楚",
+          "pinyin": "qīngchu",
+          "ja": "はっきりしている、分かりやすい",
+          "hskLevel": 3
+        },
+        {
+          "zh": "参加",
+          "pinyin": "cānjiā",
+          "ja": "参加する",
+          "hskLevel": 3
+        },
+        {
+          "zh": "加入",
+          "pinyin": "jiārù",
+          "ja": "加入する、入る",
+          "hskLevel": 4
+        },
+        {
+          "zh": "训练",
+          "pinyin": "xùnliàn",
+          "ja": "訓練・練習する",
+          "hskLevel": 5
+        },
+        {
+          "zh": "难怪",
+          "pinyin": "nánguài",
+          "ja": "どうりで〜なわけだ",
+          "hskLevel": "7-9"
+        },
+        {
+          "zh": "提前",
+          "pinyin": "tíqián",
+          "ja": "前倒しにする、早めに",
           "hskLevel": 4
         }
       ]
@@ -7367,6 +9797,54 @@
           "pinyin": "fāhuī",
           "ja": "発揮する",
           "hskLevel": 5
+        },
+        {
+          "zh": "生词",
+          "pinyin": "shēngcí",
+          "ja": "新出単語",
+          "hskLevel": null
+        },
+        {
+          "zh": "语法",
+          "pinyin": "yǔfǎ",
+          "ja": "文法",
+          "hskLevel": 4
+        },
+        {
+          "zh": "建议",
+          "pinyin": "jiànyì",
+          "ja": "提案・アドバイス（する）",
+          "hskLevel": 4
+        },
+        {
+          "zh": "坚持",
+          "pinyin": "jiānchí",
+          "ja": "続ける、堅持する",
+          "hskLevel": 3
+        },
+        {
+          "zh": "阅读",
+          "pinyin": "yuèdú",
+          "ja": "読解、読む",
+          "hskLevel": 4
+        },
+        {
+          "zh": "答案",
+          "pinyin": "dá’àn",
+          "ja": "答え",
+          "hskLevel": 4
+        },
+        {
+          "zh": "丰富",
+          "pinyin": "fēngfù",
+          "ja": "豊かである",
+          "hskLevel": 4
+        },
+        {
+          "zh": "熬夜",
+          "pinyin": "áoyè",
+          "ja": "夜更かしする",
+          "hskLevel": 5
         }
       ]
     },
@@ -7508,6 +9986,54 @@
           "pinyin": "lùnwén",
           "ja": "論文",
           "hskLevel": 5
+        },
+        {
+          "zh": "小说",
+          "pinyin": "xiǎoshuō",
+          "ja": "小説",
+          "hskLevel": 4
+        },
+        {
+          "zh": "安静",
+          "pinyin": "ānjìng",
+          "ja": "静かである",
+          "hskLevel": 3
+        },
+        {
+          "zh": "座位",
+          "pinyin": "zuòwèi",
+          "ja": "席",
+          "hskLevel": 4
+        },
+        {
+          "zh": "需要",
+          "pinyin": "xūyào",
+          "ja": "必要である、〜する必要がある",
+          "hskLevel": 3
+        },
+        {
+          "zh": "资料",
+          "pinyin": "zīliào",
+          "ja": "資料",
+          "hskLevel": 4
+        },
+        {
+          "zh": "数据库",
+          "pinyin": "shùjùkù",
+          "ja": "データベース",
+          "hskLevel": "7-9"
+        },
+        {
+          "zh": "周末",
+          "pinyin": "zhōumò",
+          "ja": "週末",
+          "hskLevel": 3
+        },
+        {
+          "zh": "建议",
+          "pinyin": "jiànyì",
+          "ja": "提案・アドバイス（する）",
+          "hskLevel": 4
         }
       ]
     },
@@ -7649,6 +10175,54 @@
           "pinyin": "bàomíng",
           "ja": "申し込む",
           "hskLevel": 4
+        },
+        {
+          "zh": "数据分析",
+          "pinyin": "shùjù fēnxī",
+          "ja": "データ分析",
+          "hskLevel": null
+        },
+        {
+          "zh": "错过",
+          "pinyin": "cuòguò",
+          "ja": "見逃す、逃す",
+          "hskLevel": 4
+        },
+        {
+          "zh": "随时",
+          "pinyin": "suíshí",
+          "ja": "いつでも",
+          "hskLevel": 5
+        },
+        {
+          "zh": "布置",
+          "pinyin": "bùzhì",
+          "ja": "（課題などを）出す、配置する",
+          "hskLevel": 6
+        },
+        {
+          "zh": "作业",
+          "pinyin": "zuòyè",
+          "ja": "課題・宿題",
+          "hskLevel": 3
+        },
+        {
+          "zh": "容易",
+          "pinyin": "róngyì",
+          "ja": "〜しやすい、簡単である",
+          "hskLevel": 3
+        },
+        {
+          "zh": "静音",
+          "pinyin": "jìngyīn",
+          "ja": "マナーモード・消音",
+          "hskLevel": null
+        },
+        {
+          "zh": "链接",
+          "pinyin": "liànjiē",
+          "ja": "リンク",
+          "hskLevel": 6
         }
       ]
     },
@@ -7790,6 +10364,54 @@
           "pinyin": "zìmù",
           "ja": "字幕",
           "hskLevel": 6
+        },
+        {
+          "zh": "聊",
+          "pinyin": "liáo",
+          "ja": "おしゃべりする、話す",
+          "hskLevel": 3
+        },
+        {
+          "zh": "日常生活",
+          "pinyin": "rìcháng shēnghuó",
+          "ja": "日常生活",
+          "hskLevel": null
+        },
+        {
+          "zh": "推荐",
+          "pinyin": "tuījiàn",
+          "ja": "おすすめする、推薦する",
+          "hskLevel": 5
+        },
+        {
+          "zh": "解释",
+          "pinyin": "jiěshì",
+          "ja": "説明する",
+          "hskLevel": 4
+        },
+        {
+          "zh": "约",
+          "pinyin": "yuē",
+          "ja": "約束する、待ち合わせる",
+          "hskLevel": 4
+        },
+        {
+          "zh": "作文",
+          "pinyin": "zuòwén",
+          "ja": "作文",
+          "hskLevel": 4
+        },
+        {
+          "zh": "最近",
+          "pinyin": "zuìjìn",
+          "ja": "最近",
+          "hskLevel": 3
+        },
+        {
+          "zh": "不见不散",
+          "pinyin": "bújiàn-búsàn",
+          "ja": "必ず会いましょう（会うまで待つ）",
+          "hskLevel": null
         }
       ]
     },
@@ -7931,6 +10553,54 @@
           "pinyin": "chōuti",
           "ja": "引き出し",
           "hskLevel": "7-9"
+        },
+        {
+          "zh": "邮箱",
+          "pinyin": "yóuxiāng",
+          "ja": "メール（アドレス）",
+          "hskLevel": 3
+        },
+        {
+          "zh": "好像",
+          "pinyin": "hǎoxiàng",
+          "ja": "〜のようだ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "文件",
+          "pinyin": "wénjiàn",
+          "ja": "書類・ファイル",
+          "hskLevel": 4
+        },
+        {
+          "zh": "整理",
+          "pinyin": "zhěnglǐ",
+          "ja": "整理する",
+          "hskLevel": 4
+        },
+        {
+          "zh": "重要",
+          "pinyin": "zhòngyào",
+          "ja": "重要である",
+          "hskLevel": 3
+        },
+        {
+          "zh": "空调",
+          "pinyin": "kōngtiáo",
+          "ja": "エアコン",
+          "hskLevel": 3
+        },
+        {
+          "zh": "放心",
+          "pinyin": "fàngxīn",
+          "ja": "安心する",
+          "hskLevel": 3
+        },
+        {
+          "zh": "接电话",
+          "pinyin": "jiē diànhuà",
+          "ja": "電話に出る・受ける",
+          "hskLevel": null
         }
       ]
     },
@@ -8072,6 +10742,54 @@
           "pinyin": "tiáoxiū",
           "ja": "代休を取る",
           "hskLevel": null
+        },
+        {
+          "zh": "没办法",
+          "pinyin": "méi bànfǎ",
+          "ja": "仕方がない",
+          "hskLevel": null
+        },
+        {
+          "zh": "需要",
+          "pinyin": "xūyào",
+          "ja": "必要である、〜する必要がある",
+          "hskLevel": 3
+        },
+        {
+          "zh": "检查",
+          "pinyin": "jiǎnchá",
+          "ja": "確認・点検する",
+          "hskLevel": 3
+        },
+        {
+          "zh": "合作",
+          "pinyin": "hézuò",
+          "ja": "協力する",
+          "hskLevel": 5
+        },
+        {
+          "zh": "随便",
+          "pinyin": "suíbiàn",
+          "ja": "何でもよい、勝手に",
+          "hskLevel": 4
+        },
+        {
+          "zh": "清淡",
+          "pinyin": "qīngdàn",
+          "ja": "あっさりしている",
+          "hskLevel": 6
+        },
+        {
+          "zh": "粥",
+          "pinyin": "zhōu",
+          "ja": "お粥",
+          "hskLevel": 6
+        },
+        {
+          "zh": "重要",
+          "pinyin": "zhòngyào",
+          "ja": "重要である",
+          "hskLevel": 3
         }
       ]
     },
@@ -8212,6 +10930,54 @@
           "zh": "年假",
           "pinyin": "niánjià",
           "ja": "有給休暇、年次休暇",
+          "hskLevel": null
+        },
+        {
+          "zh": "父母",
+          "pinyin": "fùmǔ",
+          "ja": "両親",
+          "hskLevel": 4
+        },
+        {
+          "zh": "陪",
+          "pinyin": "péi",
+          "ja": "付き添う、一緒に行く",
+          "hskLevel": 4
+        },
+        {
+          "zh": "检查",
+          "pinyin": "jiǎnchá",
+          "ja": "検査・点検する",
+          "hskLevel": 3
+        },
+        {
+          "zh": "系统",
+          "pinyin": "xìtǒng",
+          "ja": "システム",
+          "hskLevel": 5
+        },
+        {
+          "zh": "提交",
+          "pinyin": "tíjiāo",
+          "ja": "提出する",
+          "hskLevel": 5
+        },
+        {
+          "zh": "工资",
+          "pinyin": "gōngzī",
+          "ja": "給料",
+          "hskLevel": 4
+        },
+        {
+          "zh": "照顾",
+          "pinyin": "zhàogù",
+          "ja": "世話をする、大切にする",
+          "hskLevel": 3
+        },
+        {
+          "zh": "急事",
+          "pinyin": "jíshì",
+          "ja": "急用",
           "hskLevel": null
         }
       ]
@@ -8354,6 +11120,54 @@
           "pinyin": "fāpiào",
           "ja": "領収書、インボイス",
           "hskLevel": 6
+        },
+        {
+          "zh": "顺便",
+          "pinyin": "shùnbiàn",
+          "ja": "ついでに",
+          "hskLevel": 4
+        },
+        {
+          "zh": "订",
+          "pinyin": "dìng",
+          "ja": "予約する",
+          "hskLevel": 4
+        },
+        {
+          "zh": "宣传",
+          "pinyin": "xuānchuán",
+          "ja": "宣伝する",
+          "hskLevel": 5
+        },
+        {
+          "zh": "费用",
+          "pinyin": "fèiyong",
+          "ja": "費用",
+          "hskLevel": 4
+        },
+        {
+          "zh": "行李箱",
+          "pinyin": "xínglixiāng",
+          "ja": "スーツケース",
+          "hskLevel": null
+        },
+        {
+          "zh": "提醒",
+          "pinyin": "tíxǐng",
+          "ja": "思い出させる、注意を促す",
+          "hskLevel": 4
+        },
+        {
+          "zh": "报告",
+          "pinyin": "bàogào",
+          "ja": "報告書、報告する",
+          "hskLevel": 5
+        },
+        {
+          "zh": "顺利",
+          "pinyin": "shùnlì",
+          "ja": "順調である、うまくいく",
+          "hskLevel": 4
         }
       ]
     },
@@ -8495,6 +11309,54 @@
           "pinyin": "xīnshuǐ",
           "ja": "給与",
           "hskLevel": 6
+        },
+        {
+          "zh": "简单",
+          "pinyin": "jiǎndān",
+          "ja": "簡単である、簡潔に",
+          "hskLevel": 3
+        },
+        {
+          "zh": "业务",
+          "pinyin": "yèwù",
+          "ja": "業務・事業",
+          "hskLevel": 5
+        },
+        {
+          "zh": "一致",
+          "pinyin": "yízhì",
+          "ja": "一致している",
+          "hskLevel": 5
+        },
+        {
+          "zh": "沟通",
+          "pinyin": "gōutōng",
+          "ja": "コミュニケーションを取る",
+          "hskLevel": 5
+        },
+        {
+          "zh": "团队",
+          "pinyin": "tuánduì",
+          "ja": "チーム",
+          "hskLevel": 5
+        },
+        {
+          "zh": "差不多",
+          "pinyin": "chàbuduō",
+          "ja": "ほぼ同じ、だいたい",
+          "hskLevel": 3
+        },
+        {
+          "zh": "商量",
+          "pinyin": "shāngliang",
+          "ja": "相談する",
+          "hskLevel": 4
+        },
+        {
+          "zh": "培训",
+          "pinyin": "péixùn",
+          "ja": "研修・訓練（する）",
+          "hskLevel": 5
         }
       ]
     },
@@ -8636,6 +11498,54 @@
           "pinyin": "jiārù",
           "ja": "加入する、加わる",
           "hskLevel": 4
+        },
+        {
+          "zh": "办公室",
+          "pinyin": "bàngōngshì",
+          "ja": "オフィス",
+          "hskLevel": 3
+        },
+        {
+          "zh": "窗边",
+          "pinyin": "chuāngbiān",
+          "ja": "窓際",
+          "hskLevel": null
+        },
+        {
+          "zh": "洗手间",
+          "pinyin": "xǐshǒujiān",
+          "ja": "トイレ",
+          "hskLevel": 2
+        },
+        {
+          "zh": "尽头",
+          "pinyin": "jìntóu",
+          "ja": "突き当たり、行き止まり",
+          "hskLevel": "7-9"
+        },
+        {
+          "zh": "随时",
+          "pinyin": "suíshí",
+          "ja": "いつでも",
+          "hskLevel": 5
+        },
+        {
+          "zh": "熟悉",
+          "pinyin": "shúxi",
+          "ja": "慣れている、詳しい",
+          "hskLevel": 4
+        },
+        {
+          "zh": "系统",
+          "pinyin": "xìtǒng",
+          "ja": "システム",
+          "hskLevel": 5
+        },
+        {
+          "zh": "下班",
+          "pinyin": "xiàbān",
+          "ja": "退勤する、仕事が終わる",
+          "hskLevel": 1
         }
       ]
     },
@@ -8777,6 +11687,54 @@
           "pinyin": "yílòu",
           "ja": "漏れ",
           "hskLevel": "7-9"
+        },
+        {
+          "zh": "确认",
+          "pinyin": "quèrèn",
+          "ja": "確認する",
+          "hskLevel": 5
+        },
+        {
+          "zh": "目标",
+          "pinyin": "mùbiāo",
+          "ja": "目標",
+          "hskLevel": 4
+        },
+        {
+          "zh": "阶段",
+          "pinyin": "jiēduàn",
+          "ja": "段階",
+          "hskLevel": 5
+        },
+        {
+          "zh": "负责",
+          "pinyin": "fùzé",
+          "ja": "担当する、責任を持つ",
+          "hskLevel": 4
+        },
+        {
+          "zh": "方案",
+          "pinyin": "fāng’àn",
+          "ja": "案、プラン",
+          "hskLevel": 5
+        },
+        {
+          "zh": "调整",
+          "pinyin": "tiáozhěng",
+          "ja": "調整する",
+          "hskLevel": 5
+        },
+        {
+          "zh": "尽量",
+          "pinyin": "jǐnliàng",
+          "ja": "できるだけ",
+          "hskLevel": 5
+        },
+        {
+          "zh": "任务",
+          "pinyin": "rènwu",
+          "ja": "任務・タスク",
+          "hskLevel": 4
         }
       ]
     },
@@ -8917,6 +11875,54 @@
           "zh": "恢复",
           "pinyin": "huīfù",
           "ja": "復元する",
+          "hskLevel": 5
+        },
+        {
+          "zh": "突然",
+          "pinyin": "tūrán",
+          "ja": "突然、急に",
+          "hskLevel": 3
+        },
+        {
+          "zh": "文件",
+          "pinyin": "wénjiàn",
+          "ja": "ファイル・書類",
+          "hskLevel": 4
+        },
+        {
+          "zh": "程序",
+          "pinyin": "chéngxù",
+          "ja": "プログラム",
+          "hskLevel": 5
+        },
+        {
+          "zh": "着急",
+          "pinyin": "zháojí",
+          "ja": "慌てる、焦る",
+          "hskLevel": 3
+        },
+        {
+          "zh": "来得及",
+          "pinyin": "láidejí",
+          "ja": "間に合う",
+          "hskLevel": 4
+        },
+        {
+          "zh": "重新启动",
+          "pinyin": "chóngxīn qǐdòng",
+          "ja": "再起動する",
+          "hskLevel": null
+        },
+        {
+          "zh": "维修",
+          "pinyin": "wéixiū",
+          "ja": "修理する",
+          "hskLevel": 5
+        },
+        {
+          "zh": "定期",
+          "pinyin": "dìngqī",
+          "ja": "定期的に",
           "hskLevel": 5
         }
       ]
@@ -9059,6 +12065,54 @@
           "pinyin": "yōuhuìquàn",
           "ja": "クーポン",
           "hskLevel": null
+        },
+        {
+          "zh": "外套",
+          "pinyin": "wàitào",
+          "ja": "コート・上着",
+          "hskLevel": 4
+        },
+        {
+          "zh": "袖子",
+          "pinyin": "xiùzi",
+          "ja": "袖",
+          "hskLevel": 6
+        },
+        {
+          "zh": "麻烦",
+          "pinyin": "máfan",
+          "ja": "面倒である、手間がかかる",
+          "hskLevel": 4
+        },
+        {
+          "zh": "合适",
+          "pinyin": "héshì",
+          "ja": "合っている、適している",
+          "hskLevel": 3
+        },
+        {
+          "zh": "担心",
+          "pinyin": "dānxīn",
+          "ja": "心配する",
+          "hskLevel": 3
+        },
+        {
+          "zh": "尺寸",
+          "pinyin": "chǐcùn",
+          "ja": "サイズ・寸法",
+          "hskLevel": 6
+        },
+        {
+          "zh": "快递",
+          "pinyin": "kuàidì",
+          "ja": "宅配便",
+          "hskLevel": 4
+        },
+        {
+          "zh": "划算",
+          "pinyin": "huásuàn",
+          "ja": "お得である、割に合う",
+          "hskLevel": "7-9"
         }
       ]
     },
@@ -9200,6 +12254,54 @@
           "pinyin": "gōngkāi",
           "ja": "公開する",
           "hskLevel": 6
+        },
+        {
+          "zh": "大概",
+          "pinyin": "dàgài",
+          "ja": "だいたい、おおよそ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "不知不觉",
+          "pinyin": "bùzhī-bùjué",
+          "ja": "知らないうちに",
+          "hskLevel": "7-9"
+        },
+        {
+          "zh": "短视频",
+          "pinyin": "duǎn shìpín",
+          "ja": "ショート動画",
+          "hskLevel": null
+        },
+        {
+          "zh": "有效",
+          "pinyin": "yǒuxiào",
+          "ja": "効果がある",
+          "hskLevel": 4
+        },
+        {
+          "zh": "习惯",
+          "pinyin": "xíguàn",
+          "ja": "慣れる、習慣",
+          "hskLevel": 3
+        },
+        {
+          "zh": "信息",
+          "pinyin": "xìnxī",
+          "ja": "情報",
+          "hskLevel": 4
+        },
+        {
+          "zh": "分辨",
+          "pinyin": "fēnbiàn",
+          "ja": "見分ける、識別する",
+          "hskLevel": "7-9"
+        },
+        {
+          "zh": "偶尔",
+          "pinyin": "ǒu’ěr",
+          "ja": "時々、たまに",
+          "hskLevel": 4
         }
       ]
     },
@@ -9341,6 +12443,54 @@
           "pinyin": "jùlí",
           "ja": "距離",
           "hskLevel": 4
+        },
+        {
+          "zh": "父母",
+          "pinyin": "fùmǔ",
+          "ja": "両親",
+          "hskLevel": 4
+        },
+        {
+          "zh": "方便",
+          "pinyin": "fāngbiàn",
+          "ja": "便利である、都合がよい",
+          "hskLevel": 3
+        },
+        {
+          "zh": "网络",
+          "pinyin": "wǎngluò",
+          "ja": "ネットワーク",
+          "hskLevel": 5
+        },
+        {
+          "zh": "画面",
+          "pinyin": "huàmiàn",
+          "ja": "画面・映像",
+          "hskLevel": 5
+        },
+        {
+          "zh": "断断续续",
+          "pinyin": "duànduànxùxù",
+          "ja": "途切れ途切れである",
+          "hskLevel": "7-9"
+        },
+        {
+          "zh": "无线网",
+          "pinyin": "wúxiànwǎng",
+          "ja": "無線ネットワーク（Wi-Fi）",
+          "hskLevel": null
+        },
+        {
+          "zh": "收拾",
+          "pinyin": "shōushi",
+          "ja": "片付ける",
+          "hskLevel": 4
+        },
+        {
+          "zh": "操作",
+          "pinyin": "cāozuò",
+          "ja": "操作する",
+          "hskLevel": 5
         }
       ]
     },
@@ -9482,6 +12632,54 @@
           "pinyin": "fàngsōng",
           "ja": "リラックスする",
           "hskLevel": 4
+        },
+        {
+          "zh": "周末",
+          "pinyin": "zhōumò",
+          "ja": "週末",
+          "hskLevel": 3
+        },
+        {
+          "zh": "游戏",
+          "pinyin": "yóuxì",
+          "ja": "ゲーム",
+          "hskLevel": 3
+        },
+        {
+          "zh": "熟悉",
+          "pinyin": "shúxi",
+          "ja": "慣れている、詳しい",
+          "hskLevel": 4
+        },
+        {
+          "zh": "容易",
+          "pinyin": "róngyì",
+          "ja": "簡単である、〜しやすい",
+          "hskLevel": 3
+        },
+        {
+          "zh": "影响",
+          "pinyin": "yǐngxiǎng",
+          "ja": "影響する、影響",
+          "hskLevel": 3
+        },
+        {
+          "zh": "睡眠",
+          "pinyin": "shuìmián",
+          "ja": "睡眠",
+          "hskLevel": 5
+        },
+        {
+          "zh": "生气",
+          "pinyin": "shēngqì",
+          "ja": "怒る",
+          "hskLevel": 3
+        },
+        {
+          "zh": "吵架",
+          "pinyin": "chǎojià",
+          "ja": "けんかする",
+          "hskLevel": 6
         }
       ]
     },
@@ -9623,6 +12821,54 @@
           "pinyin": "gǎiqī",
           "ja": "日程を変更する",
           "hskLevel": null
+        },
+        {
+          "zh": "郊外",
+          "pinyin": "jiāowài",
+          "ja": "郊外",
+          "hskLevel": 6
+        },
+        {
+          "zh": "舒适",
+          "pinyin": "shūshì",
+          "ja": "快適である",
+          "hskLevel": 5
+        },
+        {
+          "zh": "需要",
+          "pinyin": "xūyào",
+          "ja": "必要である、〜する必要がある",
+          "hskLevel": 3
+        },
+        {
+          "zh": "出发",
+          "pinyin": "chūfā",
+          "ja": "出発する",
+          "hskLevel": 3
+        },
+        {
+          "zh": "人群",
+          "pinyin": "rénqún",
+          "ja": "人混み、群衆",
+          "hskLevel": 5
+        },
+        {
+          "zh": "安全",
+          "pinyin": "ānquán",
+          "ja": "安全である",
+          "hskLevel": 3
+        },
+        {
+          "zh": "阵雨",
+          "pinyin": "zhènyǔ",
+          "ja": "にわか雨",
+          "hskLevel": 6
+        },
+        {
+          "zh": "锻炼",
+          "pinyin": "duànliàn",
+          "ja": "鍛える、運動する",
+          "hskLevel": 3
         }
       ]
     },
@@ -9764,6 +13010,54 @@
           "pinyin": "wánsài",
           "ja": "完走する",
           "hskLevel": null
+        },
+        {
+          "zh": "比赛",
+          "pinyin": "bǐsài",
+          "ja": "大会・試合",
+          "hskLevel": 3
+        },
+        {
+          "zh": "增加",
+          "pinyin": "zēngjiā",
+          "ja": "増やす、増える",
+          "hskLevel": 4
+        },
+        {
+          "zh": "受伤",
+          "pinyin": "shòushāng",
+          "ja": "けがをする",
+          "hskLevel": 4
+        },
+        {
+          "zh": "提前",
+          "pinyin": "tíqián",
+          "ja": "前倒しにする、早めに",
+          "hskLevel": 4
+        },
+        {
+          "zh": "顺便",
+          "pinyin": "shùnbiàn",
+          "ja": "ついでに",
+          "hskLevel": 4
+        },
+        {
+          "zh": "目标",
+          "pinyin": "mùbiāo",
+          "ja": "目標",
+          "hskLevel": 4
+        },
+        {
+          "zh": "作息",
+          "pinyin": "zuòxī",
+          "ja": "生活リズム、就寝・起床の習慣",
+          "hskLevel": "7-9"
+        },
+        {
+          "zh": "状态",
+          "pinyin": "zhuàngtài",
+          "ja": "状態",
+          "hskLevel": 5
         }
       ]
     },
@@ -9905,6 +13199,54 @@
           "pinyin": "guānjié",
           "ja": "関節",
           "hskLevel": "7-9"
+        },
+        {
+          "zh": "泳衣",
+          "pinyin": "yǒngyī",
+          "ja": "水着",
+          "hskLevel": null
+        },
+        {
+          "zh": "干净",
+          "pinyin": "gānjìng",
+          "ja": "きれいである、清潔である",
+          "hskLevel": 3
+        },
+        {
+          "zh": "毛巾",
+          "pinyin": "máojīn",
+          "ja": "タオル",
+          "hskLevel": 4
+        },
+        {
+          "zh": "防止",
+          "pinyin": "fángzhǐ",
+          "ja": "防ぐ",
+          "hskLevel": 5
+        },
+        {
+          "zh": "深水区",
+          "pinyin": "shēnshuǐqū",
+          "ja": "深い場所（深水エリア）",
+          "hskLevel": null
+        },
+        {
+          "zh": "练习",
+          "pinyin": "liànxí",
+          "ja": "練習する",
+          "hskLevel": 3
+        },
+        {
+          "zh": "适合",
+          "pinyin": "shìhé",
+          "ja": "適している、合う",
+          "hskLevel": 4
+        },
+        {
+          "zh": "坚持",
+          "pinyin": "jiānchí",
+          "ja": "続ける、堅持する",
+          "hskLevel": 3
         }
       ]
     },
@@ -10046,6 +13388,54 @@
           "pinyin": "bìmiǎn",
           "ja": "避ける",
           "hskLevel": 5
+        },
+        {
+          "zh": "适合",
+          "pinyin": "shìhé",
+          "ja": "適している、合う",
+          "hskLevel": 4
+        },
+        {
+          "zh": "放松",
+          "pinyin": "fàngsōng",
+          "ja": "リラックスする",
+          "hskLevel": 4
+        },
+        {
+          "zh": "体验",
+          "pinyin": "tǐyàn",
+          "ja": "体験する",
+          "hskLevel": 5
+        },
+        {
+          "zh": "睡眠",
+          "pinyin": "shuìmián",
+          "ja": "睡眠",
+          "hskLevel": 5
+        },
+        {
+          "zh": "舒适",
+          "pinyin": "shūshì",
+          "ja": "快適である",
+          "hskLevel": 5
+        },
+        {
+          "zh": "动作",
+          "pinyin": "dòngzuò",
+          "ja": "動き・動作",
+          "hskLevel": 4
+        },
+        {
+          "zh": "难怪",
+          "pinyin": "nánguài",
+          "ja": "どうりで〜なわけだ",
+          "hskLevel": "7-9"
+        },
+        {
+          "zh": "坚持",
+          "pinyin": "jiānchí",
+          "ja": "続ける、堅持する",
+          "hskLevel": 3
         }
       ]
     },
@@ -10187,6 +13577,54 @@
           "pinyin": "yántú",
           "ja": "道中",
           "hskLevel": "7-9"
+        },
+        {
+          "zh": "周末",
+          "pinyin": "zhōumò",
+          "ja": "週末",
+          "hskLevel": 3
+        },
+        {
+          "zh": "骑",
+          "pinyin": "qí",
+          "ja": "（自転車などに）乗る",
+          "hskLevel": 3
+        },
+        {
+          "zh": "自行车道",
+          "pinyin": "zìxíngchē dào",
+          "ja": "自転車道",
+          "hskLevel": null
+        },
+        {
+          "zh": "检查",
+          "pinyin": "jiǎnchá",
+          "ja": "点検・確認する",
+          "hskLevel": 3
+        },
+        {
+          "zh": "戴",
+          "pinyin": "dài",
+          "ja": "（帽子・ヘルメットなどを）かぶる、身につける",
+          "hskLevel": 4
+        },
+        {
+          "zh": "安全",
+          "pinyin": "ānquán",
+          "ja": "安全である",
+          "hskLevel": 3
+        },
+        {
+          "zh": "敢",
+          "pinyin": "gǎn",
+          "ja": "あえて〜する、〜する勇気がある",
+          "hskLevel": 4
+        },
+        {
+          "zh": "享受",
+          "pinyin": "xiǎngshòu",
+          "ja": "楽しむ、享受する",
+          "hskLevel": 5
         }
       ]
     },
@@ -10328,6 +13766,54 @@
           "pinyin": "shǒudiàntǒng",
           "ja": "懐中電灯",
           "hskLevel": null
+        },
+        {
+          "zh": "假期",
+          "pinyin": "jiàqī",
+          "ja": "休暇・休み",
+          "hskLevel": 3
+        },
+        {
+          "zh": "从来",
+          "pinyin": "cónglái",
+          "ja": "今まで（〜したことがない）",
+          "hskLevel": 4
+        },
+        {
+          "zh": "租",
+          "pinyin": "zū",
+          "ja": "借りる、レンタルする",
+          "hskLevel": 4
+        },
+        {
+          "zh": "保暖",
+          "pinyin": "bǎonuǎn",
+          "ja": "保温する、暖かい",
+          "hskLevel": 6
+        },
+        {
+          "zh": "虫子",
+          "pinyin": "chóngzi",
+          "ja": "虫",
+          "hskLevel": 5
+        },
+        {
+          "zh": "垃圾",
+          "pinyin": "lājī",
+          "ja": "ごみ",
+          "hskLevel": 4
+        },
+        {
+          "zh": "星星",
+          "pinyin": "xīngxing",
+          "ja": "星",
+          "hskLevel": 4
+        },
+        {
+          "zh": "回忆",
+          "pinyin": "huíyì",
+          "ja": "思い出、回想する",
+          "hskLevel": 4
         }
       ]
     },
@@ -10469,6 +13955,54 @@
           "pinyin": "huóyuè",
           "ja": "活発な",
           "hskLevel": 6
+        },
+        {
+          "zh": "湖",
+          "pinyin": "hú",
+          "ja": "湖",
+          "hskLevel": 5
+        },
+        {
+          "zh": "平衡",
+          "pinyin": "pínghéng",
+          "ja": "バランス、平衡",
+          "hskLevel": 5
+        },
+        {
+          "zh": "需要",
+          "pinyin": "xūyào",
+          "ja": "必要である、〜する必要がある",
+          "hskLevel": 3
+        },
+        {
+          "zh": "开放",
+          "pinyin": "kāifàng",
+          "ja": "開放されている",
+          "hskLevel": 5
+        },
+        {
+          "zh": "保护",
+          "pinyin": "bǎohù",
+          "ja": "守る、保護する",
+          "hskLevel": 4
+        },
+        {
+          "zh": "环境",
+          "pinyin": "huánjìng",
+          "ja": "環境",
+          "hskLevel": 3
+        },
+        {
+          "zh": "破坏",
+          "pinyin": "pòhuài",
+          "ja": "壊す、破壊する",
+          "hskLevel": 5
+        },
+        {
+          "zh": "无聊",
+          "pinyin": "wúliáo",
+          "ja": "退屈である",
+          "hskLevel": 4
         }
       ]
     },
@@ -10610,6 +14144,54 @@
           "pinyin": "huāpén",
           "ja": "植木鉢",
           "hskLevel": null
+        },
+        {
+          "zh": "种花",
+          "pinyin": "zhòng huā",
+          "ja": "花を育てる・植える",
+          "hskLevel": null
+        },
+        {
+          "zh": "新手",
+          "pinyin": "xīnshǒu",
+          "ja": "初心者",
+          "hskLevel": "7-9"
+        },
+        {
+          "zh": "适合",
+          "pinyin": "shìhé",
+          "ja": "適している、合う",
+          "hskLevel": 4
+        },
+        {
+          "zh": "照顾",
+          "pinyin": "zhàogù",
+          "ja": "世話をする",
+          "hskLevel": 3
+        },
+        {
+          "zh": "蔬菜",
+          "pinyin": "shūcài",
+          "ja": "野菜",
+          "hskLevel": 5
+        },
+        {
+          "zh": "番茄",
+          "pinyin": "fānqié",
+          "ja": "トマト",
+          "hskLevel": 5
+        },
+        {
+          "zh": "充足",
+          "pinyin": "chōngzú",
+          "ja": "十分である",
+          "hskLevel": 5
+        },
+        {
+          "zh": "种子",
+          "pinyin": "zhǒngzi",
+          "ja": "種",
+          "hskLevel": 5
         }
       ]
     },
@@ -10750,6 +14332,54 @@
           "zh": "鼓励",
           "pinyin": "gǔlì",
           "ja": "励ます",
+          "hskLevel": 4
+        },
+        {
+          "zh": "最近",
+          "pinyin": "zuìjìn",
+          "ja": "最近",
+          "hskLevel": 3
+        },
+        {
+          "zh": "区别",
+          "pinyin": "qūbié",
+          "ja": "違い、区別",
+          "hskLevel": 4
+        },
+        {
+          "zh": "浓厚",
+          "pinyin": "nónghòu",
+          "ja": "濃い、濃厚だ",
+          "hskLevel": 6
+        },
+        {
+          "zh": "担心",
+          "pinyin": "dānxīn",
+          "ja": "心配する",
+          "hskLevel": 3
+        },
+        {
+          "zh": "在意",
+          "pinyin": "zàiyì",
+          "ja": "気にする",
+          "hskLevel": 6
+        },
+        {
+          "zh": "享受",
+          "pinyin": "xiǎngshòu",
+          "ja": "楽しむ、味わう",
+          "hskLevel": 5
+        },
+        {
+          "zh": "简单",
+          "pinyin": "jiǎndān",
+          "ja": "簡単だ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "复杂",
+          "pinyin": "fùzá",
+          "ja": "複雑だ",
           "hskLevel": 4
         }
       ]
@@ -10892,6 +14522,54 @@
           "pinyin": "chūnlián",
           "ja": "春聯",
           "hskLevel": null
+        },
+        {
+          "zh": "合适",
+          "pinyin": "héshì",
+          "ja": "適している、ちょうどよい",
+          "hskLevel": 3
+        },
+        {
+          "zh": "握",
+          "pinyin": "wò",
+          "ja": "握る、持つ",
+          "hskLevel": 5
+        },
+        {
+          "zh": "总是",
+          "pinyin": "zǒngshì",
+          "ja": "いつも",
+          "hskLevel": 3
+        },
+        {
+          "zh": "歪歪扭扭",
+          "pinyin": "wāiwāiniǔniǔ",
+          "ja": "曲がりくねっている、ゆがんでいる",
+          "hskLevel": null
+        },
+        {
+          "zh": "关键",
+          "pinyin": "guānjiàn",
+          "ja": "肝心な点、鍵",
+          "hskLevel": 4
+        },
+        {
+          "zh": "坚持",
+          "pinyin": "jiānchí",
+          "ja": "続ける、堅持する",
+          "hskLevel": 3
+        },
+        {
+          "zh": "烦恼",
+          "pinyin": "fánnǎo",
+          "ja": "悩み、悩む",
+          "hskLevel": 4
+        },
+        {
+          "zh": "基础",
+          "pinyin": "jīchǔ",
+          "ja": "基礎",
+          "hskLevel": 4
         }
       ]
     },
@@ -11033,6 +14711,54 @@
           "pinyin": "biǎoyǎn",
           "ja": "公演",
           "hskLevel": 3
+        },
+        {
+          "zh": "正常",
+          "pinyin": "zhèngcháng",
+          "ja": "正常だ、普通だ",
+          "hskLevel": 4
+        },
+        {
+          "zh": "练习",
+          "pinyin": "liànxí",
+          "ja": "練習する",
+          "hskLevel": 3
+        },
+        {
+          "zh": "减肥",
+          "pinyin": "jiǎnféi",
+          "ja": "ダイエットする、減量する",
+          "hskLevel": 5
+        },
+        {
+          "zh": "舞蹈",
+          "pinyin": "wǔdǎo",
+          "ja": "舞踊、ダンス",
+          "hskLevel": 5
+        },
+        {
+          "zh": "价格",
+          "pinyin": "jiàgé",
+          "ja": "価格、値段",
+          "hskLevel": 4
+        },
+        {
+          "zh": "合理",
+          "pinyin": "hélǐ",
+          "ja": "合理的だ、妥当だ",
+          "hskLevel": 5
+        },
+        {
+          "zh": "敢",
+          "pinyin": "gǎn",
+          "ja": "勇気がある、〜する勇気がある",
+          "hskLevel": 4
+        },
+        {
+          "zh": "柔软",
+          "pinyin": "róuruǎn",
+          "ja": "柔らかい",
+          "hskLevel": 6
         }
       ]
     },
@@ -11173,6 +14899,54 @@
           "zh": "请客",
           "pinyin": "qǐngkè",
           "ja": "おごる",
+          "hskLevel": 3
+        },
+        {
+          "zh": "偶尔",
+          "pinyin": "ǒu’ěr",
+          "ja": "時々、たまに",
+          "hskLevel": 4
+        },
+        {
+          "zh": "总是",
+          "pinyin": "zǒngshì",
+          "ja": "いつも",
+          "hskLevel": 3
+        },
+        {
+          "zh": "放松",
+          "pinyin": "fàngsōng",
+          "ja": "リラックスする、緩める",
+          "hskLevel": 4
+        },
+        {
+          "zh": "紧张",
+          "pinyin": "jǐnzhāng",
+          "ja": "緊張する",
+          "hskLevel": 4
+        },
+        {
+          "zh": "心情",
+          "pinyin": "xīnqíng",
+          "ja": "気分、気持ち",
+          "hskLevel": 4
+        },
+        {
+          "zh": "发音",
+          "pinyin": "fāyīn",
+          "ja": "発音",
+          "hskLevel": 5
+        },
+        {
+          "zh": "理解",
+          "pinyin": "lǐjiě",
+          "ja": "理解する",
+          "hskLevel": 4
+        },
+        {
+          "zh": "容易",
+          "pinyin": "róngyì",
+          "ja": "容易だ、〜しやすい",
           "hskLevel": 3
         }
       ]
@@ -11315,6 +15089,54 @@
           "pinyin": "chōngshí",
           "ja": "充実している",
           "hskLevel": 6
+        },
+        {
+          "zh": "最近",
+          "pinyin": "zuìjìn",
+          "ja": "最近",
+          "hskLevel": 3
+        },
+        {
+          "zh": "结束",
+          "pinyin": "jiéshù",
+          "ja": "終わる、終了する",
+          "hskLevel": 3
+        },
+        {
+          "zh": "工作日",
+          "pinyin": "gōngzuòrì",
+          "ja": "平日、勤務日",
+          "hskLevel": 3
+        },
+        {
+          "zh": "变化",
+          "pinyin": "biànhuà",
+          "ja": "変化、変わる",
+          "hskLevel": 3
+        },
+        {
+          "zh": "了解",
+          "pinyin": "liǎojiě",
+          "ja": "理解する、知る",
+          "hskLevel": 3
+        },
+        {
+          "zh": "历史",
+          "pinyin": "lìshǐ",
+          "ja": "歴史",
+          "hskLevel": 3
+        },
+        {
+          "zh": "拍照",
+          "pinyin": "pāizhào",
+          "ja": "写真を撮る",
+          "hskLevel": 3
+        },
+        {
+          "zh": "讲解",
+          "pinyin": "jiǎngjiě",
+          "ja": "解説する、説明する",
+          "hskLevel": 6
         }
       ]
     },
@@ -11455,6 +15277,54 @@
           "zh": "遵守",
           "pinyin": "zūnshǒu",
           "ja": "守る",
+          "hskLevel": 5
+        },
+        {
+          "zh": "历史",
+          "pinyin": "lìshǐ",
+          "ja": "歴史",
+          "hskLevel": 3
+        },
+        {
+          "zh": "专门",
+          "pinyin": "zhuānmén",
+          "ja": "専門に、わざわざ",
+          "hskLevel": 4
+        },
+        {
+          "zh": "提前",
+          "pinyin": "tíqián",
+          "ja": "前もって、早める",
+          "hskLevel": 4
+        },
+        {
+          "zh": "免费",
+          "pinyin": "miǎnfèi",
+          "ja": "無料だ",
+          "hskLevel": 4
+        },
+        {
+          "zh": "参观",
+          "pinyin": "cānguān",
+          "ja": "見学する、参観する",
+          "hskLevel": 4
+        },
+        {
+          "zh": "注意",
+          "pinyin": "zhùyì",
+          "ja": "注意する、気をつける",
+          "hskLevel": 3
+        },
+        {
+          "zh": "安静",
+          "pinyin": "ānjìng",
+          "ja": "静かだ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "规则",
+          "pinyin": "guīzé",
+          "ja": "規則、ルール",
           "hskLevel": 5
         }
       ]
@@ -11597,6 +15467,54 @@
           "pinyin": "shíbǎnlù",
           "ja": "石畳の道",
           "hskLevel": null
+        },
+        {
+          "zh": "打算",
+          "pinyin": "dǎsuàn",
+          "ja": "〜するつもりだ、予定",
+          "hskLevel": 3
+        },
+        {
+          "zh": "游客",
+          "pinyin": "yóukè",
+          "ja": "観光客",
+          "hskLevel": 3
+        },
+        {
+          "zh": "气氛",
+          "pinyin": "qìfēn",
+          "ja": "雰囲気",
+          "hskLevel": 6
+        },
+        {
+          "zh": "节假日",
+          "pinyin": "jiéjiàrì",
+          "ja": "祝日・休日",
+          "hskLevel": 4
+        },
+        {
+          "zh": "值得",
+          "pinyin": "zhídé",
+          "ja": "〜する価値がある",
+          "hskLevel": 4
+        },
+        {
+          "zh": "小吃",
+          "pinyin": "xiǎochī",
+          "ja": "軽食、スナック",
+          "hskLevel": 4
+        },
+        {
+          "zh": "反而",
+          "pinyin": "fǎn’ér",
+          "ja": "かえって、逆に",
+          "hskLevel": 5
+        },
+        {
+          "zh": "期待",
+          "pinyin": "qīdài",
+          "ja": "期待する、楽しみに待つ",
+          "hskLevel": 5
         }
       ]
     },
@@ -11737,6 +15655,54 @@
           "zh": "放松",
           "pinyin": "fàngsōng",
           "ja": "リラックスする",
+          "hskLevel": 4
+        },
+        {
+          "zh": "最近",
+          "pinyin": "zuìjìn",
+          "ja": "最近",
+          "hskLevel": 3
+        },
+        {
+          "zh": "交通",
+          "pinyin": "jiāotōng",
+          "ja": "交通",
+          "hskLevel": 4
+        },
+        {
+          "zh": "方便",
+          "pinyin": "fāngbiàn",
+          "ja": "便利だ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "泳衣",
+          "pinyin": "yǒngyī",
+          "ja": "水着",
+          "hskLevel": null
+        },
+        {
+          "zh": "散步",
+          "pinyin": "sànbù",
+          "ja": "散歩する",
+          "hskLevel": 4
+        },
+        {
+          "zh": "加工",
+          "pinyin": "jiāgōng",
+          "ja": "加工する、調理してもらう",
+          "hskLevel": 5
+        },
+        {
+          "zh": "度假",
+          "pinyin": "dùjià",
+          "ja": "休暇を過ごす、バカンス",
+          "hskLevel": 4
+        },
+        {
+          "zh": "安排",
+          "pinyin": "ānpái",
+          "ja": "手配する、予定を組む",
           "hskLevel": 4
         }
       ]
@@ -11879,6 +15845,54 @@
           "pinyin": "píláo",
           "ja": "疲労",
           "hskLevel": 6
+        },
+        {
+          "zh": "最近",
+          "pinyin": "zuìjìn",
+          "ja": "最近",
+          "hskLevel": 3
+        },
+        {
+          "zh": "一直",
+          "pinyin": "yìzhí",
+          "ja": "ずっと",
+          "hskLevel": 3
+        },
+        {
+          "zh": "酸",
+          "pinyin": "suān",
+          "ja": "（肩などが）凝る、だるい",
+          "hskLevel": 4
+        },
+        {
+          "zh": "室内",
+          "pinyin": "shìnèi",
+          "ja": "室内",
+          "hskLevel": null
+        },
+        {
+          "zh": "洗澡",
+          "pinyin": "xǐzǎo",
+          "ja": "体を洗う、入浴する",
+          "hskLevel": 3
+        },
+        {
+          "zh": "补充",
+          "pinyin": "bǔchōng",
+          "ja": "補給する、補う",
+          "hskLevel": 5
+        },
+        {
+          "zh": "缓解",
+          "pinyin": "huǎnjiě",
+          "ja": "和らげる、緩和する",
+          "hskLevel": 5
+        },
+        {
+          "zh": "预约",
+          "pinyin": "yùyuē",
+          "ja": "予約する",
+          "hskLevel": 5
         }
       ]
     },
@@ -12020,6 +16034,54 @@
           "pinyin": "lǎnchē",
           "ja": "リフト、ロープウェイ",
           "hskLevel": "7-9"
+        },
+        {
+          "zh": "打算",
+          "pinyin": "dǎsuàn",
+          "ja": "〜するつもりだ、予定",
+          "hskLevel": 3
+        },
+        {
+          "zh": "滑雪",
+          "pinyin": "huáxuě",
+          "ja": "スキーをする",
+          "hskLevel": 6
+        },
+        {
+          "zh": "报名",
+          "pinyin": "bàomíng",
+          "ja": "申し込む、登録する",
+          "hskLevel": 4
+        },
+        {
+          "zh": "课程",
+          "pinyin": "kèchéng",
+          "ja": "課程、レッスン",
+          "hskLevel": 4
+        },
+        {
+          "zh": "租",
+          "pinyin": "zū",
+          "ja": "借りる、レンタルする",
+          "hskLevel": 4
+        },
+        {
+          "zh": "手套",
+          "pinyin": "shǒutào",
+          "ja": "手袋",
+          "hskLevel": 5
+        },
+        {
+          "zh": "害怕",
+          "pinyin": "hàipà",
+          "ja": "怖がる、恐れる",
+          "hskLevel": 3
+        },
+        {
+          "zh": "安全",
+          "pinyin": "ānquán",
+          "ja": "安全だ",
+          "hskLevel": 3
         }
       ]
     },
@@ -12161,6 +16223,54 @@
           "pinyin": "kǒuzhào",
           "ja": "マスク",
           "hskLevel": "7-9"
+        },
+        {
+          "zh": "春天",
+          "pinyin": "chūntiān",
+          "ja": "春",
+          "hskLevel": 3
+        },
+        {
+          "zh": "三明治",
+          "pinyin": "sānmíngzhì",
+          "ja": "サンドイッチ",
+          "hskLevel": null
+        },
+        {
+          "zh": "负责",
+          "pinyin": "fùzé",
+          "ja": "担当する、責任を持つ",
+          "hskLevel": 4
+        },
+        {
+          "zh": "出发",
+          "pinyin": "chūfā",
+          "ja": "出発する",
+          "hskLevel": 3
+        },
+        {
+          "zh": "位置",
+          "pinyin": "wèizhì",
+          "ja": "位置、場所",
+          "hskLevel": 5
+        },
+        {
+          "zh": "拍照",
+          "pinyin": "pāizhào",
+          "ja": "写真を撮る",
+          "hskLevel": 3
+        },
+        {
+          "zh": "鼻子",
+          "pinyin": "bízi",
+          "ja": "鼻",
+          "hskLevel": 4
+        },
+        {
+          "zh": "享受",
+          "pinyin": "xiǎngshòu",
+          "ja": "楽しむ、味わう",
+          "hskLevel": 5
         }
       ]
     },
@@ -12302,6 +16412,54 @@
           "pinyin": "gēdān",
           "ja": "プレイリスト",
           "hskLevel": null
+        },
+        {
+          "zh": "节日",
+          "pinyin": "jiérì",
+          "ja": "祝日、祭日",
+          "hskLevel": 3
+        },
+        {
+          "zh": "负责",
+          "pinyin": "fùzé",
+          "ja": "担当する、責任を持つ",
+          "hskLevel": 4
+        },
+        {
+          "zh": "蛋糕",
+          "pinyin": "dàngāo",
+          "ja": "ケーキ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "气氛",
+          "pinyin": "qìfēn",
+          "ja": "雰囲気",
+          "hskLevel": 6
+        },
+        {
+          "zh": "礼物",
+          "pinyin": "lǐwù",
+          "ja": "プレゼント、贈り物",
+          "hskLevel": 3
+        },
+        {
+          "zh": "音乐",
+          "pinyin": "yīnyuè",
+          "ja": "音楽",
+          "hskLevel": 3
+        },
+        {
+          "zh": "吵",
+          "pinyin": "chǎo",
+          "ja": "うるさい",
+          "hskLevel": 5
+        },
+        {
+          "zh": "邻居",
+          "pinyin": "línjū",
+          "ja": "近所の人、隣人",
+          "hskLevel": 3
         }
       ]
     },
@@ -12443,6 +16601,54 @@
           "pinyin": "zhùfú",
           "ja": "お祝いの言葉",
           "hskLevel": 6
+        },
+        {
+          "zh": "听说",
+          "pinyin": "tīngshuō",
+          "ja": "聞くところでは、〜だそうだ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "提前",
+          "pinyin": "tíqián",
+          "ja": "前もって、早める",
+          "hskLevel": 4
+        },
+        {
+          "zh": "出发",
+          "pinyin": "chūfā",
+          "ja": "出発する",
+          "hskLevel": 3
+        },
+        {
+          "zh": "期待",
+          "pinyin": "qīdài",
+          "ja": "期待する、楽しみに待つ",
+          "hskLevel": 5
+        },
+        {
+          "zh": "老人",
+          "pinyin": "lǎorén",
+          "ja": "お年寄り、老人",
+          "hskLevel": 3
+        },
+        {
+          "zh": "贴",
+          "pinyin": "tiē",
+          "ja": "貼る",
+          "hskLevel": 5
+        },
+        {
+          "zh": "温暖",
+          "pinyin": "wēnnuǎn",
+          "ja": "温かい",
+          "hskLevel": 5
+        },
+        {
+          "zh": "假期",
+          "pinyin": "jiàqī",
+          "ja": "休暇",
+          "hskLevel": 3
         }
       ]
     },
@@ -12584,6 +16790,54 @@
           "pinyin": "tuányuán",
           "ja": "家族が集まる",
           "hskLevel": 6
+        },
+        {
+          "zh": "传统",
+          "pinyin": "chuántǒng",
+          "ja": "伝統、伝統的な",
+          "hskLevel": 5
+        },
+        {
+          "zh": "月亮",
+          "pinyin": "yuèliang",
+          "ja": "月",
+          "hskLevel": 3
+        },
+        {
+          "zh": "亮",
+          "pinyin": "liàng",
+          "ja": "明るい",
+          "hskLevel": 4
+        },
+        {
+          "zh": "阳台",
+          "pinyin": "yángtái",
+          "ja": "バルコニー、ベランダ",
+          "hskLevel": 5
+        },
+        {
+          "zh": "解腻",
+          "pinyin": "jiěnì",
+          "ja": "脂っこさを取る、さっぱりさせる",
+          "hskLevel": null
+        },
+        {
+          "zh": "父母",
+          "pinyin": "fùmǔ",
+          "ja": "両親",
+          "hskLevel": 4
+        },
+        {
+          "zh": "晴朗",
+          "pinyin": "qínglǎng",
+          "ja": "晴れている",
+          "hskLevel": 6
+        },
+        {
+          "zh": "想家",
+          "pinyin": "xiǎngjiā",
+          "ja": "家が恋しくなる、ホームシックになる",
+          "hskLevel": null
         }
       ]
     },
@@ -12725,6 +16979,54 @@
           "pinyin": "làngmàn",
           "ja": "ロマンチック",
           "hskLevel": 4
+        },
+        {
+          "zh": "计划",
+          "pinyin": "jìhuà",
+          "ja": "計画、計画する",
+          "hskLevel": 4
+        },
+        {
+          "zh": "聚会",
+          "pinyin": "jùhuì",
+          "ja": "集まり、パーティー",
+          "hskLevel": 4
+        },
+        {
+          "zh": "礼物",
+          "pinyin": "lǐwù",
+          "ja": "プレゼント、贈り物",
+          "hskLevel": 3
+        },
+        {
+          "zh": "挂",
+          "pinyin": "guà",
+          "ja": "掛ける、飾る",
+          "hskLevel": 4
+        },
+        {
+          "zh": "红酒",
+          "pinyin": "hóngjiǔ",
+          "ja": "赤ワイン",
+          "hskLevel": null
+        },
+        {
+          "zh": "价格",
+          "pinyin": "jiàgé",
+          "ja": "価格、値段",
+          "hskLevel": 4
+        },
+        {
+          "zh": "以内",
+          "pinyin": "yǐnèi",
+          "ja": "以内",
+          "hskLevel": 4
+        },
+        {
+          "zh": "气氛",
+          "pinyin": "qìfēn",
+          "ja": "雰囲気",
+          "hskLevel": 6
         }
       ]
     },
@@ -12866,6 +17168,54 @@
           "pinyin": "jìndù",
           "ja": "進み具合",
           "hskLevel": 6
+        },
+        {
+          "zh": "计划",
+          "pinyin": "jìhuà",
+          "ja": "計画、計画する",
+          "hskLevel": 4
+        },
+        {
+          "zh": "交流",
+          "pinyin": "jiāoliú",
+          "ja": "交流する、やり取りする",
+          "hskLevel": 4
+        },
+        {
+          "zh": "打算",
+          "pinyin": "dǎsuàn",
+          "ja": "〜するつもりだ、予定",
+          "hskLevel": 3
+        },
+        {
+          "zh": "存",
+          "pinyin": "cún",
+          "ja": "貯める、預ける",
+          "hskLevel": 4
+        },
+        {
+          "zh": "困难",
+          "pinyin": "kùnnan",
+          "ja": "困難、難しい",
+          "hskLevel": 4
+        },
+        {
+          "zh": "互相",
+          "pinyin": "hùxiāng",
+          "ja": "互いに",
+          "hskLevel": 4
+        },
+        {
+          "zh": "检查",
+          "pinyin": "jiǎnchá",
+          "ja": "確認する、検査する",
+          "hskLevel": 3
+        },
+        {
+          "zh": "进步",
+          "pinyin": "jìnbù",
+          "ja": "進歩する",
+          "hskLevel": 5
         }
       ]
     },
@@ -13007,6 +17357,54 @@
           "pinyin": "nátiě",
           "ja": "カフェラテ",
           "hskLevel": null
+        },
+        {
+          "zh": "帮助",
+          "pinyin": "bāngzhù",
+          "ja": "助ける、手伝う",
+          "hskLevel": 3
+        },
+        {
+          "zh": "别人",
+          "pinyin": "biérén",
+          "ja": "他人、ほかの人",
+          "hskLevel": 3
+        },
+        {
+          "zh": "想法",
+          "pinyin": "xiǎngfǎ",
+          "ja": "考え、アイデア",
+          "hskLevel": 4
+        },
+        {
+          "zh": "安静",
+          "pinyin": "ānjìng",
+          "ja": "静かだ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "温暖",
+          "pinyin": "wēnnuǎn",
+          "ja": "温かい",
+          "hskLevel": 5
+        },
+        {
+          "zh": "实现",
+          "pinyin": "shíxiàn",
+          "ja": "実現する",
+          "hskLevel": 5
+        },
+        {
+          "zh": "需要",
+          "pinyin": "xūyào",
+          "ja": "必要だ、必要とする",
+          "hskLevel": 3
+        },
+        {
+          "zh": "鼓励",
+          "pinyin": "gǔlì",
+          "ja": "励ます",
+          "hskLevel": 4
         }
       ]
     },
@@ -13148,6 +17546,54 @@
           "pinyin": "bùfen",
           "ja": "部分、一部",
           "hskLevel": 4
+        },
+        {
+          "zh": "存",
+          "pinyin": "cún",
+          "ja": "貯める、預ける",
+          "hskLevel": 4
+        },
+        {
+          "zh": "省",
+          "pinyin": "shěng",
+          "ja": "節約する、省く",
+          "hskLevel": 4
+        },
+        {
+          "zh": "健康",
+          "pinyin": "jiànkāng",
+          "ja": "健康だ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "购物",
+          "pinyin": "gòuwù",
+          "ja": "買い物をする",
+          "hskLevel": 4
+        },
+        {
+          "zh": "容易",
+          "pinyin": "róngyì",
+          "ja": "容易だ、〜しやすい",
+          "hskLevel": 3
+        },
+        {
+          "zh": "需要",
+          "pinyin": "xūyào",
+          "ja": "必要だ、必要とする",
+          "hskLevel": 3
+        },
+        {
+          "zh": "方法",
+          "pinyin": "fāngfǎ",
+          "ja": "方法",
+          "hskLevel": 3
+        },
+        {
+          "zh": "坚持",
+          "pinyin": "jiānchí",
+          "ja": "続ける、堅持する",
+          "hskLevel": 3
         }
       ]
     },
@@ -13289,6 +17735,54 @@
           "pinyin": "huánjìng",
           "ja": "環境",
           "hskLevel": 3
+        },
+        {
+          "zh": "最近",
+          "pinyin": "zuìjìn",
+          "ja": "最近",
+          "hskLevel": 3
+        },
+        {
+          "zh": "减少",
+          "pinyin": "jiǎnshǎo",
+          "ja": "減らす、減少する",
+          "hskLevel": 4
+        },
+        {
+          "zh": "使用",
+          "pinyin": "shǐyòng",
+          "ja": "使用する、使う",
+          "hskLevel": 4
+        },
+        {
+          "zh": "厨余",
+          "pinyin": "chúyú",
+          "ja": "生ごみ、厨芥",
+          "hskLevel": null
+        },
+        {
+          "zh": "空调",
+          "pinyin": "kōngtiáo",
+          "ja": "エアコン",
+          "hskLevel": 3
+        },
+        {
+          "zh": "温度",
+          "pinyin": "wēndù",
+          "ja": "温度",
+          "hskLevel": 4
+        },
+        {
+          "zh": "尽量",
+          "pinyin": "jǐnliàng",
+          "ja": "できるだけ、なるべく",
+          "hskLevel": 5
+        },
+        {
+          "zh": "扔掉",
+          "pinyin": "rēngdiào",
+          "ja": "捨てる",
+          "hskLevel": null
         }
       ]
     },
@@ -13430,6 +17924,54 @@
           "pinyin": "yǐngxiǎng",
           "ja": "影響する",
           "hskLevel": 3
+        },
+        {
+          "zh": "周末",
+          "pinyin": "zhōumò",
+          "ja": "週末",
+          "hskLevel": 3
+        },
+        {
+          "zh": "老人",
+          "pinyin": "lǎorén",
+          "ja": "お年寄り、老人",
+          "hskLevel": 3
+        },
+        {
+          "zh": "提前",
+          "pinyin": "tíqián",
+          "ja": "前もって、早める",
+          "hskLevel": 4
+        },
+        {
+          "zh": "报名",
+          "pinyin": "bàomíng",
+          "ja": "申し込む、登録する",
+          "hskLevel": 4
+        },
+        {
+          "zh": "安排",
+          "pinyin": "ānpái",
+          "ja": "手配する、予定を組む",
+          "hskLevel": 4
+        },
+        {
+          "zh": "参加",
+          "pinyin": "cānjiā",
+          "ja": "参加する",
+          "hskLevel": 3
+        },
+        {
+          "zh": "活动",
+          "pinyin": "huódòng",
+          "ja": "活動、イベント",
+          "hskLevel": 4
+        },
+        {
+          "zh": "陪",
+          "pinyin": "péi",
+          "ja": "付き添う、一緒にいる",
+          "hskLevel": 4
         }
       ]
     },
@@ -13571,6 +18113,54 @@
           "pinyin": "péibàn",
           "ja": "寄り添う",
           "hskLevel": 5
+        },
+        {
+          "zh": "最近",
+          "pinyin": "zuìjìn",
+          "ja": "最近",
+          "hskLevel": 3
+        },
+        {
+          "zh": "老人",
+          "pinyin": "lǎorén",
+          "ja": "お年寄り、老人",
+          "hskLevel": 3
+        },
+        {
+          "zh": "年轻",
+          "pinyin": "niánqīng",
+          "ja": "若い",
+          "hskLevel": 3
+        },
+        {
+          "zh": "平时",
+          "pinyin": "píngshí",
+          "ja": "普段",
+          "hskLevel": 3
+        },
+        {
+          "zh": "摔倒",
+          "pinyin": "shuāidǎo",
+          "ja": "転ぶ、転倒する",
+          "hskLevel": null
+        },
+        {
+          "zh": "设置",
+          "pinyin": "shèzhì",
+          "ja": "設定する",
+          "hskLevel": 5
+        },
+        {
+          "zh": "照顾",
+          "pinyin": "zhàogù",
+          "ja": "世話をする、面倒を見る",
+          "hskLevel": 3
+        },
+        {
+          "zh": "细心",
+          "pinyin": "xìxīn",
+          "ja": "細やかだ、注意深い",
+          "hskLevel": 4
         }
       ]
     },
@@ -13711,6 +18301,54 @@
           "zh": "规则",
           "pinyin": "guīzé",
           "ja": "ルール",
+          "hskLevel": 5
+        },
+        {
+          "zh": "重要",
+          "pinyin": "zhòngyào",
+          "ja": "重要だ、大切だ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "玩耍",
+          "pinyin": "wánshuǎ",
+          "ja": "遊ぶ",
+          "hskLevel": "7-9"
+        },
+        {
+          "zh": "父母",
+          "pinyin": "fùmǔ",
+          "ja": "両親",
+          "hskLevel": 4
+        },
+        {
+          "zh": "陪",
+          "pinyin": "péi",
+          "ja": "付き添う、一緒にいる",
+          "hskLevel": 4
+        },
+        {
+          "zh": "解释",
+          "pinyin": "jiěshì",
+          "ja": "説明する",
+          "hskLevel": 4
+        },
+        {
+          "zh": "表扬",
+          "pinyin": "biǎoyáng",
+          "ja": "褒める",
+          "hskLevel": 4
+        },
+        {
+          "zh": "具体",
+          "pinyin": "jùtǐ",
+          "ja": "具体的だ",
+          "hskLevel": 5
+        },
+        {
+          "zh": "成长",
+          "pinyin": "chéngzhǎng",
+          "ja": "成長する",
           "hskLevel": 5
         }
       ]
@@ -13853,6 +18491,54 @@
           "pinyin": "liánxì",
           "ja": "連絡する",
           "hskLevel": 4
+        },
+        {
+          "zh": "好久",
+          "pinyin": "hǎojiǔ",
+          "ja": "久しぶり、長い間",
+          "hskLevel": 3
+        },
+        {
+          "zh": "火锅",
+          "pinyin": "huǒguō",
+          "ja": "火鍋",
+          "hskLevel": 5
+        },
+        {
+          "zh": "负责",
+          "pinyin": "fùzé",
+          "ja": "担当する、責任を持つ",
+          "hskLevel": 4
+        },
+        {
+          "zh": "饮料",
+          "pinyin": "yǐnliào",
+          "ja": "飲み物",
+          "hskLevel": 3
+        },
+        {
+          "zh": "最近",
+          "pinyin": "zuìjìn",
+          "ja": "最近",
+          "hskLevel": 3
+        },
+        {
+          "zh": "提前",
+          "pinyin": "tíqián",
+          "ja": "前もって、早める",
+          "hskLevel": 4
+        },
+        {
+          "zh": "期待",
+          "pinyin": "qīdài",
+          "ja": "期待する、楽しみに待つ",
+          "hskLevel": 5
+        },
+        {
+          "zh": "之间",
+          "pinyin": "zhījiān",
+          "ja": "〜の間、〜同士",
+          "hskLevel": 4
         }
       ]
     },
@@ -13994,6 +18680,54 @@
           "pinyin": "yǒuyì",
           "ja": "友情",
           "hskLevel": 4
+        },
+        {
+          "zh": "城市",
+          "pinyin": "chéngshì",
+          "ja": "都市、町",
+          "hskLevel": 3
+        },
+        {
+          "zh": "不得不",
+          "pinyin": "bùdébù",
+          "ja": "〜せざるを得ない",
+          "hskLevel": 4
+        },
+        {
+          "zh": "礼物",
+          "pinyin": "lǐwù",
+          "ja": "プレゼント、贈り物",
+          "hskLevel": 3
+        },
+        {
+          "zh": "视频",
+          "pinyin": "shìpín",
+          "ja": "動画、ビデオ通話",
+          "hskLevel": 4
+        },
+        {
+          "zh": "距离",
+          "pinyin": "jùlí",
+          "ja": "距離",
+          "hskLevel": 4
+        },
+        {
+          "zh": "影响",
+          "pinyin": "yǐngxiǎng",
+          "ja": "影響する、影響",
+          "hskLevel": 3
+        },
+        {
+          "zh": "消息",
+          "pinyin": "xiāoxi",
+          "ja": "知らせ、メッセージ",
+          "hskLevel": 4
+        },
+        {
+          "zh": "一路平安",
+          "pinyin": "yílù píng’ān",
+          "ja": "道中無事で、気をつけて行ってください",
+          "hskLevel": null
         }
       ]
     },
@@ -14135,6 +18869,54 @@
           "pinyin": "qiánjìn",
           "ja": "前進する",
           "hskLevel": 5
+        },
+        {
+          "zh": "健康",
+          "pinyin": "jiànkāng",
+          "ja": "健康だ",
+          "hskLevel": 3
+        },
+        {
+          "zh": "打算",
+          "pinyin": "dǎsuàn",
+          "ja": "〜するつもりだ、予定",
+          "hskLevel": 3
+        },
+        {
+          "zh": "尝试",
+          "pinyin": "chángshì",
+          "ja": "試す、挑戦する",
+          "hskLevel": 5
+        },
+        {
+          "zh": "继续",
+          "pinyin": "jìxù",
+          "ja": "続ける",
+          "hskLevel": 4
+        },
+        {
+          "zh": "提高",
+          "pinyin": "tígāo",
+          "ja": "高める、向上させる",
+          "hskLevel": 3
+        },
+        {
+          "zh": "一辈子",
+          "pinyin": "yíbèizi",
+          "ja": "一生",
+          "hskLevel": 6
+        },
+        {
+          "zh": "调整",
+          "pinyin": "tiáozhěng",
+          "ja": "調整する",
+          "hskLevel": 5
+        },
+        {
+          "zh": "目标",
+          "pinyin": "mùbiāo",
+          "ja": "目標",
+          "hskLevel": 4
         }
       ]
     }
