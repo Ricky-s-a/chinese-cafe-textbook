@@ -7,10 +7,31 @@ const STORAGE_KEYS = {
 
 const DATA_VERSION = "b8a23879910d";
 
-// Conversion exceptions applied after OpenCC. Add entries here when a word
-// needs a Traditional form different from OpenCC's output, for example:
-// "简体词": "繁體詞",
-const CUSTOM_CONVERSIONS = {};
+// Traditional conversion exceptions. OpenCC sometimes picks the wrong
+// Traditional form for a Simplified character whose correct form depends on
+// meaning (for example 干 = dry 乾 vs. do 幹). Two kinds of exceptions:
+//
+// 1. EXACT_CONVERSIONS: applied only when the whole input text matches the
+//    key exactly, e.g. a standalone vocabulary card. Keys are Simplified,
+//    values are the Traditional form to display. Because they only apply to
+//    the whole text, they cannot corrupt longer words: 干 alone becomes 乾,
+//    while 干活 still converts through OpenCC to 幹活.
+//
+// 2. CONTEXTUAL_CONVERSION_FIXES: applied after OpenCC, so keys must be
+//    OpenCC's (wrong) Traditional output, including enough surrounding
+//    context to be unambiguous, e.g. "有點幹" -> "有點乾". Never add a bare
+//    single character here: replacing every 幹 with 乾 would break 幹活,
+//    so keep fixes contextual.
+const EXACT_CONVERSIONS = {
+  干: "乾",
+};
+
+const CONTEXTUAL_CONVERSION_FIXES = {
+  有點幹: "有點乾", // 033 喉嚨有點幹, 046 頭髮有點幹 (dry, not do)
+  晾不幹: "晾不乾", // 041 clothes not drying
+  嚐了再加: "嘗了再加", // 010 match standalone vocab 嘗 for highlighting
+  再來復查: "再來複查", // 016 match vocab 複查 for highlighting
+};
 
 const memoryStorage = new Map();
 
@@ -51,6 +72,8 @@ const state = {
   revealed: new Set(),
   selectedVocab: null,
   searchIndex: new Map(),
+  isComposingSearch: false,
+  pendingConverterListUpdate: false,
 };
 
 const app = document.querySelector("#app");
@@ -67,13 +90,14 @@ function escapeHtml(value) {
 
 function toTraditional(text) {
   if (!state.converter) return text;
+  if (Object.prototype.hasOwnProperty.call(EXACT_CONVERSIONS, text)) return EXACT_CONVERSIONS[text];
   try {
     let converted = state.converter(text);
-    const exceptions = Object.entries(CUSTOM_CONVERSIONS).sort(
+    const fixes = Object.entries(CONTEXTUAL_CONVERSION_FIXES).sort(
       ([left], [right]) => right.length - left.length,
     );
-    for (const [simplified, traditional] of exceptions) {
-      converted = converted.replaceAll(simplified, traditional);
+    for (const [wrongOutput, correctOutput] of fixes) {
+      converted = converted.replaceAll(wrongOutput, correctOutput);
     }
     return converted;
   } catch {
@@ -109,7 +133,9 @@ function buildSearchIndex() {
         ...lesson.vocabulary.map((item) => item.zh),
         ...lesson.dialogue.map((item) => item.zh),
       ];
-      const traditionalFields = toTraditional(chineseFields.join("\n")).split("\n");
+      // Convert field by field (not joined) so exact conversions apply to
+      // standalone vocabulary and the index matches what is displayed.
+      const traditionalFields = chineseFields.map((field) => toTraditional(field));
       const textFields = [
         lesson.id,
         lesson.category || "",
@@ -174,15 +200,7 @@ function ensureConverterLoaded() {
 
     buildSearchIndex();
     syncControls();
-    const activeSearch = document.querySelector("#searchInput");
-    const restoreSearchFocus = document.activeElement === activeSearch;
-    const cursor = restoreSearchFocus ? activeSearch.selectionStart : null;
-    render();
-    if (restoreSearchFocus) {
-      const nextInput = document.querySelector("#searchInput");
-      nextInput?.focus();
-      if (cursor !== null) nextInput?.setSelectionRange(cursor, cursor);
-    }
+    refreshAfterConverterLoad();
     return Boolean(state.converter);
   })();
 
@@ -256,23 +274,18 @@ function difficultyNote() {
   return "上級: 中国語だけを表示します。発話をタップするとピンインと日本語訳が表示されます。";
 }
 
-function renderList() {
+function filteredLessons() {
   const query = state.search.trim();
-  const lastLessonId = storageGet(STORAGE_KEYS.lastLesson);
-  const lastLesson = lastLessonId ? lessonById(lastLessonId) : null;
-  const filtered = state.lessons.filter((lesson) => {
+  return state.lessons.filter((lesson) => {
     if (state.category !== "all" && lesson.category !== state.category) return false;
     return lessonMatchesSearch(lesson, query);
   });
+}
 
-  app.innerHTML = `
-    <section class="hero">
-      <div class="hero-card">
-        <p class="eyebrow">Chinese cafe textbook</p>
-        <h1>カフェで話す中国語、${escapeHtml(state.lessons.length)}本。</h1>
-        <p>日常会話から旅行・仕事・健康まで、中国語・ピンイン・日本語訳の順で読める会話テキストです。簡体字と繁体字、初級・中級・上級を切り替えて練習できます。</p>
-      </div>
-      <aside class="resume-card">
+function resumeCardHtml() {
+  const lastLessonId = storageGet(STORAGE_KEYS.lastLesson);
+  const lastLesson = lastLessonId ? lessonById(lastLessonId) : null;
+  return `
         <p class="eyebrow">Continue</p>
         ${
           lastLesson
@@ -283,20 +296,12 @@ function renderList() {
                <p>减肥の会話から始めましょう。</p>
                <a href="#/lesson/001">001を開く</a>`
         }
-      </aside>
-    </section>
+  `;
+}
 
-    <div class="toolbar">
-      <h2>レッスン一覧</h2>
-      <div class="search-controls">
-        ${categoryFilterHtml()}
-        <label class="search">
-          <span class="sr-only">レッスンを検索</span>
-          <input id="searchInput" type="search" placeholder="番号・タイトル・単語・ピンイン・日本語で検索" value="${escapeHtml(state.search)}">
-        </label>
-      </div>
-    </div>
-
+function listResultsHtml() {
+  const filtered = filteredLessons();
+  return `
     <p class="result-count">${escapeHtml(filtered.length)}件のレッスン</p>
 
     ${
@@ -320,36 +325,107 @@ function renderList() {
         : `<p class="empty">一致するレッスンがありません。</p>`
     }
   `;
+}
 
+// Update only the results region. The search input and category select DOM
+// nodes are never recreated here, so IME composition, focus, cursor, and
+// Safari predictive text survive result updates.
+function updateListResults() {
+  const results = document.querySelector("#listResults");
+  if (!results) return false;
+  results.innerHTML = listResultsHtml();
+  return true;
+}
+
+function updateResumeCard() {
+  const resumeCard = document.querySelector("#resumeCard");
+  if (resumeCard) resumeCard.innerHTML = resumeCardHtml();
+}
+
+// Called when OpenCC finishes loading. On the list page, refresh only the
+// resume card and results; never rebuild the toolbar. If the user is in the
+// middle of IME composition, defer the results update until compositionend
+// (applySearch then re-renders results with the rebuilt search index).
+function refreshAfterConverterLoad() {
+  if (currentRoute().name !== "list" || !document.querySelector("#listResults")) {
+    render();
+    return;
+  }
+  updateResumeCard();
+  if (state.isComposingSearch) {
+    state.pendingConverterListUpdate = true;
+    return;
+  }
+  updateListResults();
+}
+
+function bindListControls() {
   const categorySelect = document.querySelector("#categorySelect");
   categorySelect.addEventListener("change", (event) => {
     state.category = event.target.value;
     storageSet(STORAGE_KEYS.category, state.category);
-    renderList();
+    updateListResults();
   });
 
   const searchInput = document.querySelector("#searchInput");
-  let isComposingSearch = false;
   const applySearch = (event) => {
     state.search = event.target.value;
-    const cursor = event.target.selectionStart;
-    renderList();
-    const nextInput = document.querySelector("#searchInput");
-    nextInput.focus();
-    nextInput.setSelectionRange(cursor, cursor);
+    state.pendingConverterListUpdate = false;
+    updateListResults();
     maybeLoadConverterForSearch(state.search);
   };
   searchInput.addEventListener("compositionstart", () => {
-    isComposingSearch = true;
+    state.isComposingSearch = true;
   });
   searchInput.addEventListener("compositionend", (event) => {
-    isComposingSearch = false;
+    state.isComposingSearch = false;
     applySearch(event);
   });
   searchInput.addEventListener("input", (event) => {
-    if (isComposingSearch || event.isComposing) return;
+    if (state.isComposingSearch || event.isComposing) return;
     applySearch(event);
   });
+}
+
+function renderList() {
+  // Reuse the existing shell when it is already on screen (search typing,
+  // category change, script/difficulty toggles, converter load). Only the
+  // resume card and results are refreshed, preserving the input nodes.
+  if (document.querySelector("#searchInput") && document.querySelector("#listResults")) {
+    const categorySelect = document.querySelector("#categorySelect");
+    if (categorySelect && categorySelect.value !== state.category) {
+      categorySelect.value = state.category;
+    }
+    updateResumeCard();
+    if (!state.isComposingSearch) updateListResults();
+    return;
+  }
+
+  app.innerHTML = `
+    <section class="hero">
+      <div class="hero-card">
+        <p class="eyebrow">Chinese cafe textbook</p>
+        <h1>カフェで話す中国語、${escapeHtml(state.lessons.length)}本。</h1>
+        <p>日常会話から旅行・仕事・健康まで、中国語・ピンイン・日本語訳の順で読める会話テキストです。簡体字と繁体字、初級・中級・上級を切り替えて練習できます。</p>
+      </div>
+      <aside class="resume-card" id="resumeCard">${resumeCardHtml()}</aside>
+    </section>
+
+    <div class="toolbar">
+      <h2>レッスン一覧</h2>
+      <div class="search-controls">
+        ${categoryFilterHtml()}
+        <label class="search">
+          <span class="sr-only">レッスンを検索</span>
+          <input id="searchInput" type="search" placeholder="番号・タイトル・単語・ピンイン・日本語で検索" value="${escapeHtml(state.search)}">
+        </label>
+      </div>
+    </div>
+
+    <div id="listResults">${listResultsHtml()}</div>
+  `;
+
+  bindListControls();
 }
 
 function utteranceHtml(lesson, item, index) {
