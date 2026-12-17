@@ -68,6 +68,7 @@ const state = {
   search: "",
   converter: null,
   converterLoading: null,
+  converterLoadingState: false,
   converterFailed: false,
   revealed: new Set(),
   selectedVocab: null,
@@ -125,48 +126,92 @@ function normalizePinyin(text) {
     .replace(/[^a-z0-9]/g, "");
 }
 
+// Search field types, in display order. Rank decides result ordering:
+// number/title first, then vocabulary, then category, then dialogue,
+// Japanese, and pinyin-only matches. Within a rank, lesson id order is kept.
+const SEARCH_FIELD_TYPES = [
+  { type: "number", label: "番号", rank: 0 },
+  { type: "title", label: "タイトル", rank: 0 },
+  { type: "vocabulary", label: "単語", rank: 1 },
+  { type: "category", label: "カテゴリー", rank: 2 },
+  { type: "dialogue", label: "会話", rank: 3 },
+  { type: "pinyin", label: "ピンイン", rank: 3 },
+  { type: "japanese", label: "日本語", rank: 3 },
+];
+
 function buildSearchIndex() {
   state.searchIndex = new Map(
     state.lessons.map((lesson) => {
-      const chineseFields = [
-        lesson.title,
-        ...lesson.vocabulary.map((item) => item.zh),
-        ...lesson.dialogue.map((item) => item.zh),
-      ];
-      // Convert field by field (not joined) so exact conversions apply to
-      // standalone vocabulary and the index matches what is displayed.
-      const traditionalFields = chineseFields.map((field) => toTraditional(field));
-      const textFields = [
-        lesson.id,
-        lesson.category || "",
-        ...chineseFields,
-        ...traditionalFields,
-        ...lesson.vocabulary.map((item) => item.ja),
-        ...lesson.dialogue.map((item) => item.ja),
-      ].map(normalizeSearchText);
-      const pinyinFields = [
-        ...lesson.vocabulary.map((item) => item.pinyin),
-        ...lesson.dialogue.map((item) => item.pinyin),
-      ].map(normalizePinyin);
-      return [lesson.id, { textFields, pinyinFields }];
+      const fields = [];
+      const addTextField = (type, text) => {
+        fields.push({ type, kind: "text", value: normalizeSearchText(text) });
+      };
+      const addChineseField = (type, text) => {
+        addTextField(type, text);
+        // Convert field by field (not joined) so exact conversions apply to
+        // standalone vocabulary and the index matches what is displayed.
+        const traditional = toTraditional(text);
+        if (traditional !== text) addTextField(type, traditional);
+      };
+      const addPinyinField = (text) => {
+        fields.push({ type: "pinyin", kind: "pinyin", value: normalizePinyin(text) });
+      };
+
+      addTextField("number", lesson.id);
+      addChineseField("title", lesson.title);
+      lesson.vocabulary.forEach((item) => addChineseField("vocabulary", item.zh));
+      addTextField("category", lesson.category || "");
+      lesson.dialogue.forEach((item) => addChineseField("dialogue", item.zh));
+      lesson.vocabulary.forEach((item) => addPinyinField(item.pinyin));
+      lesson.dialogue.forEach((item) => addPinyinField(item.pinyin));
+      lesson.vocabulary.forEach((item) => addTextField("japanese", item.ja));
+      lesson.dialogue.forEach((item) => addTextField("japanese", item.ja));
+
+      return [lesson.id, fields];
     }),
   );
 }
 
-function lessonMatchesSearch(lesson, query) {
-  if (!query) return true;
-  const index = state.searchIndex.get(lesson.id);
-  if (!index) return false;
+// Returns { rank, reasons } for a match, or null. Reasons are field-type
+// labels in SEARCH_FIELD_TYPES order, e.g. ["タイトル", "単語", "会話"].
+function lessonSearchMatch(lesson, query) {
+  if (!query) return { rank: 0, reasons: [] };
+  const fields = state.searchIndex.get(lesson.id);
+  if (!fields) return null;
   const textQuery = normalizeSearchText(query);
-  if (textQuery && index.textFields.some((field) => field.includes(textQuery))) return true;
   const pinyinQuery = normalizePinyin(query);
-  return Boolean(
-    pinyinQuery && index.pinyinFields.some((field) => field.includes(pinyinQuery)),
+  const matchedTypes = new Set();
+  for (const field of fields) {
+    const fieldQuery = field.kind === "pinyin" ? pinyinQuery : textQuery;
+    if (fieldQuery && field.value.includes(fieldQuery)) matchedTypes.add(field.type);
+  }
+  if (!matchedTypes.size) return null;
+  const matchedFieldTypes = SEARCH_FIELD_TYPES.filter((fieldType) =>
+    matchedTypes.has(fieldType.type),
   );
+  return {
+    rank: Math.min(...matchedFieldTypes.map((fieldType) => fieldType.rank)),
+    reasons: matchedFieldTypes.map((fieldType) => fieldType.label),
+  };
 }
 
 function updateNotice() {
-  notice.hidden = !(state.scriptMode === "traditional" && state.converterFailed);
+  if (state.converterLoadingState) {
+    notice.textContent = "繁体字変換を読み込んでいます…";
+    notice.hidden = false;
+    return;
+  }
+  if (state.converterFailed && state.scriptMode === "traditional") {
+    notice.textContent = "繁体字変換を読み込めなかったため、簡体字で表示しています。";
+    notice.hidden = false;
+    return;
+  }
+  if (state.converterFailed && /\p{Script=Han}/u.test(state.search)) {
+    notice.textContent = "繁体字変換を読み込めなかったため、繁体字での検索は使えません。";
+    notice.hidden = false;
+    return;
+  }
+  notice.hidden = true;
 }
 
 function syncControls() {
@@ -183,10 +228,14 @@ function ensureConverterLoaded() {
   if (state.converter) return Promise.resolve(true);
   if (state.converterLoading) return state.converterLoading;
 
+  state.converterLoadingState = true;
+  updateNotice();
   state.converterLoading = (async () => {
     try {
+      // cn2t contains only the Simplified -> Traditional dictionaries,
+      // unlike full.js which bundles every conversion direction.
       const module = await import(
-        "https://cdn.jsdelivr.net/npm/opencc-js@1.4.2/dist/esm/full.js"
+        "https://cdn.jsdelivr.net/npm/opencc-js@1.4.2/dist/esm/cn2t.js"
       );
       const OpenCC = module.default || module;
       state.converter = OpenCC.Converter({ from: "cn", to: "tw" });
@@ -196,6 +245,7 @@ function ensureConverterLoaded() {
       state.converterFailed = true;
     } finally {
       state.converterLoading = null;
+      state.converterLoadingState = false;
     }
 
     buildSearchIndex();
@@ -274,12 +324,19 @@ function difficultyNote() {
   return "上級: 中国語だけを表示します。発話をタップするとピンインと日本語訳が表示されます。";
 }
 
+// Returns [{ lesson, match }] sorted by match rank, then lesson id.
+// Without a query every lesson matches with no reasons, in id order.
 function filteredLessons() {
   const query = state.search.trim();
-  return state.lessons.filter((lesson) => {
-    if (state.category !== "all" && lesson.category !== state.category) return false;
-    return lessonMatchesSearch(lesson, query);
-  });
+  return state.lessons
+    .filter((lesson) => state.category === "all" || lesson.category === state.category)
+    .map((lesson) => ({ lesson, match: lessonSearchMatch(lesson, query) }))
+    .filter(({ match }) => match !== null)
+    .sort(
+      (left, right) =>
+        left.match.rank - right.match.rank ||
+        Number(left.lesson.id) - Number(right.lesson.id),
+    );
 }
 
 function resumeCardHtml() {
@@ -302,14 +359,14 @@ function resumeCardHtml() {
 function listResultsHtml() {
   const filtered = filteredLessons();
   return `
-    <p class="result-count">${escapeHtml(filtered.length)}件のレッスン</p>
+    <p class="result-count" aria-live="polite" aria-atomic="true">${escapeHtml(filtered.length)}件のレッスン</p>
 
     ${
       filtered.length
         ? `<section class="lesson-grid" aria-label="レッスン一覧">
             ${filtered
               .map(
-                (lesson) => `
+                ({ lesson, match }) => `
                   <a class="lesson-card" href="#/lesson/${escapeHtml(lesson.id)}">
                     <span class="lesson-card-meta">
                       <span class="lesson-number">${escapeHtml(lesson.id)}</span>
@@ -317,6 +374,11 @@ function listResultsHtml() {
                     </span>
                     <strong>${escapeHtml(convertChinese(lesson.title))}</strong>
                     <span class="lesson-card-note">会話${escapeHtml(lesson.dialogue.length)}発話・単語${escapeHtml(lesson.vocabulary.length)}件</span>
+                    ${
+                      match.reasons.length
+                        ? `<span class="match-reason">${escapeHtml(match.reasons.join("・"))}一致</span>`
+                        : ""
+                    }
                   </a>
                 `,
               )
@@ -373,6 +435,7 @@ function bindListControls() {
     state.pendingConverterListUpdate = false;
     updateListResults();
     maybeLoadConverterForSearch(state.search);
+    updateNotice();
   };
   searchInput.addEventListener("compositionstart", () => {
     state.isComposingSearch = true;
