@@ -5,7 +5,7 @@ const STORAGE_KEYS = {
   category: "chinese-cafe-textbook:category",
 };
 
-const DATA_VERSION = "b8a23879910d";
+const DATA_VERSION = "ce24f431c93a";
 
 // Traditional conversion exceptions. OpenCC sometimes picks the wrong
 // Traditional form for a Simplified character whose correct form depends on
@@ -555,6 +555,10 @@ function highlightedChinese(text, word) {
   return escapedText.replaceAll(escapedWord, `<mark>${escapedWord}</mark>`);
 }
 
+function hskLevelLabel(item) {
+  return item.hskLevel ? `新HSK ${item.hskLevel}級` : "HSK語彙表外";
+}
+
 function vocabDetailHtml(lesson) {
   const selected = state.selectedVocab;
   if (!selected || selected.lessonId !== lesson.id) return "";
@@ -569,6 +573,7 @@ function vocabDetailHtml(lesson) {
           <strong lang="zh">${escapeHtml(convertChinese(item.zh))}</strong>
           <span class="pinyin">${escapeHtml(item.pinyin)}</span>
           <span class="ja">${escapeHtml(item.ja)}</span>
+          <span class="hsk-badge">${escapeHtml(hskLevelLabel(item))}</span>
         </div>
         <button type="button" class="vocab-close" data-vocab-close aria-label="単語の詳細を閉じる">閉じる</button>
       </div>

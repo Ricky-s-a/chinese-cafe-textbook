@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 LESSONS_DIR = ROOT / "lessons"
 README = ROOT / "README.md"
 OUTPUT = ROOT / "data" / "lessons.json"
+HSK_LEVELS = ROOT / "data" / "hsk_levels.json"
 INDEX = ROOT / "index.html"
 APP_JS = ROOT / "app.js"
 STYLES = ROOT / "styles.css"
@@ -235,6 +236,51 @@ def parse_lesson(path: Path) -> dict:
     }
 
 
+HSK_LEVEL_VALUES = (1, 2, 3, 4, 5, 6, "7-9", None)
+
+
+def apply_hsk_levels(lessons: list[dict]) -> Counter:
+    """Attach each vocabulary item's New HSK 3.0 level from data/hsk_levels.json.
+
+    Every vocabulary headword must have an explicit entry: a level (1-6 or
+    "7-9") or null when the headword is not in the HSK vocabulary list.
+    Missing or stale entries fail the build so new lessons cannot silently
+    ship without a classification.
+    """
+    try:
+        mapping = json.loads(HSK_LEVELS.read_text(encoding="utf-8"))["levels"]
+    except (OSError, ValueError, KeyError, TypeError) as exc:
+        raise ValidationError(f"could not read {HSK_LEVELS.name}: {exc}") from exc
+    if not isinstance(mapping, dict):
+        raise ValidationError(f"{HSK_LEVELS.name}: levels must be an object")
+
+    used = set()
+    counts: Counter = Counter()
+    for lesson in lessons:
+        for item in lesson["vocabulary"]:
+            word = item["zh"]
+            if word not in mapping:
+                raise ValidationError(
+                    f"{lesson['id']}: no HSK level entry for {word!r}; "
+                    f"add it to data/hsk_levels.json (null if not in the list)"
+                )
+            level = mapping[word]
+            if level not in HSK_LEVEL_VALUES:
+                raise ValidationError(
+                    f"data/hsk_levels.json: invalid level {level!r} for {word!r}"
+                )
+            item["hskLevel"] = level
+            used.add(word)
+            counts[str(level)] += 1
+    stale = sorted(set(mapping) - used)
+    if stale:
+        raise ValidationError(
+            "data/hsk_levels.json has entries not used by any lesson: "
+            + ", ".join(stale)
+        )
+    return counts
+
+
 DATA_VERSION_RE = re.compile(r'const DATA_VERSION = "[^"]*";')
 INDEX_ASSET_RE = {
     "styles.css": re.compile(r'(href="styles\.css\?v=)[^"]+(")'),
@@ -299,6 +345,7 @@ def main(check: bool = False) -> int:
         raise ValidationError("no lesson files found")
 
     lessons = [parse_lesson(path) for path in lesson_paths]
+    hsk_counts = apply_hsk_levels(lessons)
     ids = [lesson["id"] for lesson in lessons]
     # Lesson count is not fixed: ids must be contiguous from 001, so adding
     # lesson 101 (or beyond) only needs the new file, its category entry in
@@ -391,6 +438,14 @@ def main(check: bool = False) -> int:
     print(
         "Categories: "
         + ", ".join(f"{category} {category_counts[category]}" for category in CATEGORIES)
+    )
+    print(
+        "HSK levels: "
+        + ", ".join(
+            f"{label} {hsk_counts[label]}"
+            for label in ("1", "2", "3", "4", "5", "6", "7-9", "None")
+        )
+        + " (None = not in the HSK vocabulary list)"
     )
     return 0
 
