@@ -5,14 +5,48 @@ const STORAGE_KEYS = {
   category: "chinese-cafe-textbook:category",
 };
 
+const DATA_VERSION = "b8a23879910d";
+
+// Conversion exceptions applied after OpenCC. Add entries here when a word
+// needs a Traditional form different from OpenCC's output, for example:
+// "简体词": "繁體詞",
+const CUSTOM_CONVERSIONS = {};
+
+const memoryStorage = new Map();
+
+function storageGet(key) {
+  if (memoryStorage.has(key)) return memoryStorage.get(key);
+  try {
+    return window.localStorage.getItem(key);
+  } catch {
+    return null;
+  }
+}
+
+function storageSet(key, value) {
+  memoryStorage.set(key, value);
+  try {
+    window.localStorage.setItem(key, value);
+  } catch {
+    // Keep the in-memory value so the page remains usable when storage is
+    // blocked, full, or otherwise unavailable.
+  }
+}
+
+const savedScriptMode = storageGet(STORAGE_KEYS.scriptMode);
+const savedDifficulty = storageGet(STORAGE_KEYS.difficulty);
+
 const state = {
   lessons: [],
   categories: [],
-  category: localStorage.getItem(STORAGE_KEYS.category) || "all",
-  scriptMode: localStorage.getItem(STORAGE_KEYS.scriptMode) || "simplified",
-  difficulty: localStorage.getItem(STORAGE_KEYS.difficulty) || "beginner",
+  category: storageGet(STORAGE_KEYS.category) || "all",
+  scriptMode: savedScriptMode === "traditional" ? "traditional" : "simplified",
+  difficulty: ["beginner", "intermediate", "advanced"].includes(savedDifficulty)
+    ? savedDifficulty
+    : "beginner",
   search: "",
   converter: null,
+  converterLoading: null,
   converterFailed: false,
   revealed: new Set(),
   selectedVocab: null,
@@ -34,7 +68,14 @@ function escapeHtml(value) {
 function toTraditional(text) {
   if (!state.converter) return text;
   try {
-    return state.converter(text);
+    let converted = state.converter(text);
+    const exceptions = Object.entries(CUSTOM_CONVERSIONS).sort(
+      ([left], [right]) => right.length - left.length,
+    );
+    for (const [simplified, traditional] of exceptions) {
+      converted = converted.replaceAll(simplified, traditional);
+    }
+    return converted;
   } catch {
     state.converterFailed = true;
     updateNotice();
@@ -112,28 +153,46 @@ function syncControls() {
   updateNotice();
 }
 
-async function loadConverter() {
-  try {
-    const module = await import(
-      "https://cdn.jsdelivr.net/npm/opencc-js@1.4.2/dist/esm/full.js"
-    );
-    const OpenCC = module.default || module;
-    state.converter = OpenCC.Converter({ from: "cn", to: "tw" });
-    state.converterFailed = false;
-  } catch {
-    state.converter = null;
-    state.converterFailed = true;
-  }
-  buildSearchIndex();
-  syncControls();
-  const activeSearch = document.querySelector("#searchInput");
-  const restoreSearchFocus = document.activeElement === activeSearch;
-  const cursor = restoreSearchFocus ? activeSearch.selectionStart : null;
-  render();
-  if (restoreSearchFocus) {
-    const nextInput = document.querySelector("#searchInput");
-    nextInput?.focus();
-    if (cursor !== null) nextInput?.setSelectionRange(cursor, cursor);
+function ensureConverterLoaded() {
+  if (state.converter) return Promise.resolve(true);
+  if (state.converterLoading) return state.converterLoading;
+
+  state.converterLoading = (async () => {
+    try {
+      const module = await import(
+        "https://cdn.jsdelivr.net/npm/opencc-js@1.4.2/dist/esm/full.js"
+      );
+      const OpenCC = module.default || module;
+      state.converter = OpenCC.Converter({ from: "cn", to: "tw" });
+      state.converterFailed = false;
+    } catch {
+      state.converter = null;
+      state.converterFailed = true;
+    } finally {
+      state.converterLoading = null;
+    }
+
+    buildSearchIndex();
+    syncControls();
+    const activeSearch = document.querySelector("#searchInput");
+    const restoreSearchFocus = document.activeElement === activeSearch;
+    const cursor = restoreSearchFocus ? activeSearch.selectionStart : null;
+    render();
+    if (restoreSearchFocus) {
+      const nextInput = document.querySelector("#searchInput");
+      nextInput?.focus();
+      if (cursor !== null) nextInput?.setSelectionRange(cursor, cursor);
+    }
+    return Boolean(state.converter);
+  })();
+
+  return state.converterLoading;
+}
+
+function maybeLoadConverterForSearch(query) {
+  if (state.converter || state.converterLoading || state.converterFailed) return;
+  if (/\p{Script=Han}/u.test(query)) {
+    void ensureConverterLoaded();
   }
 }
 
@@ -199,7 +258,7 @@ function difficultyNote() {
 
 function renderList() {
   const query = state.search.trim();
-  const lastLessonId = localStorage.getItem(STORAGE_KEYS.lastLesson);
+  const lastLessonId = storageGet(STORAGE_KEYS.lastLesson);
   const lastLesson = lastLessonId ? lessonById(lastLessonId) : null;
   const filtered = state.lessons.filter((lesson) => {
     if (state.category !== "all" && lesson.category !== state.category) return false;
@@ -210,7 +269,7 @@ function renderList() {
     <section class="hero">
       <div class="hero-card">
         <p class="eyebrow">Chinese cafe textbook</p>
-        <h1>カフェで話す中国語、100本。</h1>
+        <h1>カフェで話す中国語、${escapeHtml(state.lessons.length)}本。</h1>
         <p>日常会話から旅行・仕事・健康まで、中国語・ピンイン・日本語訳の順で読める会話テキストです。簡体字と繁体字、初級・中級・上級を切り替えて練習できます。</p>
       </div>
       <aside class="resume-card">
@@ -252,7 +311,7 @@ function renderList() {
                       <span class="category-badge">${escapeHtml(lesson.category || "未分類")}</span>
                     </span>
                     <strong>${escapeHtml(convertChinese(lesson.title))}</strong>
-                    <span class="lesson-card-note">会話14発話・単語8件</span>
+                    <span class="lesson-card-note">会話${escapeHtml(lesson.dialogue.length)}発話・単語${escapeHtml(lesson.vocabulary.length)}件</span>
                   </a>
                 `,
               )
@@ -265,7 +324,7 @@ function renderList() {
   const categorySelect = document.querySelector("#categorySelect");
   categorySelect.addEventListener("change", (event) => {
     state.category = event.target.value;
-    localStorage.setItem(STORAGE_KEYS.category, state.category);
+    storageSet(STORAGE_KEYS.category, state.category);
     renderList();
   });
 
@@ -278,6 +337,7 @@ function renderList() {
     const nextInput = document.querySelector("#searchInput");
     nextInput.focus();
     nextInput.setSelectionRange(cursor, cursor);
+    maybeLoadConverterForSearch(state.search);
   };
   searchInput.addEventListener("compositionstart", () => {
     isComposingSearch = true;
@@ -440,7 +500,7 @@ function renderLesson(id) {
     return;
   }
 
-  localStorage.setItem(STORAGE_KEYS.lastLesson, lesson.id);
+  storageSet(STORAGE_KEYS.lastLesson, lesson.id);
   const index = state.lessons.findIndex((item) => item.id === lesson.id);
   const previous = state.lessons[index - 1];
   const next = state.lessons[index + 1];
@@ -448,7 +508,7 @@ function renderLesson(id) {
   app.innerHTML = `
     <div class="detail-top">
       <a class="back-link" href="#/">← 一覧へ</a>
-      <span class="lesson-number">${escapeHtml(lesson.id)} / 100</span>
+      <span class="lesson-number">${escapeHtml(lesson.id)} / ${escapeHtml(state.lessons.length)}</span>
     </div>
 
     <article class="detail-card">
@@ -529,15 +589,18 @@ function render() {
 document.querySelectorAll("[data-script-mode]").forEach((button) => {
   button.addEventListener("click", () => {
     state.scriptMode = button.dataset.scriptMode;
-    localStorage.setItem(STORAGE_KEYS.scriptMode, state.scriptMode);
+    storageSet(STORAGE_KEYS.scriptMode, state.scriptMode);
     render();
+    if (state.scriptMode === "traditional") {
+      void ensureConverterLoaded();
+    }
   });
 });
 
 document.querySelectorAll("[data-difficulty]").forEach((button) => {
   button.addEventListener("click", () => {
     state.difficulty = button.dataset.difficulty;
-    localStorage.setItem(STORAGE_KEYS.difficulty, state.difficulty);
+    storageSet(STORAGE_KEYS.difficulty, state.difficulty);
     state.revealed.clear();
     render();
   });
@@ -552,20 +615,24 @@ window.addEventListener("hashchange", () => {
 
 async function init() {
   syncControls();
-  loadConverter();
+  if (state.scriptMode === "traditional") {
+    void ensureConverterLoaded();
+  }
   try {
-    const response = await fetch("data/lessons.json?v=20261217-0909", { cache: "no-cache" });
+    const response = await fetch(`data/lessons.json?v=${DATA_VERSION}`, { cache: "no-cache" });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
     state.lessons = data.lessons || [];
     state.categories = data.categories || [];
+    const lessonCount = document.querySelector("#lessonCount");
+    if (lessonCount) lessonCount.textContent = `${state.lessons.length} lessons`;
     buildSearchIndex();
     if (
       state.category !== "all" &&
       !state.lessons.some((lesson) => lesson.category === state.category)
     ) {
       state.category = "all";
-      localStorage.setItem(STORAGE_KEYS.category, state.category);
+      storageSet(STORAGE_KEYS.category, state.category);
     }
     render();
   } catch (error) {

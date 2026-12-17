@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 from collections import Counter
 import re
@@ -14,6 +15,9 @@ ROOT = Path(__file__).resolve().parents[1]
 LESSONS_DIR = ROOT / "lessons"
 README = ROOT / "README.md"
 OUTPUT = ROOT / "data" / "lessons.json"
+INDEX = ROOT / "index.html"
+APP_JS = ROOT / "app.js"
+STYLES = ROOT / "styles.css"
 
 TITLE_RE = re.compile(r"^#\s+(\d{3})\s+(.+?)\s*$")
 SPEAKER_RE = re.compile(r"^([AB])：(.+?)\s*$")
@@ -230,6 +234,65 @@ def parse_lesson(path: Path) -> dict:
     }
 
 
+DATA_VERSION_RE = re.compile(r'const DATA_VERSION = "[^"]*";')
+INDEX_ASSET_RE = {
+    "styles.css": re.compile(r'(href="styles\.css\?v=)[^"]+(")'),
+    "app.js": re.compile(r'(src="app\.js\?v=)[^"]+(")'),
+}
+
+
+def content_version(content: bytes) -> str:
+    """Return a short, stable cache-busting version for file content."""
+    return hashlib.sha256(content).hexdigest()[:12]
+
+
+def replace_once(pattern: re.Pattern[str], replacement: str, text: str, label: str) -> str:
+    updated, count = pattern.subn(replacement, text, count=1)
+    if count != 1:
+        raise ValidationError(f"could not update asset version for {label}")
+    return updated
+
+
+def update_asset_versions() -> dict[str, str]:
+    """Update CSS/JS/data cache versions from content hashes.
+
+    Run this script after editing lessons, app.js, or styles.css. It is the
+    single place that writes ?v= values, so the three asset versions cannot
+    drift through manual edits. The app.js hash is calculated with the
+    DATA_VERSION value normalized, which makes repeated runs idempotent.
+    """
+    data_version = content_version(OUTPUT.read_bytes())
+
+    app_text = APP_JS.read_text(encoding="utf-8")
+    app_text = replace_once(
+        DATA_VERSION_RE,
+        f'const DATA_VERSION = "{data_version}";',
+        app_text,
+        "data/lessons.json",
+    )
+    APP_JS.write_text(app_text, encoding="utf-8")
+
+    normalized_app = DATA_VERSION_RE.sub(
+        'const DATA_VERSION = "<generated>";', app_text, count=1
+    )
+    versions = {
+        "styles.css": content_version(STYLES.read_bytes()),
+        "app.js": content_version(normalized_app.encode("utf-8")),
+        "data/lessons.json": data_version,
+    }
+
+    index_text = INDEX.read_text(encoding="utf-8")
+    for asset in ("styles.css", "app.js"):
+        index_text = replace_once(
+            INDEX_ASSET_RE[asset],
+            rf"\g<1>{versions[asset]}\g<2>",
+            index_text,
+            asset,
+        )
+    INDEX.write_text(index_text, encoding="utf-8")
+    return versions
+
+
 def main() -> int:
     lesson_paths = sorted(LESSONS_DIR.glob("*.md"))
     if len(lesson_paths) != 100:
@@ -280,7 +343,12 @@ def main() -> int:
         + "\n",
         encoding="utf-8",
     )
+    versions = update_asset_versions()
     print(f"Wrote {OUTPUT.relative_to(ROOT)}: {len(lessons)} lessons")
+    print(
+        "Asset versions: "
+        + ", ".join(f"{asset}={version}" for asset, version in versions.items())
+    )
     print(
         "Validated: ids 001-100, 14 dialogue utterances each, "
         "8 vocabulary items each, all vocabulary in own dialogue, "
