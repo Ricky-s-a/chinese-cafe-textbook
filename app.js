@@ -166,7 +166,7 @@ function renderList() {
                <p>前回読んだレッスンから続けられます。</p>
                <a href="#/lesson/${escapeHtml(lastLesson.id)}">続きを読む</a>`
             : `<h2>まずは001から</h2>
-               <p>減肥の会話から始めましょう。</p>
+               <p>减肥の会話から始めましょう。</p>
                <a href="#/lesson/001">001を開く</a>`
         }
       </aside>
@@ -215,13 +215,25 @@ function renderList() {
   });
 
   const searchInput = document.querySelector("#searchInput");
-  searchInput.addEventListener("input", (event) => {
+  let isComposingSearch = false;
+  const applySearch = (event) => {
     state.search = event.target.value;
     const cursor = event.target.selectionStart;
     renderList();
     const nextInput = document.querySelector("#searchInput");
     nextInput.focus();
     nextInput.setSelectionRange(cursor, cursor);
+  };
+  searchInput.addEventListener("compositionstart", () => {
+    isComposingSearch = true;
+  });
+  searchInput.addEventListener("compositionend", (event) => {
+    isComposingSearch = false;
+    applySearch(event);
+  });
+  searchInput.addEventListener("input", (event) => {
+    if (isComposingSearch || event.isComposing) return;
+    applySearch(event);
   });
 }
 
@@ -487,7 +499,7 @@ async function init() {
   syncControls();
   loadConverter();
   try {
-    const response = await fetch("data/lessons.json?v=20261217-0857", { cache: "no-cache" });
+    const response = await fetch("data/lessons.json?v=20261217-0903", { cache: "no-cache" });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
     state.lessons = data.lessons || [];

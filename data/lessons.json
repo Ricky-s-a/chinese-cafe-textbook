@@ -40,7 +40,7 @@
   "lessons": [
     {
       "id": "001",
-      "title": "減肥",
+      "title": "减肥",
       "category": "健康・運動",
       "dialogue": [
         {
@@ -75,9 +75,9 @@
         },
         {
           "speaker": "B",
-          "zh": "我打算少吃甜食，多运动。",
-          "pinyin": "Wǒ dǎsuàn shǎo chī tiánshí, duō yùndòng.",
-          "ja": "甘いものを控えて、もっと運動するつもり。"
+          "zh": "我打算少吃甜食，多运动，保持健康。",
+          "pinyin": "Wǒ dǎsuàn shǎo chī tiánshí, duō yùndòng, bǎochí jiànkāng.",
+          "ja": "甘いものを控えて、もっと運動して、健康を保つつもり。"
         },
         {
           "speaker": "A",
@@ -178,9 +178,9 @@
       "dialogue": [
         {
           "speaker": "A",
-          "zh": "你好，我想点一杯拿铁。",
-          "pinyin": "Nǐ hǎo, wǒ xiǎng diǎn yì bēi nátiě.",
-          "ja": "こんにちは、カフェラテを一杯注文したいです。"
+          "zh": "你好，我来点单，我想喝一杯拿铁。",
+          "pinyin": "Nǐ hǎo, wǒ lái diǎndān, wǒ xiǎng hē yì bēi nátiě.",
+          "ja": "こんにちは、注文します。カフェラテを一杯飲みたいです。"
         },
         {
           "speaker": "B",
@@ -3255,9 +3255,9 @@
         },
         {
           "speaker": "B",
-          "zh": "你看，这家超市今天蔬菜打八折。",
-          "pinyin": "Nǐ kàn, zhè jiā chāoshì jīntiān shūcài dǎ bā zhé.",
-          "ja": "見て、このスーパーは今日野菜が2割引だよ。"
+          "zh": "你看，这家超市今天蔬菜打折，打八折。",
+          "pinyin": "Nǐ kàn, zhè jiā chāoshì jīntiān shūcài dǎzhé, dǎ bā zhé.",
+          "ja": "見て、このスーパーは今日野菜が割引で、2割引だよ。"
         },
         {
           "speaker": "A",
@@ -4047,9 +4047,9 @@
         },
         {
           "speaker": "A",
-          "zh": "自己做便当能省不少钱吧。",
-          "pinyin": "Zìjǐ zuò biàndāng néng shěng bù shǎo qián ba.",
-          "ja": "自分でお弁当を作るとかなり節約できるよね。"
+          "zh": "自己做便当能省钱吧。",
+          "pinyin": "Zìjǐ zuò biàndāng néng shěngqián ba.",
+          "ja": "自分でお弁当を作ると節約できるよね。"
         },
         {
           "speaker": "B",
@@ -4833,9 +4833,9 @@
       "dialogue": [
         {
           "speaker": "A",
-          "zh": "你最近在找房子吗？听说你要搬家。",
-          "pinyin": "Nǐ zuìjìn zài zhǎo fángzi ma? Tīngshuō nǐ yào bānjiā.",
-          "ja": "最近家を探しているの？引っ越すと聞いたよ。"
+          "zh": "你最近在找房子租房吗？听说你要搬家。",
+          "pinyin": "Nǐ zuìjìn zài zhǎo fángzi zūfáng ma? Tīngshuō nǐ yào bānjiā.",
+          "ja": "最近、借りる家を探しているの？引っ越すと聞いたよ。"
         },
         {
           "speaker": "B",
@@ -5165,8 +5165,8 @@
         },
         {
           "speaker": "B",
-          "zh": "平时见面打个招呼，慢慢就熟悉了。",
-          "pinyin": "Píngshí jiànmiàn dǎ ge zhāohu, mànman jiù shúxī le.",
+          "zh": "平时见面打招呼，慢慢就熟悉了。",
+          "pinyin": "Píngshí jiànmiàn dǎ zhāohu, mànman jiù shúxī le.",
           "ja": "普段会ったら挨拶すれば、だんだん親しくなるよ。"
         },
         {
@@ -5764,9 +5764,9 @@
       "dialogue": [
         {
           "speaker": "A",
-          "zh": "你好，我想把日元换成人民币。",
-          "pinyin": "Nǐ hǎo, wǒ xiǎng bǎ Rìyuán huànchéng Rénmínbì.",
-          "ja": "こんにちは、日本円を人民元に両替したいです。"
+          "zh": "你好，我想换钱，把日元换成人民币。",
+          "pinyin": "Nǐ hǎo, wǒ xiǎng huàn qián, bǎ Rìyuán huànchéng Rénmínbì.",
+          "ja": "こんにちは、両替したいです。日本円を人民元に替えてください。"
         },
         {
           "speaker": "B",
@@ -5897,9 +5897,9 @@
       "dialogue": [
         {
           "speaker": "A",
-          "zh": "你好，我想寄一封信到日本。",
-          "pinyin": "Nǐ hǎo, wǒ xiǎng jì yì fēng xìn dào Rìběn.",
-          "ja": "こんにちは、日本へ手紙を送りたいです。"
+          "zh": "你好，我想在邮局寄信，寄到日本。",
+          "pinyin": "Nǐ hǎo, wǒ xiǎng zài yóujú jì xìn, jì dào Rìběn.",
+          "ja": "こんにちは、郵便局で日本へ手紙を送りたいです。"
         },
         {
           "speaker": "B",
@@ -6163,9 +6163,9 @@
       "dialogue": [
         {
           "speaker": "A",
-          "zh": "最近我的皮肤很干燥，经常发红。",
-          "pinyin": "Zuìjìn wǒ de pífū hěn gānzào, jīngcháng fāhóng.",
-          "ja": "最近肌がとても乾燥して、よく赤くなります。"
+          "zh": "最近我很注意美容，可是皮肤很干燥，经常发红。",
+          "pinyin": "Zuìjìn wǒ hěn zhùyì měiróng, kěshì pífū hěn gānzào, jīngcháng fāhóng.",
+          "ja": "最近美容に気をつけていますが、肌がとても乾燥して、よく赤くなります。"
         },
         {
           "speaker": "B",
@@ -6362,9 +6362,9 @@
         },
         {
           "speaker": "B",
-          "zh": "现在打八折，还送一双袜子。",
-          "pinyin": "Xiànzài dǎ bā zhé, hái sòng yì shuāng wàzi.",
-          "ja": "今は2割引きで、靴下も1足プレゼントしています。"
+          "zh": "现在打折，打八折，还送一双袜子。",
+          "pinyin": "Xiànzài dǎzhé, dǎ bā zhé, hái sòng yì shuāng wàzi.",
+          "ja": "今は割引で2割引き、靴下も1足プレゼントしています。"
         },
         {
           "speaker": "A",
@@ -6701,9 +6701,9 @@
         },
         {
           "speaker": "B",
-          "zh": "挺忙的，这学期选了五门课。",
-          "pinyin": "Tǐng máng de, zhè xuéqī xuǎn le wǔ mén kè.",
-          "ja": "かなり忙しいです。今学期は5科目取りました。"
+          "zh": "挺忙的，这学期选课选了五门。",
+          "pinyin": "Tǐng máng de, zhè xuéqī xuǎn kè xuǎn le wǔ mén.",
+          "ja": "かなり忙しいです。今学期は授業を5科目選びました。"
         },
         {
           "speaker": "A",
@@ -6767,9 +6767,9 @@
         },
         {
           "speaker": "A",
-          "zh": "中午要排很久的队吧？",
-          "pinyin": "Zhōngwǔ yào pái hěn jiǔ de duì ba?",
-          "ja": "昼は長く並ぶ必要がありますよね？"
+          "zh": "中午要排队吧？",
+          "pinyin": "Zhōngwǔ yào páiduì ba?",
+          "ja": "昼は並ぶ必要がありますよね？"
         },
         {
           "speaker": "B",
@@ -7360,9 +7360,9 @@
       "dialogue": [
         {
           "speaker": "A",
-          "zh": "早上好，今天的会议几点开始？",
-          "pinyin": "Zǎoshang hǎo, jīntiān de huìyì jǐ diǎn kāishǐ?",
-          "ja": "おはようございます。今日の会議は何時に始まりますか？"
+          "zh": "早上好，办公室今天的会议几点开始？",
+          "pinyin": "Zǎoshang hǎo, bàngōngshì jīntiān de huìyì jǐ diǎn kāishǐ?",
+          "ja": "おはようございます。オフィスの今日の会議は何時に始まりますか？"
         },
         {
           "speaker": "B",
@@ -7626,9 +7626,9 @@
       "dialogue": [
         {
           "speaker": "A",
-          "zh": "经理，我想请两天假。",
-          "pinyin": "Jīnglǐ, wǒ xiǎng qǐng liǎng tiān jià.",
-          "ja": "マネージャー、2日休暇を取りたいです。"
+          "zh": "经理，我想请假，请两天。",
+          "pinyin": "Jīnglǐ, wǒ xiǎng qǐngjià, qǐng liǎng tiān.",
+          "ja": "マネージャー、休暇を取りたいです。2日間です。"
         },
         {
           "speaker": "B",
@@ -7892,9 +7892,9 @@
       "dialogue": [
         {
           "speaker": "A",
-          "zh": "请先简单介绍一下你自己。",
-          "pinyin": "Qǐng xiān jiǎndān jièshào yíxià nǐ zìjǐ.",
-          "ja": "まず簡単に自己紹介をしてください。"
+          "zh": "面试开始前，请先简单介绍一下你自己。",
+          "pinyin": "Miànshì kāishǐ qián, qǐng xiān jiǎndān jièshào yíxià nǐ zìjǐ.",
+          "ja": "面接を始める前に、まず簡単に自己紹介をしてください。"
         },
         {
           "speaker": "B",

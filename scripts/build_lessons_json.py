@@ -208,6 +208,13 @@ def parse_lesson(path: Path) -> dict:
     if len(vocabulary) != 8:
         raise ValidationError(f"{path.name}: expected 8 vocabulary items, got {len(vocabulary)}")
 
+    dialogue_text = "\n".join(item["zh"] for item in dialogue)
+    missing_vocab = [item["zh"] for item in vocabulary if item["zh"] not in dialogue_text]
+    if missing_vocab:
+        raise ValidationError(
+            f"{path.name}: vocabulary not in own dialogue: {', '.join(missing_vocab)}"
+        )
+
     category = LESSON_CATEGORIES.get(lesson_id)
     if not category:
         raise ValidationError(f"{path.name}: category is not assigned")
@@ -276,7 +283,8 @@ def main() -> int:
     print(f"Wrote {OUTPUT.relative_to(ROOT)}: {len(lessons)} lessons")
     print(
         "Validated: ids 001-100, 14 dialogue utterances each, "
-        "8 vocabulary items each, README links 100, one known category each"
+        "8 vocabulary items each, all vocabulary in own dialogue, "
+        "README links 100, one known category each"
     )
     print(
         "Categories: "
