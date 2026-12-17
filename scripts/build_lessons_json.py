@@ -164,10 +164,15 @@ def parse_lesson(path: Path) -> dict:
     try:
         dialogue_start = lines.index("## 【会話文】")
         vocab_start = lines.index("## 【単語】")
+        free_talk_start = lines.index("## 【フリートーク】")
     except ValueError as exc:
-        raise ValidationError(f"{path.name}: dialogue/vocabulary heading not found") from exc
+        raise ValidationError(
+            f"{path.name}: dialogue/vocabulary/free-talk heading not found"
+        ) from exc
     if vocab_start <= dialogue_start:
         raise ValidationError(f"{path.name}: vocabulary heading appears before dialogue")
+    if free_talk_start <= vocab_start:
+        raise ValidationError(f"{path.name}: free-talk heading appears before vocabulary")
 
     dialogue_lines = [
         line.rstrip() for line in lines[dialogue_start + 1 : vocab_start] if line.strip()
@@ -198,7 +203,7 @@ def parse_lesson(path: Path) -> dict:
         )
 
     vocabulary = []
-    for line in lines[vocab_start + 1 :]:
+    for line in lines[vocab_start + 1 : free_talk_start]:
         if not line.strip():
             continue
         vocab_match = VOCAB_RE.match(line.strip())
@@ -216,6 +221,36 @@ def parse_lesson(path: Path) -> dict:
     if not 1 <= len(vocabulary) <= 20:
         raise ValidationError(
             f"{path.name}: expected 1-20 vocabulary items, got {len(vocabulary)}"
+        )
+
+    # Free-talk questions use the same zh / pinyin / ja triple as dialogue,
+    # without a speaker prefix. Exactly 3 open-ended questions per lesson.
+    free_talk_lines = [
+        line.rstrip() for line in lines[free_talk_start + 1 :] if line.strip()
+    ]
+    if len(free_talk_lines) % 3 != 0:
+        raise ValidationError(
+            f"{path.name}: free-talk line count {len(free_talk_lines)} "
+            "is not divisible by 3"
+        )
+    free_talk = []
+    for index in range(0, len(free_talk_lines), 3):
+        chinese, pinyin, japanese = free_talk_lines[index : index + 3]
+        if not chinese.strip() or not pinyin.strip() or not japanese.strip():
+            raise ValidationError(
+                f"{path.name}: empty zh/pinyin/Japanese in free-talk "
+                f"question {index // 3 + 1}"
+            )
+        free_talk.append(
+            {
+                "zh": chinese.strip(),
+                "pinyin": pinyin.strip(),
+                "ja": japanese.strip(),
+            }
+        )
+    if len(free_talk) != 3:
+        raise ValidationError(
+            f"{path.name}: expected 3 free-talk questions, got {len(free_talk)}"
         )
 
     dialogue_text = "\n".join(item["zh"] for item in dialogue)
@@ -237,6 +272,7 @@ def parse_lesson(path: Path) -> dict:
         "category": category,
         "dialogue": dialogue,
         "vocabulary": vocabulary,
+        "freeTalk": free_talk,
     }
 
 
@@ -436,7 +472,8 @@ def main(check: bool = False) -> int:
     )
     print(
         f"Validated: ids 001-{ids[-1]}, 14 dialogue utterances each, "
-        "1-20 vocabulary items each, all vocabulary in own dialogue, "
+        "1-20 vocabulary items each, 3 free-talk questions each, "
+        "all vocabulary in own dialogue, "
         f"README links {len(readme_links)}, one known category each"
     )
     print(

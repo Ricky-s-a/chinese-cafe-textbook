@@ -225,6 +225,23 @@
           "ja": "量る",
           "hskLevel": 5
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你觉得什么样的生活最健康？",
+          "pinyin": "Nǐ juéde shénme yàng de shēnghuó zuì jiànkāng?",
+          "ja": "どんな生活が一番健康的だと思いますか？"
+        },
+        {
+          "zh": "如果你想减肥，你会少吃什么，又会多做什么运动？",
+          "pinyin": "Rúguǒ nǐ xiǎng jiǎnféi, nǐ huì shǎo chī shénme, yòu huì duō zuò shénme yùndòng?",
+          "ja": "もし痩せたいと思ったら、何を控えて、どんな運動を増やしますか？"
+        },
+        {
+          "zh": "坚持运动最难的是什么，你怎么让自己不放弃？",
+          "pinyin": "Jiānchí yùndòng zuì nán de shì shénme, nǐ zěnme ràng zìjǐ bú fàngqì?",
+          "ja": "運動を続けるうえで一番大変なのは何ですか。どうやって諦めずに続けますか？"
+        }
       ]
     },
     {
@@ -414,6 +431,23 @@
           "ja": "少々お待ちください",
           "hskLevel": null
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你去咖啡店的时候，一般怎么点单？",
+          "pinyin": "Nǐ qù kāfēidiàn de shíhou, yìbān zěnme diǎndān?",
+          "ja": "カフェに行くとき、普段どうやって注文しますか？"
+        },
+        {
+          "zh": "热的拿铁和冰的拿铁，你更喜欢哪一种，为什么？",
+          "pinyin": "Rè de nátiě hé bīng de nátiě, nǐ gèng xǐhuan nǎ yì zhǒng, wèishénme?",
+          "ja": "ホットのラテとアイスのラテ、どちらが好きですか。なぜですか？"
+        },
+        {
+          "zh": "如果朋友第一次来这家咖啡店，你会推荐什么甜点？",
+          "pinyin": "Rúguǒ péngyou dìyī cì lái zhè jiā kāfēidiàn, nǐ huì tuījiàn shénme tiándiǎn?",
+          "ja": "友達が初めてこのカフェに来たら、どんなデザートをおすすめしますか？"
+        }
       ]
     },
     {
@@ -596,6 +630,23 @@
           "pinyin": "búcuò",
           "ja": "なかなかよい",
           "hskLevel": 2
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你来自哪里，那里有什么有意思的地方？",
+          "pinyin": "Nǐ láizì nǎlǐ, nàlǐ yǒu shénme yǒu yìsi de dìfang?",
+          "ja": "あなたはどこの出身ですか。そこにはどんな面白い場所がありますか？"
+        },
+        {
+          "zh": "你的工作最有意思的部分是什么？",
+          "pinyin": "Nǐ de gōngzuò zuì yǒu yìsi de bùfen shì shénme?",
+          "ja": "あなたの仕事で一番面白いところは何ですか？"
+        },
+        {
+          "zh": "平时你有什么爱好，周末经常做什么？",
+          "pinyin": "Píngshí nǐ yǒu shénme àihào, zhōumò jīngcháng zuò shénme?",
+          "ja": "普段どんな趣味がありますか。週末はよく何をしますか？"
         }
       ]
     },
@@ -786,6 +837,23 @@
           "ja": "登山する",
           "hskLevel": null
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你最喜欢什么天气，为什么？",
+          "pinyin": "Nǐ zuì xǐhuan shénme tiānqì, wèishénme?",
+          "ja": "どんな天気が一番好きですか。なぜですか？"
+        },
+        {
+          "zh": "下雨的时候，你一般怎么出门？",
+          "pinyin": "Xiàyǔ de shíhou, nǐ yìbān zěnme chūmén?",
+          "ja": "雨の日は、普段どうやって外出しますか？"
+        },
+        {
+          "zh": "如果明天是晴天，你打算去哪里？",
+          "pinyin": "Rúguǒ míngtiān shì qíngtiān, nǐ dǎsuàn qù nǎlǐ?",
+          "ja": "明日晴れたら、どこに行くつもりですか？"
+        }
       ]
     },
     {
@@ -968,6 +1036,23 @@
           "pinyin": "péi",
           "ja": "付き添う・一緒に行く",
           "hskLevel": 4
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你理想的周末是什么样的？",
+          "pinyin": "Nǐ lǐxiǎng de zhōumò shì shénme yàng de?",
+          "ja": "理想の週末はどんな感じですか？"
+        },
+        {
+          "zh": "工作很忙的时候，你怎么好好休息？",
+          "pinyin": "Gōngzuò hěn máng de shíhou, nǐ zěnme hǎohǎo xiūxi?",
+          "ja": "仕事が忙しいとき、どうやってしっかり休みますか？"
+        },
+        {
+          "zh": "这个周末你想陪谁一起做什么？",
+          "pinyin": "Zhège zhōumò nǐ xiǎng péi shéi yìqǐ zuò shénme?",
+          "ja": "今週末、誰と一緒に何をしたいですか？"
         }
       ]
     },
@@ -1158,6 +1243,23 @@
           "ja": "〜しなくてよい",
           "hskLevel": 3
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你买衣服的时候，最在意颜色、尺码还是价格？",
+          "pinyin": "Nǐ mǎi yīfu de shíhou, zuì zàiyì yánsè, chǐmǎ háishì jiàgé?",
+          "ja": "服を買うとき、色・サイズ・値段のうち何を一番重視しますか？"
+        },
+        {
+          "zh": "你觉得什么样的衣服最适合你？",
+          "pinyin": "Nǐ juéde shénme yàng de yīfu zuì shìhé nǐ?",
+          "ja": "どんな服が自分に一番似合うと思いますか？"
+        },
+        {
+          "zh": "如果你喜欢的外套打八折，你会马上买吗，为什么？",
+          "pinyin": "Rúguǒ nǐ xǐhuan de wàitào dǎ bā zhé, nǐ huì mǎshàng mǎi ma, wèishénme?",
+          "ja": "気に入ったコートが2割引きだったら、すぐ買いますか。なぜですか？"
+        }
       ]
     },
     {
@@ -1346,6 +1448,23 @@
           "pinyin": "zǒu cuò",
           "ja": "道を間違える",
           "hskLevel": null
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你去一个新地方的时候，一般怎么找路？",
+          "pinyin": "Nǐ qù yí gè xīn dìfang de shíhou, yìbān zěnme zhǎo lù?",
+          "ja": "新しい場所に行くとき、普段どうやって道を探しますか？"
+        },
+        {
+          "zh": "你走错路的时候，心里会怎么样，你会怎么办？",
+          "pinyin": "Nǐ zǒu cuò lù de shíhou, xīnli huì zěnmeyàng, nǐ huì zěnme bàn?",
+          "ja": "道を間違えたとき、どんな気持ちになりますか。どうしますか？"
+        },
+        {
+          "zh": "你家附近有什么明显的建筑，怎么走能到？",
+          "pinyin": "Nǐ jiā fùjìn yǒu shénme míngxiǎn de jiànzhù, zěnme zǒu néng dào?",
+          "ja": "家の近くにどんな目立つ建物がありますか。どう行けば着きますか？"
         }
       ]
     },
@@ -1536,6 +1655,23 @@
           "ja": "〜に従って",
           "hskLevel": null
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你平时坐地铁去哪里，大概要多久？",
+          "pinyin": "Nǐ píngshí zuò dìtiě qù nǎlǐ, dàgài yào duōjiǔ?",
+          "ja": "普段地下鉄でどこに行きますか。だいたいどれくらいかかりますか？"
+        },
+        {
+          "zh": "早高峰的时候坐地铁，你有什么感受？",
+          "pinyin": "Zǎo gāofēng de shíhou zuò dìtiě, nǐ yǒu shénme gǎnshòu?",
+          "ja": "朝のラッシュ時に地下鉄に乗ると、どんな気持ちになりますか？"
+        },
+        {
+          "zh": "如果换乘的时候找不到指示牌，你会怎么办？",
+          "pinyin": "Rúguǒ huànchéng de shíhou zhǎo bú dào zhǐshìpái, nǐ huì zěnme bàn?",
+          "ja": "乗り換えのときに案内表示が見つからなかったら、どうしますか？"
+        }
       ]
     },
     {
@@ -1724,6 +1860,23 @@
           "pinyin": "jiéshù",
           "ja": "終わる",
           "hskLevel": 3
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你最喜欢哪部电影，为什么？",
+          "pinyin": "Nǐ zuì xǐhuan nǎ bù diànyǐng, wèishénme?",
+          "ja": "一番好きな映画は何ですか。なぜですか？"
+        },
+        {
+          "zh": "看电影的时候，你喜欢坐前排、中间还是后排？",
+          "pinyin": "Kàn diànyǐng de shíhou, nǐ xǐhuan zuò qiánpái, zhōngjiān háishì hòupái?",
+          "ja": "映画を見るとき、前・真ん中・後ろのどこに座るのが好きですか？"
+        },
+        {
+          "zh": "最近有什么电影评价很高，你想和谁一起去看？",
+          "pinyin": "Zuìjìn yǒu shénme diànyǐng píngjià hěn gāo, nǐ xiǎng hé shéi yìqǐ qù kàn?",
+          "ja": "最近評価の高い映画はありますか。誰と一緒に見に行きたいですか？"
         }
       ]
     },
@@ -1914,6 +2067,23 @@
           "ja": "香ばしい・いい香りがする",
           "hskLevel": 4
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你最拿手的菜是什么，怎么做？",
+          "pinyin": "Nǐ zuì náshǒu de cài shì shénme, zěnme zuò?",
+          "ja": "一番得意な料理は何ですか。どうやって作りますか？"
+        },
+        {
+          "zh": "自己做饭和在外面吃饭，你更喜欢哪一种，为什么？",
+          "pinyin": "Zìjǐ zuòfàn hé zài wàimiàn chīfàn, nǐ gèng xǐhuan nǎ yì zhǒng, wèishénme?",
+          "ja": "自炊と外食、どちらが好きですか。なぜですか？"
+        },
+        {
+          "zh": "如果朋友来你家吃饭，你会做什么菜招待他？",
+          "pinyin": "Rúguǒ péngyou lái nǐ jiā chīfàn, nǐ huì zuò shénme cài zhāodài tā?",
+          "ja": "友達が家に食事に来たら、どんな料理でもてなしますか？"
+        }
       ]
     },
     {
@@ -2102,6 +2272,23 @@
           "pinyin": "shuìmián",
           "ja": "睡眠",
           "hskLevel": 5
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你每周运动几次，主要练什么？",
+          "pinyin": "Nǐ měi zhōu yùndòng jǐ cì, zhǔyào liàn shénme?",
+          "ja": "週に何回運動しますか。主に何を鍛えますか？"
+        },
+        {
+          "zh": "运动以后，你怎么吃、怎么休息？",
+          "pinyin": "Yùndòng yǐhòu, nǐ zěnme chī, zěnme xiūxi?",
+          "ja": "運動した後は、食事や休息をどうしていますか？"
+        },
+        {
+          "zh": "如果你有一个运动伙伴，你想和他一起做什么运动？",
+          "pinyin": "Rúguǒ nǐ yǒu yí gè yùndòng huǒbàn, nǐ xiǎng hé tā yìqǐ zuò shénme yùndòng?",
+          "ja": "運動仲間がいたら、一緒にどんな運動をしたいですか？"
         }
       ]
     },
@@ -2292,6 +2479,23 @@
           "ja": "はっきりしている",
           "hskLevel": 3
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你为什么学习中文，学了多久了？",
+          "pinyin": "Nǐ wèishénme xuéxí Zhōngwén, xué le duōjiǔ le?",
+          "ja": "なぜ中国語を勉強していますか。どれくらい勉強していますか？"
+        },
+        {
+          "zh": "你觉得中文最难的是声调、生词还是表达？",
+          "pinyin": "Nǐ juéde Zhōngwén zuì nán de shì shēngdiào, shēngcí háishì biǎodá?",
+          "ja": "中国語で一番難しいのは声調・単語・表現のどれだと思いますか？"
+        },
+        {
+          "zh": "你用什么方法记生词，效果怎么样？",
+          "pinyin": "Nǐ yòng shénme fāngfǎ jì shēngcí, xiàoguǒ zěnmeyàng?",
+          "ja": "どんな方法で新しい単語を覚えていますか。効果はどうですか？"
+        }
       ]
     },
     {
@@ -2481,6 +2685,23 @@
           "ja": "確認する",
           "hskLevel": 5
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你觉得什么样的会议最有用？",
+          "pinyin": "Nǐ juéde shénme yàng de huìyì zuì yǒuyòng?",
+          "ja": "どんな会議が一番役に立つと思いますか？"
+        },
+        {
+          "zh": "开会的时候，你一般负责汇报、讨论还是记录？",
+          "pinyin": "Kāihuì de shíhou, nǐ yìbān fùzé huìbào, tǎolùn háishì jìlù?",
+          "ja": "会議では普段、報告・議論・記録のどれを担当しますか？"
+        },
+        {
+          "zh": "如果会议持续太久，你会怎么想，怎么办？",
+          "pinyin": "Rúguǒ huìyì chíxù tài jiǔ, nǐ huì zěnme xiǎng, zěnme bàn?",
+          "ja": "会議が長引きすぎたら、どう思いますか。どうしますか？"
+        }
       ]
     },
     {
@@ -2663,6 +2884,23 @@
           "pinyin": "xìngmíng",
           "ja": "氏名",
           "hskLevel": 2
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你订酒店的时候，最在意价格、位置还是早餐？",
+          "pinyin": "Nǐ dìng jiǔdiàn de shíhou, zuì zàiyì jiàgé, wèizhi háishì zǎocān?",
+          "ja": "ホテルを予約するとき、値段・場所・朝食のうち何を一番気にしますか？"
+        },
+        {
+          "zh": "你住过最喜欢的酒店是什么样的？",
+          "pinyin": "Nǐ zhù guo zuì xǐhuan de jiǔdiàn shì shénme yàng de?",
+          "ja": "今まで泊まった中で一番気に入ったホテルはどんなところでしたか？"
+        },
+        {
+          "zh": "如果可以住海景房，你想在哪里旅行，住几晚？",
+          "pinyin": "Rúguǒ kěyǐ zhù hǎijǐng fáng, nǐ xiǎng zài nǎlǐ lǚxíng, zhù jǐ wǎn?",
+          "ja": "海が見える部屋に泊まれるなら、どこへ旅行して何泊したいですか？"
         }
       ]
     },
@@ -2853,6 +3091,23 @@
           "ja": "よい旅を・道中無事に",
           "hskLevel": null
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你去机场的时候，一般提前多久到？",
+          "pinyin": "Nǐ qù jīchǎng de shíhou, yìbān tíqián duōjiǔ dào?",
+          "ja": "空港に行くとき、普段どれくらい前に着きますか？"
+        },
+        {
+          "zh": "你的行李里最不能忘的东西是什么，为什么？",
+          "pinyin": "Nǐ de xíngli lǐ zuì bù néng wàng de dōngxi shì shénme, wèishénme?",
+          "ja": "荷物の中で絶対に忘れられないものは何ですか。なぜですか？"
+        },
+        {
+          "zh": "如果航班延误了，你会在机场做什么？",
+          "pinyin": "Rúguǒ hángbān yánwù le, nǐ huì zài jīchǎng zuò shénme?",
+          "ja": "フライトが遅れたら、空港で何をしますか？"
+        }
       ]
     },
     {
@@ -3041,6 +3296,23 @@
           "pinyin": "fàn hòu",
           "ja": "食後",
           "hskLevel": null
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你身体不舒服的时候，一般先做什么？",
+          "pinyin": "Nǐ shēntǐ bù shūfu de shíhou, yìbān xiān zuò shénme?",
+          "ja": "体調が悪いとき、普段まず何をしますか？"
+        },
+        {
+          "zh": "你上次感冒是什么时候，那时候怎么样？",
+          "pinyin": "Nǐ shàng cì gǎnmào shì shénme shíhou, nà shíhou zěnmeyàng?",
+          "ja": "前回風邪を引いたのはいつですか。そのときどうでしたか？"
+        },
+        {
+          "zh": "如果你发烧了，你会吃药、休息还是马上看医生？",
+          "pinyin": "Rúguǒ nǐ fāshāo le, nǐ huì chī yào, xiūxi háishì mǎshàng kàn yīshēng?",
+          "ja": "熱が出たら、薬を飲む・休む・すぐ病院に行くのどれをしますか？"
         }
       ]
     },
@@ -3231,6 +3503,23 @@
           "ja": "ダウンロードする",
           "hskLevel": 5
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你每天用得最多的手机应用是什么，它有什么功能？",
+          "pinyin": "Nǐ měitiān yòng de zuì duō de shǒujī yìngyòng shì shénme, tā yǒu shénme gōngnéng?",
+          "ja": "毎日一番よく使うスマホアプリは何ですか。どんな機能がありますか？"
+        },
+        {
+          "zh": "你愿意为手机应用付费订阅吗，为什么？",
+          "pinyin": "Nǐ yuànyì wèi shǒujī yìngyòng fùfèi dìngyuè ma, wèishénme?",
+          "ja": "スマホアプリに課金して登録するのはありですか。なぜですか？"
+        },
+        {
+          "zh": "你觉得什么样的应用界面最简单、最好用？",
+          "pinyin": "Nǐ juéde shénme yàng de yìngyòng jièmiàn zuì jiǎndān, zuì hǎoyòng?",
+          "ja": "どんなアプリの画面が一番シンプルで使いやすいと思いますか？"
+        }
       ]
     },
     {
@@ -3419,6 +3708,23 @@
           "pinyin": "chúfáng",
           "ja": "キッチン",
           "hskLevel": 4
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你们家聚会的时候，一般谁会来参加？",
+          "pinyin": "Nǐmen jiā jùhuì de shíhou, yìbān shéi huì lái cānjiā?",
+          "ja": "家族で集まるとき、普段誰が来ますか？"
+        },
+        {
+          "zh": "家庭聚会的时候，你们喜欢吃什么、聊什么？",
+          "pinyin": "Jiātíng jùhuì de shíhou, nǐmen xǐhuan chī shénme, liáo shénme?",
+          "ja": "家族の集まりでは、何を食べて何を話すのが好きですか？"
+        },
+        {
+          "zh": "如果你要帮忙准备聚会，你想负责做什么？",
+          "pinyin": "Rúguǒ nǐ yào bāngmáng zhǔnbèi jùhuì, nǐ xiǎng fùzé zuò shénme?",
+          "ja": "集まりの準備を手伝うなら、何を担当したいですか？"
         }
       ]
     },
@@ -3609,6 +3915,23 @@
           "ja": "飾り付ける・準備する",
           "hskLevel": 6
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你理想的生日派对是什么样的？",
+          "pinyin": "Nǐ lǐxiǎng de shēngrì pàiduì shì shénme yàng de?",
+          "ja": "理想の誕生日パーティーはどんな感じですか？"
+        },
+        {
+          "zh": "你收到过最开心的生日礼物是什么？",
+          "pinyin": "Nǐ shōu dào guo zuì kāixīn de shēngrì lǐwù shì shénme?",
+          "ja": "今までもらって一番うれしかった誕生日プレゼントは何ですか？"
+        },
+        {
+          "zh": "如果要给朋友一个惊喜，你会怎么准备？",
+          "pinyin": "Rúguǒ yào gěi péngyou yí gè jīngxǐ, nǐ huì zěnme zhǔnbèi?",
+          "ja": "友達にサプライズをするなら、どう準備しますか？"
+        }
       ]
     },
     {
@@ -3797,6 +4120,23 @@
           "pinyin": "wèi",
           "ja": "餌をやる",
           "hskLevel": 1
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "如果你可以养宠物，你想养什么，为什么？",
+          "pinyin": "Rúguǒ nǐ kěyǐ yǎng chǒngwù, nǐ xiǎng yǎng shénme, wèishénme?",
+          "ja": "ペットを飼えるなら、何を飼いたいですか。なぜですか？"
+        },
+        {
+          "zh": "你觉得养宠物最快乐和最麻烦的是什么？",
+          "pinyin": "Nǐ juéde yǎng chǒngwù zuì kuàilè hé zuì máfan de shì shénme?",
+          "ja": "ペットを飼ううえで一番楽しいことと一番大変なことは何だと思いますか？"
+        },
+        {
+          "zh": "你出门旅行的时候，会请谁照顾你的宠物？",
+          "pinyin": "Nǐ chūmén lǚxíng de shíhou, huì qǐng shéi zhàogù nǐ de chǒngwù?",
+          "ja": "旅行に出かけるとき、誰にペットの世話を頼みますか？"
         }
       ]
     },
@@ -3987,6 +4327,23 @@
           "ja": "借りる・貸す",
           "hskLevel": 3
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你最近读了什么书，故事怎么样？",
+          "pinyin": "Nǐ zuìjìn dú le shénme shū, gùshi zěnmeyàng?",
+          "ja": "最近どんな本を読みましたか。話はどうでしたか？"
+        },
+        {
+          "zh": "纸质书和电子书，你更喜欢哪一种，为什么？",
+          "pinyin": "Zhǐzhì shū hé diànzǐ shū, nǐ gèng xǐhuan nǎ yì zhǒng, wèishénme?",
+          "ja": "紙の本と電子書籍、どちらが好きですか。なぜですか？"
+        },
+        {
+          "zh": "你读书的时候，喜欢把什么句子记在笔记里？",
+          "pinyin": "Nǐ dúshū de shíhou, xǐhuan bǎ shénme jùzi jì zài bǐjì lǐ?",
+          "ja": "本を読むとき、どんな文をノートに書き留めるのが好きですか？"
+        }
       ]
     },
     {
@@ -4175,6 +4532,23 @@
           "pinyin": "kǒuyǔ",
           "ja": "口語・会話",
           "hskLevel": 4
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你最近在听什么音乐，为什么喜欢？",
+          "pinyin": "Nǐ zuìjìn zài tīng shénme yīnyuè, wèishénme xǐhuan?",
+          "ja": "最近どんな音楽を聴いていますか。なぜ好きですか？"
+        },
+        {
+          "zh": "你觉得听中文歌对学习中文有什么帮助？",
+          "pinyin": "Nǐ juéde tīng Zhōngwén gē duì xuéxí Zhōngwén yǒu shénme bāngzhù?",
+          "ja": "中国語の歌を聴くことは、中国語学習にどんな役に立つと思いますか？"
+        },
+        {
+          "zh": "如果可以去看演唱会，你想看谁的，和谁一起去？",
+          "pinyin": "Rúguǒ kěyǐ qù kàn yǎnchànghuì, nǐ xiǎng kàn shéi de, hé shéi yìqǐ qù?",
+          "ja": "コンサートに行けるなら、誰のを見たいですか。誰と一緒に行きたいですか？"
         }
       ]
     },
@@ -4365,6 +4739,23 @@
           "ja": "少し",
           "hskLevel": 4
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你平时喜欢拍什么照片，风景还是人？",
+          "pinyin": "Nǐ píngshí xǐhuan pāi shénme zhàopiàn, fēngjǐng háishì rén?",
+          "ja": "普段どんな写真を撮るのが好きですか。風景ですか、人ですか？"
+        },
+        {
+          "zh": "你拍过最喜欢的一张照片是什么样的？",
+          "pinyin": "Nǐ pāi guo zuì xǐhuan de yì zhāng zhàopiàn shì shénme yàng de?",
+          "ja": "今まで撮った中で一番気に入っている写真はどんな写真ですか？"
+        },
+        {
+          "zh": "你拍照以后会修图吗，你怎么修？",
+          "pinyin": "Nǐ pāizhào yǐhòu huì xiū tú ma, nǐ zěnme xiū?",
+          "ja": "写真を撮った後、加工しますか。どう加工しますか？"
+        }
       ]
     },
     {
@@ -4553,6 +4944,23 @@
           "pinyin": "bǐnggān",
           "ja": "ビスケット・クッキー",
           "hskLevel": 4
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你喜欢在什么样的公园散步？",
+          "pinyin": "Nǐ xǐhuan zài shénme yàng de gōngyuán sànbù?",
+          "ja": "どんな公園を散歩するのが好きですか？"
+        },
+        {
+          "zh": "散步的时候，你喜欢一个人想事情，还是和朋友聊天？",
+          "pinyin": "Sànbù de shíhou, nǐ xǐhuan yí gè rén xiǎng shìqing, háishì hé péngyou liáotiān?",
+          "ja": "散歩のとき、一人で考えるのと友達と話すの、どちらが好きですか？"
+        },
+        {
+          "zh": "如果周末去公园野餐，你会带什么吃的？",
+          "pinyin": "Rúguǒ zhōumò qù gōngyuán yěcān, nǐ huì dài shénme chī de?",
+          "ja": "週末公園でピクニックをするなら、どんな食べ物を持って行きますか？"
         }
       ]
     },
@@ -4743,6 +5151,23 @@
           "ja": "現金",
           "hskLevel": 4
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你去超市的时候，会先列购物清单吗，为什么？",
+          "pinyin": "Nǐ qù chāoshì de shíhou, huì xiān liè gòuwù qīngdān ma, wèishénme?",
+          "ja": "スーパーに行くとき、先に買い物リストを作りますか。なぜですか？"
+        },
+        {
+          "zh": "你在超市最常买什么东西？",
+          "pinyin": "Nǐ zài chāoshì zuì cháng mǎi shénme dōngxi?",
+          "ja": "スーパーで一番よく買うものは何ですか？"
+        },
+        {
+          "zh": "看到特价的东西，你会多买一点吗，什么东西你会多买？",
+          "pinyin": "Kàn dào tèjià de dōngxi, nǐ huì duō mǎi yìdiǎn ma, shénme dōngxi nǐ huì duō mǎi?",
+          "ja": "特売品を見たら多めに買いますか。どんなものなら多めに買いますか？"
+        }
       ]
     },
     {
@@ -4931,6 +5356,23 @@
           "pinyin": "chóngfù",
           "ja": "繰り返す、確認する",
           "hskLevel": 5
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你去餐厅点菜时，最喜欢看菜单上的什么菜？",
+          "pinyin": "Nǐ qù cāntīng diǎncài shí, zuì xǐhuan kàn càidān shàng de shénme cài?",
+          "ja": "レストランで注文するとき、メニューでどんな料理を一番見ますか？"
+        },
+        {
+          "zh": "如果朋友不能吃辣，你会推荐什么清淡的菜？",
+          "pinyin": "Rúguǒ péngyou bù néng chī là, nǐ huì tuījiàn shénme qīngdàn de cài?",
+          "ja": "友達が辛いものを食べられない場合、どんなあっさりした料理をおすすめしますか？"
+        },
+        {
+          "zh": "你选主食的时候，怎么决定吃米饭还是面条？",
+          "pinyin": "Nǐ xuǎn zhǔshí de shíhou, zěnme juédìng chī mǐfàn háishi miàntiáo?",
+          "ja": "主食を選ぶとき、ご飯か麺かをどうやって決めますか？"
         }
       ]
     },
@@ -5121,6 +5563,23 @@
           "ja": "薄い、あっさりした",
           "hskLevel": 5
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你什么时候最想喝一杯乌龙茶？",
+          "pinyin": "Nǐ shénme shíhou zuì xiǎng hē yì bēi wūlóngchá?",
+          "ja": "どんなときに烏龍茶を一番飲みたくなりますか？"
+        },
+        {
+          "zh": "你泡茶的时候，怎么知道水温合适不合适？",
+          "pinyin": "Nǐ pào chá de shíhou, zěnme zhīdào shuǐwēn héshì bù héshì?",
+          "ja": "お茶を淹れるとき、水温が適切かどうかをどうやって判断しますか？"
+        },
+        {
+          "zh": "如果晚上喝浓茶会失眠，你会喝什么饮料？",
+          "pinyin": "Rúguǒ wǎnshang hē nóng chá huì shīmián, nǐ huì hē shénme yǐnliào?",
+          "ja": "夜に濃いお茶を飲むと眠れなくなる場合、どんな飲み物を飲みますか？"
+        }
       ]
     },
     {
@@ -5309,6 +5768,23 @@
           "pinyin": "qǐngkè",
           "ja": "おごる、招待する",
           "hskLevel": 3
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你早上喝咖啡以后，精神会有什么变化？",
+          "pinyin": "Nǐ zǎoshang hē kāfēi yǐhòu, jīngshén huì yǒu shénme biànhuà?",
+          "ja": "朝コーヒーを飲んだ後、気分や元気さはどう変わりますか？"
+        },
+        {
+          "zh": "卡布奇诺的奶泡和摩卡的巧克力味，你更喜欢哪一个？",
+          "pinyin": "Kǎbùqínuò de nǎipào hé mókǎ de qiǎokèlì wèi, nǐ gèng xǐhuan nǎ yí ge?",
+          "ja": "カプチーノのミルクフォームとモカのチョコレートの味、どちらが好きですか？"
+        },
+        {
+          "zh": "如果咖啡因让你睡不着，你会怎么选咖啡？",
+          "pinyin": "Rúguǒ kāfēiyīn ràng nǐ shuì bù zháo, nǐ huì zěnme xuǎn kāfēi?",
+          "ja": "カフェインで眠れなくなる場合、コーヒーをどう選びますか？"
         }
       ]
     },
@@ -5499,6 +5975,23 @@
           "ja": "必要だ、要る",
           "hskLevel": 3
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你心情不好的时候，会吃什么甜点？",
+          "pinyin": "Nǐ xīnqíng bù hǎo de shíhou, huì chī shénme tiándiǎn?",
+          "ja": "気分が良くないとき、どんなデザートを食べますか？"
+        },
+        {
+          "zh": "提拉米苏和抹茶蛋糕，你想和谁一起分享？",
+          "pinyin": "Tílāmǐsū hé mǒchá dàngāo, nǐ xiǎng hé shéi yìqǐ fēnxiǎng?",
+          "ja": "ティラミスと抹茶ケーキを、誰と一緒に分け合って食べたいですか？"
+        },
+        {
+          "zh": "你做饼干或者布丁的时候，遇到过什么失败？",
+          "pinyin": "Nǐ zuò bǐnggān huòzhě bùdīng de shíhou, yùdào guo shénme shībài?",
+          "ja": "クッキーやプリンを作るとき、どんな失敗をしたことがありますか？"
+        }
       ]
     },
     {
@@ -5687,6 +6180,23 @@
           "pinyin": "jīngshen",
           "ja": "元気、精神",
           "hskLevel": 5
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你平时吃早餐时，最看重方便还是味道？",
+          "pinyin": "Nǐ píngshí chī zǎocān shí, zuì kànzhòng fāngbiàn háishi wèidào?",
+          "ja": "普段朝食を食べるとき、便利さと味のどちらを一番重視しますか？"
+        },
+        {
+          "zh": "包子和油条，你更想在周末吃哪一种？",
+          "pinyin": "Bāozi hé yóutiáo, nǐ gèng xiǎng zài zhōumò chī nǎ yì zhǒng?",
+          "ja": "肉まんと油条（揚げパン）、週末にはどちらを食べたいですか？"
+        },
+        {
+          "zh": "如果早上要排队买早餐，你最多愿意等多久？",
+          "pinyin": "Rúguǒ zǎoshang yào páiduì mǎi zǎocān, nǐ zuìduō yuànyì děng duō jiǔ?",
+          "ja": "朝、朝食を買うのに並ばなければならない場合、最大でどのくらい待てますか？"
         }
       ]
     },
@@ -5877,6 +6387,23 @@
           "ja": "考え、アイデア",
           "hskLevel": 4
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你带便当去上班或者上学时，里面常放什么菜？",
+          "pinyin": "Nǐ dài biàndāng qù shàngbān huòzhě shàngxué shí, lǐmiàn cháng fàng shénme cài?",
+          "ja": "お弁当を持って仕事や学校に行くとき、中にはよくどんなおかずを入れますか？"
+        },
+        {
+          "zh": "你觉得自己做便当，怎么才能既省钱又健康？",
+          "pinyin": "Nǐ juéde zìjǐ zuò biàndāng, zěnme cái néng jì shěng qián yòu jiànkāng?",
+          "ja": "自分でお弁当を作る場合、どうすれば節約と健康を両立できると思いますか？"
+        },
+        {
+          "zh": "午餐高峰时用微波炉要排队，你会提前多久去加热？",
+          "pinyin": "Wǔcān gāofēng shí yòng wēibōlú yào páiduì, nǐ huì tíqián duō jiǔ qù jiārè?",
+          "ja": "昼食のピーク時に電子レンジを使うのに並ぶ場合、どのくらい早く温めに行きますか？"
+        }
       ]
     },
     {
@@ -6065,6 +6592,23 @@
           "pinyin": "jiǎndān",
           "ja": "簡単だ",
           "hskLevel": 3
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你请朋友来家里吃晚餐时，最想做哪一种聚会？",
+          "pinyin": "Nǐ qǐng péngyou lái jiālǐ chī wǎncān shí, zuì xiǎng zuò nǎ yì zhǒng jùhuì?",
+          "ja": "友達を家に招いて夕食を食べるとき、どんな集まりにしたいですか？"
+        },
+        {
+          "zh": "如果客人吃素，你会准备什么素菜？",
+          "pinyin": "Rúguǒ kèrén chī sù, nǐ huì zhǔnbèi shénme sùcài?",
+          "ja": "お客さんがベジタリアンの場合、どんな野菜料理を用意しますか？"
+        },
+        {
+          "zh": "你觉得火锅聚会热闹在哪里？",
+          "pinyin": "Nǐ juéde huǒguō jùhuì rènao zài nǎlǐ?",
+          "ja": "火鍋の集まりは、どんなところがにぎやかだと思いますか？"
         }
       ]
     },
@@ -6255,6 +6799,23 @@
           "ja": "喉",
           "hskLevel": "7-9"
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "夏天吃西瓜和芒果，你觉得哪一种更解渴？",
+          "pinyin": "Xiàtiān chī xīguā hé mángguǒ, nǐ juéde nǎ yì zhǒng gèng jiěkě?",
+          "ja": "夏にスイカとマンゴーを食べる場合、どちらがより喉の渇きを癒すと思いますか？"
+        },
+        {
+          "zh": "你挑水果的时候，怎么看它新不新鲜？",
+          "pinyin": "Nǐ tiāo shuǐguǒ de shíhou, zěnme kàn tā xīn bù xīnxiān?",
+          "ja": "果物を選ぶとき、新鮮かどうかをどうやって見分けますか？"
+        },
+        {
+          "zh": "当季水果打折时，你买回家以后会怎么吃？",
+          "pinyin": "Dāngjì shuǐguǒ dǎzhé shí, nǐ mǎi huí jiā yǐhòu huì zěnme chī?",
+          "ja": "旬の果物が割引になっているとき、買って帰った後はどう食べますか？"
+        }
       ]
     },
     {
@@ -6443,6 +7004,23 @@
           "pinyin": "shùnlù",
           "ja": "ついでに、道すがら",
           "hskLevel": "7-9"
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你去菜市场买蔬菜时，最喜欢逛哪一部分？",
+          "pinyin": "Nǐ qù càishìchǎng mǎi shūcài shí, zuì xǐhuan guàng nǎ yí bùfen?",
+          "ja": "市場へ野菜を買いに行くとき、どのコーナーを一番見て回るのが好きですか？"
+        },
+        {
+          "zh": "菠菜和茄子，你平时怎么做好吃？",
+          "pinyin": "Bōcài hé qiézi, nǐ píngshí zěnme zuò hǎochī?",
+          "ja": "ほうれん草とナスは、普段どう調理するとおいしくなりますか？"
+        },
+        {
+          "zh": "你看到西红柿发黄时，会怎么决定买不买？",
+          "pinyin": "Nǐ kàndào xīhóngshì fāhuáng shí, huì zěnme juédìng mǎi bù mǎi?",
+          "ja": "トマトが黄色くなっているのを見たとき、買うかどうかをどう決めますか？"
         }
       ]
     },
@@ -6633,6 +7211,23 @@
           "ja": "安心する",
           "hskLevel": 3
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你点外卖时，最常下单什么小吃？",
+          "pinyin": "Nǐ diǎn wàimài shí, zuì cháng xiàdān shénme xiǎochī?",
+          "ja": "出前を頼むとき、どんな軽食を一番よく注文しますか？"
+        },
+        {
+          "zh": "麻辣烫吃微辣还是更辣，你怎么选？",
+          "pinyin": "Málàtàng chī wēilà háishi gèng là, nǐ zěnme xuǎn?",
+          "ja": "麻辣湯はピリ辛とそれ以上の辛さのどちらを、どうやって選びますか？"
+        },
+        {
+          "zh": "如果配送费太高，你会怎么凑够或者改主意？",
+          "pinyin": "Rúguǒ pèisòngfèi tài gāo, nǐ huì zěnme còugòu huòzhě gǎi zhǔyi?",
+          "ja": "配達料が高すぎる場合、どうやって金額を合わせたり、考えを変えたりしますか？"
+        }
       ]
     },
     {
@@ -6821,6 +7416,23 @@
           "pinyin": "quèrèn",
           "ja": "確認する",
           "hskLevel": 5
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你收到包裹时，最期待里面是什么？",
+          "pinyin": "Nǐ shōu dào bāoguǒ shí, zuì qīdài lǐmiàn shì shénme?",
+          "ja": "荷物を受け取るとき、中身は何だと一番期待しますか？"
+        },
+        {
+          "zh": "你去快递柜取件时，遇到过什么麻烦？",
+          "pinyin": "Nǐ qù kuàidìguì qǔjiàn shí, yùdào guo shénme máfan?",
+          "ja": "宅配ボックスで荷物を受け取るとき、どんな困ったことがありましたか？"
+        },
+        {
+          "zh": "如果要寄羽绒服给家人，你会怎么打包？",
+          "pinyin": "Rúguǒ yào jì yǔróngfú gěi jiārén, nǐ huì zěnme dǎbāo?",
+          "ja": "家族にダウンジャケットを送る場合、どうやって梱包しますか？"
         }
       ]
     },
@@ -7011,6 +7623,23 @@
           "ja": "条項",
           "hskLevel": "7-9"
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你租房时，最看重采光、隔音还是租金？",
+          "pinyin": "Nǐ zūfáng shí, zuì kànzhòng cǎiguāng, géyīn háishi zūjīn?",
+          "ja": "部屋を借りるとき、日当たり、防音、家賃のどれを一番重視しますか？"
+        },
+        {
+          "zh": "你觉得一居室住起来怎么样？",
+          "pinyin": "Nǐ juéde yì jūshì zhù qǐlái zěnmeyàng?",
+          "ja": "1ルーム（ワンルーム）に住むのはどうだと思いますか？"
+        },
+        {
+          "zh": "看房的时候，你会问房东什么问题？",
+          "pinyin": "Kànfáng de shíhou, nǐ huì wèn fángdōng shénme wèntí?",
+          "ja": "内見のとき、大家さんにどんな質問をしますか？"
+        }
       ]
     },
     {
@@ -7199,6 +7828,23 @@
           "pinyin": "fàngxīn",
           "ja": "安心する",
           "hskLevel": 3
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "搬家时，哪些家具最难打包？",
+          "pinyin": "Bānjiā shí, nǎxiē jiājù zuì nán dǎbāo?",
+          "ja": "引っ越しのとき、どの家具が一番梱包しにくいですか？"
+        },
+        {
+          "zh": "易碎的东西，你会用什么办法保护？",
+          "pinyin": "Yìsuì de dōngxi, nǐ huì yòng shénme bànfǎ bǎohù?",
+          "ja": "割れやすいものは、どんな方法で守りますか？"
+        },
+        {
+          "zh": "如果新家没有电梯，你搬家那天会怎么安排？",
+          "pinyin": "Rúguǒ xīn jiā méiyǒu diàntī, nǐ bānjiā nà tiān huì zěnme ānpái?",
+          "ja": "新しい家にエレベーターがない場合、引っ越し当日はどう段取りしますか？"
         }
       ]
     },
@@ -7389,6 +8035,23 @@
           "ja": "気持ち、心遣い",
           "hskLevel": "7-9"
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你和邻居打招呼时，一般会说什么？",
+          "pinyin": "Nǐ hé línjū dǎ zhāohu shí, yìbān huì shuō shénme?",
+          "ja": "近所の人に挨拶するとき、普段どんなことを言いますか？"
+        },
+        {
+          "zh": "如果隔壁晚上太吵，你会怎么礼貌地提醒他们？",
+          "pinyin": "Rúguǒ gébì wǎnshang tài chǎo, nǐ huì zěnme lǐmào de tíxǐng tāmen?",
+          "ja": "隣が夜うるさすぎる場合、どうやって丁寧に注意しますか？"
+        },
+        {
+          "zh": "你羡慕什么样的邻居关系？",
+          "pinyin": "Nǐ xiànmù shénme yàng de línjū guānxì?",
+          "ja": "どんな近所付き合いがうらやましいですか？"
+        }
       ]
     },
     {
@@ -7577,6 +8240,23 @@
           "pinyin": "lúnliú",
           "ja": "交代で、順番に",
           "hskLevel": 6
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你周末大扫除时，先打扫哪个房间？",
+          "pinyin": "Nǐ zhōumò dàsǎochú shí, xiān dǎsǎo nǎ ge fángjiān?",
+          "ja": "週末に大掃除をするとき、まずどの部屋を掃除しますか？"
+        },
+        {
+          "zh": "卫生间的水垢和厨房的油污，哪个更难擦？",
+          "pinyin": "Wèishēngjiān de shuǐgòu hé chúfáng de yóuwū, nǎ ge gèng nán cā?",
+          "ja": "トイレの水垢とキッチンの油汚れ、どちらが拭き取りにくいですか？"
+        },
+        {
+          "zh": "你整理杂物时，怎么决定扔还是留？",
+          "pinyin": "Nǐ zhěnglǐ záwù shí, zěnme juédìng rēng háishi liú?",
+          "ja": "不用品を整理するとき、捨てるか残すかをどう決めますか？"
         }
       ]
     },
@@ -7767,6 +8447,23 @@
           "ja": "アイロンをかける",
           "hskLevel": "7-9"
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你洗衣服时，哪些衣服必须手洗？",
+          "pinyin": "Nǐ xǐ yīfu shí, nǎxiē yīfu bìxū shǒuxǐ?",
+          "ja": "洗濯をするとき、どの服は手洗いしなければなりませんか？"
+        },
+        {
+          "zh": "衬衫容易有褶皱，你平时怎么处理？",
+          "pinyin": "Chènshān róngyì yǒu zhězhòu, nǐ píngshí zěnme chǔlǐ?",
+          "ja": "シャツはしわになりやすいですが、普段どう対処していますか？"
+        },
+        {
+          "zh": "如果阳台空间很小，你会怎么晾衣服？",
+          "pinyin": "Rúguǒ yángtái kōngjiān hěn xiǎo, nǐ huì zěnme liàng yīfu?",
+          "ja": "ベランダのスペースが小さい場合、どうやって服を干しますか？"
+        }
       ]
     },
     {
@@ -7955,6 +8652,23 @@
           "pinyin": "zīliào",
           "ja": "データ、資料",
           "hskLevel": 4
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "手机屏幕碎了以后，你会先修理还是换新的？",
+          "pinyin": "Shǒujī píngmù suì le yǐhòu, nǐ huì xiān xiūlǐ háishi huàn xīn de?",
+          "ja": "スマホの画面が割れた後、まず修理しますか、それとも新しいものに替えますか？"
+        },
+        {
+          "zh": "你备份重要资料的习惯是什么样的？",
+          "pinyin": "Nǐ bèifèn zhòngyào zīliào de xíguàn shì shénme yàng de?",
+          "ja": "大事なデータのバックアップは、どんな習慣にしていますか？"
+        },
+        {
+          "zh": "如果修理的手工费很贵，你会怎么决定？",
+          "pinyin": "Rúguǒ xiūlǐ de shǒugōngfèi hěn guì, nǐ huì zěnme juédìng?",
+          "ja": "修理の工賃が高い場合、どうやって決めますか？"
         }
       ]
     },
@@ -8145,6 +8859,23 @@
           "ja": "暗証番号、パスワード",
           "hskLevel": 4
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你去银行开户时，最怕忘记带什么文件？",
+          "pinyin": "Nǐ qù yínháng kāihù shí, zuì pà wàngjì dài shénme wénjiàn?",
+          "ja": "銀行で口座を開くとき、どの書類を忘れるのが一番心配ですか？"
+        },
+        {
+          "zh": "你平时怎么用现金和手机支付？",
+          "pinyin": "Nǐ píngshí zěnme yòng xiànjīn hé shǒujī zhīfù?",
+          "ja": "普段、現金とスマホ決済をどう使い分けていますか？"
+        },
+        {
+          "zh": "如果账户绑定了工资，你会怎么管理这笔钱？",
+          "pinyin": "Rúguǒ zhànghù bǎngdìng le gōngzī, nǐ huì zěnme guǎnlǐ zhè bǐ qián?",
+          "ja": "口座に給料が振り込まれるようにした場合、そのお金をどう管理しますか？"
+        }
       ]
     },
     {
@@ -8333,6 +9064,23 @@
           "pinyin": "yúkuài",
           "ja": "楽しい、愉快だ",
           "hskLevel": 4
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你去日本旅行前，会换多少日元？",
+          "pinyin": "Nǐ qù Rìběn lǚxíng qián, huì huàn duōshao Rìyuán?",
+          "ja": "日本へ旅行する前に、日本円をいくら両替しますか？"
+        },
+        {
+          "zh": "汇率变化的时候，你怎么决定什么时候换钱？",
+          "pinyin": "Huìlǜ biànhuà de shíhou, nǐ zěnme juédìng shénme shíhou huàn qián?",
+          "ja": "為替レートが変わるとき、いつ両替するかをどう決めますか？"
+        },
+        {
+          "zh": "换钱以后剩下的零钱，你一般怎么用？",
+          "pinyin": "Huàn qián yǐhòu shèngxià de língqián, nǐ yìbān zěnme yòng?",
+          "ja": "両替した後に残った小銭は、普段どう使いますか？"
         }
       ]
     },
@@ -8523,6 +9271,23 @@
           "ja": "保管する、保存する",
           "hskLevel": 5
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你最近一次去邮局寄信，是寄给谁的？",
+          "pinyin": "Nǐ zuìjìn yí cì qù yóujú jì xìn, shì jì gěi shéi de?",
+          "ja": "最近郵便局で手紙を送ったのは、誰宛てでしたか？"
+        },
+        {
+          "zh": "你寄重要照片时，为什么会选挂号信或者普通信？",
+          "pinyin": "Nǐ jì zhòngyào zhàopiàn shí, wèishénme huì xuǎn guàhàoxìn huòzhě pǔtōng xìn?",
+          "ja": "大事な写真を送るとき、書留と普通郵便のどちらをなぜ選びますか？"
+        },
+        {
+          "zh": "如果收件人的地址写错了，你会怎么办？",
+          "pinyin": "Rúguǒ shōujiànrén de dìzhǐ xiě cuò le, nǐ huì zěnme bàn?",
+          "ja": "受取人の住所を書き間違えた場合、どうしますか？"
+        }
       ]
     },
     {
@@ -8711,6 +9476,23 @@
           "pinyin": "yōuhuì",
           "ja": "割引、特典",
           "hskLevel": 5
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你预约理发时，会怎么说明想剪多短？",
+          "pinyin": "Nǐ yùyuē lǐfà shí, huì zěnme shuōmíng xiǎng jiǎn duō duǎn?",
+          "ja": "散髪を予約するとき、どのくらい短く切りたいかをどう説明しますか？"
+        },
+        {
+          "zh": "刘海留长一点还是剪短一点，你觉得哪样更清爽？",
+          "pinyin": "Liúhǎi liú cháng yìdiǎn háishi jiǎn duǎn yìdiǎn, nǐ juéde nǎ yàng gèng qīngshuǎng?",
+          "ja": "前髪は長めに残すのと短く切るのと、どちらがすっきりすると思いますか？"
+        },
+        {
+          "zh": "你一般隔多久理一次发？",
+          "pinyin": "Nǐ yìbān gé duō jiǔ lǐ yí cì fà?",
+          "ja": "普段、どのくらいの間隔で散髪しますか？"
         }
       ]
     },
@@ -8901,6 +9683,23 @@
           "ja": "効果がある",
           "hskLevel": 4
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "天气干燥的时候，你的皮肤会有什么感觉？",
+          "pinyin": "Tiānqì gānzào de shíhou, nǐ de pífū huì yǒu shénme gǎnjué?",
+          "ja": "天気が乾燥しているとき、肌はどんな感じになりますか？"
+        },
+        {
+          "zh": "你选防晒霜时，最注意什么成分？",
+          "pinyin": "Nǐ xuǎn fángshàishuāng shí, zuì zhùyì shénme chéngfèn?",
+          "ja": "日焼け止めを選ぶとき、どの成分を一番気にしますか？"
+        },
+        {
+          "zh": "熬夜以后，你会怎么照顾自己的皮肤？",
+          "pinyin": "Áoyè yǐhòu, nǐ huì zěnme zhàogù zìjǐ de pífū?",
+          "ja": "夜更かしした後は、自分の肌をどうケアしますか？"
+        }
       ]
     },
     {
@@ -9089,6 +9888,23 @@
           "pinyin": "zhīfù",
           "ja": "支払う、決済する",
           "hskLevel": 4
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你买跑步鞋时，鞋底软一点还是硬一点好？",
+          "pinyin": "Nǐ mǎi pǎobùxié shí, xiédǐ ruǎn yìdiǎn háishi yìng yìdiǎn hǎo?",
+          "ja": "ランニングシューズを買うとき、靴底は柔らかめと硬めのどちらがいいですか？"
+        },
+        {
+          "zh": "试穿新鞋时，你怎么知道码合不合适？",
+          "pinyin": "Shìchuān xīn xié shí, nǐ zěnme zhīdào mǎ hé bù héshì?",
+          "ja": "新しい靴を試着するとき、サイズが合っているかどうかをどう判断しますか？"
+        },
+        {
+          "zh": "喜欢的鞋打折时，你买之前会考虑什么？",
+          "pinyin": "Xǐhuan de xié dǎzhé shí, nǐ mǎi zhīqián huì kǎolǜ shénme?",
+          "ja": "気に入った靴が割引になっているとき、買う前に何を考えますか？"
         }
       ]
     },
@@ -9279,6 +10095,23 @@
           "ja": "無料だ",
           "hskLevel": 4
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你配眼镜时，更喜欢金属镜框还是塑料镜框？",
+          "pinyin": "Nǐ pèi yǎnjìng shí, gèng xǐhuan jīnshǔ jìngkuàng háishi sùliào jìngkuàng?",
+          "ja": "眼鏡を作るとき、金属フレームとプラスチックフレームのどちらが好きですか？"
+        },
+        {
+          "zh": "视力变模糊以后，你的生活有什么不方便？",
+          "pinyin": "Shìlì biàn móhu yǐhòu, nǐ de shēnghuó yǒu shénme bù fāngbiàn?",
+          "ja": "視力がぼやけるようになった後、生活でどんな不便がありますか？"
+        },
+        {
+          "zh": "你选镜片时，怎么看蓝光功能对你有没有用？",
+          "pinyin": "Nǐ xuǎn jìngpiàn shí, zěnme kàn lánguāng gōngnéng duì nǐ yǒu méiyǒu yòng?",
+          "ja": "レンズを選ぶとき、ブルーライトカット機能が自分に役立つかどうかをどう判断しますか？"
+        }
       ]
     },
     {
@@ -9467,6 +10300,23 @@
           "pinyin": "gǎndòng",
           "ja": "感動する",
           "hskLevel": 4
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你送手表作礼物时，会选什么风格？",
+          "pinyin": "Nǐ sòng shǒubiǎo zuò lǐwù shí, huì xuǎn shénme fēnggé?",
+          "ja": "腕時計をプレゼントするとき、どんなスタイルを選びますか？"
+        },
+        {
+          "zh": "真皮表带和金属表带，你觉得哪一种更适合年轻人？",
+          "pinyin": "Zhēnpí biǎodài hé jīnshǔ biǎodài, nǐ juéde nǎ yì zhǒng gèng shìhé niánqīngrén?",
+          "ja": "本革のベルトと金属のベルト、どちらが若い人に合うと思いますか？"
+        },
+        {
+          "zh": "如果预算有限，你会在贺卡上写什么祝福的话？",
+          "pinyin": "Rúguǒ yùsuàn yǒuxiàn, nǐ huì zài hèkǎ shàng xiě shénme zhùfú de huà?",
+          "ja": "予算に限りがある場合、メッセージカードにどんなお祝いの言葉を書きますか？"
         }
       ]
     },
@@ -9657,6 +10507,23 @@
           "ja": "前倒しにする、早めに",
           "hskLevel": 4
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你学生时代最喜欢哪门课，为什么？",
+          "pinyin": "Nǐ xuésheng shídài zuì xǐhuan nǎ mén kè, wèishénme?",
+          "ja": "学生時代、一番好きだった科目は何ですか。なぜですか？"
+        },
+        {
+          "zh": "你参加过什么社团活动，每周训练几次？",
+          "pinyin": "Nǐ cānjiāguo shénme shètuán huódòng, měi zhōu xùnliàn jǐ cì?",
+          "ja": "どんなサークル活動に参加したことがありますか。週に何回練習していましたか？"
+        },
+        {
+          "zh": "如果食堂排队的人很多，你会提前去还是去外面吃？",
+          "pinyin": "Rúguǒ shítáng páiduì de rén hěn duō, nǐ huì tíqián qù háishi qù wàimian chī?",
+          "ja": "学食に並ぶ人が多かったら、早めに行きますか、それとも外で食べますか？"
+        }
       ]
     },
     {
@@ -9845,6 +10712,23 @@
           "pinyin": "áoyè",
           "ja": "夜更かしする",
           "hskLevel": 5
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "考试前你最容易紧张的是听力、阅读还是写作？",
+          "pinyin": "Kǎoshì qián nǐ zuì róngyì jǐnzhāng de shì tīnglì, yuèdú háishi xiězuò?",
+          "ja": "試験前、リスニング・読解・作文のどれで一番緊張しやすいですか？"
+        },
+        {
+          "zh": "你复习生词和语法的时候，有什么好技巧？",
+          "pinyin": "Nǐ fùxí shēngcí hé yǔfǎ de shíhou, yǒu shénme hǎo jìqiǎo?",
+          "ja": "単語と文法を復習するとき、どんな良いコツがありますか？"
+        },
+        {
+          "zh": "如果明天就要考试，你今晚会熬夜复习还是早点休息？",
+          "pinyin": "Rúguǒ míngtiān jiù yào kǎoshì, nǐ jīnwǎn huì áoyè fùxí háishi zǎodiǎn xiūxi?",
+          "ja": "明日試験だとしたら、今夜は夜更かしして復習しますか、それとも早めに休みますか？"
         }
       ]
     },
@@ -10035,6 +10919,23 @@
           "ja": "提案・アドバイス（する）",
           "hskLevel": 4
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你最近在图书馆借了什么书，借了多久？",
+          "pinyin": "Nǐ zuìjìn zài túshūguǎn jiè le shénme shū, jiè le duō jiǔ?",
+          "ja": "最近図書館でどんな本を借りましたか。どのくらい借りましたか？"
+        },
+        {
+          "zh": "你喜欢在安静的学习区看书，还是在家看书，为什么？",
+          "pinyin": "Nǐ xǐhuan zài ānjìng de xuéxí qū kàn shū, háishi zài jiā kàn shū, wèishénme?",
+          "ja": "静かな学習エリアで本を読むのと家で読むのと、どちらが好きですか。なぜですか？"
+        },
+        {
+          "zh": "如果借的书到期了还没看完，你会续借还是先还回去？",
+          "pinyin": "Rúguǒ jiè de shū dàoqī le hái méi kànwán, nǐ huì xùjiè háishi xiān huán huíqu?",
+          "ja": "借りた本が期限になっても読み終わっていなかったら、延長しますか、それともまず返しますか？"
+        }
       ]
     },
     {
@@ -10223,6 +11124,23 @@
           "pinyin": "liànjiē",
           "ja": "リンク",
           "hskLevel": 6
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你想报名什么在线课程，想学多久？",
+          "pinyin": "Nǐ xiǎng bàomíng shénme zàixiàn kèchéng, xiǎng xué duō jiǔ?",
+          "ja": "どんなオンライン講座に申し込みたいですか。どのくらい学びたいですか？"
+        },
+        {
+          "zh": "看直播课的时候，你怎么让自己不分心？",
+          "pinyin": "Kàn zhíbō kè de shíhou, nǐ zěnme ràng zìjǐ bù fēnxīn?",
+          "ja": "ライブ授業を見るとき、どうやって気が散らないようにしますか？"
+        },
+        {
+          "zh": "你觉得在线课程的证书对找工作有帮助吗，为什么？",
+          "pinyin": "Nǐ juéde zàixiàn kèchéng de zhèngshū duì zhǎo gōngzuò yǒu bāngzhù ma, wèishénme?",
+          "ja": "オンライン講座の修了証は就職に役立つと思いますか。なぜですか？"
         }
       ]
     },
@@ -10413,6 +11331,23 @@
           "ja": "必ず会いましょう（会うまで待つ）",
           "hskLevel": null
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你想找什么样的语言交换伙伴？",
+          "pinyin": "Nǐ xiǎng zhǎo shénme yàng de yǔyán jiāohuàn huǒbàn?",
+          "ja": "どんな言語交換パートナーを見つけたいですか？"
+        },
+        {
+          "zh": "和伙伴聊天的时候，你最喜欢聊什么话题？",
+          "pinyin": "Hé huǒbàn liáotiān de shíhou, nǐ zuì xǐhuan liáo shénme huàtí?",
+          "ja": "パートナーと話すとき、どんな話題を話すのが一番好きですか？"
+        },
+        {
+          "zh": "如果伙伴纠正你的发音，你会怎么练习？",
+          "pinyin": "Rúguǒ huǒbàn jiūzhèng nǐ de fāyīn, nǐ huì zěnme liànxí?",
+          "ja": "パートナーがあなたの発音を直してくれたら、どう練習しますか？"
+        }
       ]
     },
     {
@@ -10601,6 +11536,23 @@
           "pinyin": "jiē diànhuà",
           "ja": "電話に出る・受ける",
           "hskLevel": null
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你在办公室的一天通常怎么安排？",
+          "pinyin": "Nǐ zài bàngōngshì de yì tiān tōngcháng zěnme ānpái?",
+          "ja": "オフィスでの1日は、ふだんどのように組み立てていますか？"
+        },
+        {
+          "zh": "开会之前，你会提前准备什么资料？",
+          "pinyin": "Kāihuì zhīqián, nǐ huì tíqián zhǔnbèi shénme zīliào?",
+          "ja": "会議の前に、どんな資料を前もって準備しますか？"
+        },
+        {
+          "zh": "打印机坏了的时候，你一般找谁帮忙？",
+          "pinyin": "Dǎyìnjī huài le de shíhou, nǐ yìbān zhǎo shéi bāngmáng?",
+          "ja": "プリンターが壊れたとき、ふだん誰に助けを求めますか？"
         }
       ]
     },
@@ -10791,6 +11743,23 @@
           "ja": "重要である",
           "hskLevel": 3
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你最近加班多吗，通常因为什么加班？",
+          "pinyin": "Nǐ zuìjìn jiābān duō ma, tōngcháng yīnwèi shénme jiābān?",
+          "ja": "最近残業は多いですか。ふだん何のために残業しますか？"
+        },
+        {
+          "zh": "加班的时候，你喜欢点什么外卖？",
+          "pinyin": "Jiābān de shíhou, nǐ xǐhuan diǎn shénme wàimài?",
+          "ja": "残業するとき、どんな出前を頼むのが好きですか？"
+        },
+        {
+          "zh": "如果可以选择，你更想要加班费还是调休，为什么？",
+          "pinyin": "Rúguǒ kěyǐ xuǎnzé, nǐ gèng xiǎng yào jiābānfèi háishi tiáoxiū, wèishénme?",
+          "ja": "選べるとしたら、残業代と代休のどちらがほしいですか。なぜですか？"
+        }
       ]
     },
     {
@@ -10979,6 +11948,23 @@
           "pinyin": "jíshì",
           "ja": "急用",
           "hskLevel": null
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你今年的年假打算怎么用，想去哪里？",
+          "pinyin": "Nǐ jīnnián de niánjià dǎsuàn zěnme yòng, xiǎng qù nǎlǐ?",
+          "ja": "今年の有給休暇はどう使うつもりですか。どこへ行きたいですか？"
+        },
+        {
+          "zh": "请假之前，你会怎么安排自己的工作？",
+          "pinyin": "Qǐngjià zhīqián, nǐ huì zěnme ānpái zìjǐ de gōngzuò?",
+          "ja": "休暇を申請する前に、自分の仕事をどう調整しますか？"
+        },
+        {
+          "zh": "如果家里有急事，你会怎么跟经理说？",
+          "pinyin": "Rúguǒ jiā lǐ yǒu jíshì, nǐ huì zěnme gēn jīnglǐ shuō?",
+          "ja": "家で急用があったら、マネージャーにどう伝えますか？"
         }
       ]
     },
@@ -11169,6 +12155,23 @@
           "ja": "順調である、うまくいく",
           "hskLevel": 4
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你出差的时候最喜欢去哪个城市，为什么？",
+          "pinyin": "Nǐ chūchāi de shíhou zuì xǐhuan qù nǎ ge chéngshì, wèishénme?",
+          "ja": "出張するとき、どの都市へ行くのが一番好きですか。なぜですか？"
+        },
+        {
+          "zh": "出差前你会把什么东西装进行李箱？",
+          "pinyin": "Chūchāi qián nǐ huì bǎ shénme dōngxi zhuāng jìn xínglixiāng?",
+          "ja": "出張前に、スーツケースにどんな物を入れますか？"
+        },
+        {
+          "zh": "出差回来以后，你通常要写报告吗，要写多久？",
+          "pinyin": "Chūchāi huílai yǐhòu, nǐ tōngcháng yào xiě bàogào ma, yào xiě duō jiǔ?",
+          "ja": "出張から戻った後、ふだん報告書を書きますか。どのくらい時間がかかりますか？"
+        }
       ]
     },
     {
@@ -11357,6 +12360,23 @@
           "pinyin": "péixùn",
           "ja": "研修・訓練（する）",
           "hskLevel": 5
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "面试的时候，你会怎么介绍自己的经验？",
+          "pinyin": "Miànshì de shíhou, nǐ huì zěnme jièshào zìjǐ de jīngyàn?",
+          "ja": "面接のとき、自分の経験をどう紹介しますか？"
+        },
+        {
+          "zh": "你的优点是什么，可以举个例子吗？",
+          "pinyin": "Nǐ de yōudiǎn shì shénme, kěyǐ jǔ ge lìzi ma?",
+          "ja": "あなたの長所は何ですか。例を挙げてもらえますか？"
+        },
+        {
+          "zh": "找工作的时候，你更重视薪水还是培训机会，为什么？",
+          "pinyin": "Zhǎo gōngzuò de shíhou, nǐ gèng zhòngshì xīnshuǐ háishi péixùn jīhuì, wèishénme?",
+          "ja": "仕事を探すとき、給与と研修の機会のどちらをより重視しますか。なぜですか？"
         }
       ]
     },
@@ -11547,6 +12567,23 @@
           "ja": "退勤する、仕事が終わる",
           "hskLevel": 1
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "第一天上班的时候，你最想知道什么？",
+          "pinyin": "Dì-yī tiān shàngbān de shíhou, nǐ zuì xiǎng zhīdào shénme?",
+          "ja": "初出勤の日、一番知りたかったことは何ですか？"
+        },
+        {
+          "zh": "如果有新同事加入，你会带对方参观什么地方？",
+          "pinyin": "Rúguǒ yǒu xīn tóngshì jiārù, nǐ huì dài duìfāng cānguān shénme dìfang?",
+          "ja": "新しい同僚が加わったら、相手をどこへ案内しますか？"
+        },
+        {
+          "zh": "你午休的时候通常做什么，休息多久？",
+          "pinyin": "Nǐ wǔxiū de shíhou tōngcháng zuò shénme, xiūxi duō jiǔ?",
+          "ja": "昼休みのとき、ふだん何をしますか。どのくらい休みますか？"
+        }
       ]
     },
     {
@@ -11735,6 +12772,23 @@
           "pinyin": "rènwu",
           "ja": "任務・タスク",
           "hskLevel": 4
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "讨论项目的时候，你觉得确认目标和期限哪个更重要？",
+          "pinyin": "Tǎolùn xiàngmù de shíhou, nǐ juéde quèrèn mùbiāo hé qīxiàn nǎ ge gèng zhòngyào?",
+          "ja": "プロジェクトを話し合うとき、目標の確認と期限のどちらがより重要だと思いますか？"
+        },
+        {
+          "zh": "预算不多的时候，你会怎么利用现有的资源？",
+          "pinyin": "Yùsuàn bù duō de shíhou, nǐ huì zěnme lìyòng xiànyǒu de zīyuán?",
+          "ja": "予算が多くないとき、既存の資源をどう活用しますか？"
+        },
+        {
+          "zh": "如果客户临时提出新的要求，你会怎么调整计划？",
+          "pinyin": "Rúguǒ kèhù línshí tíchū xīn de yāoqiú, nǐ huì zěnme tiáozhěng jìhuà?",
+          "ja": "顧客が急に新しい要求を出したら、計画をどう調整しますか？"
         }
       ]
     },
@@ -11925,6 +12979,23 @@
           "ja": "定期的に",
           "hskLevel": 5
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你的电脑出过什么问题，当时你怎么办？",
+          "pinyin": "Nǐ de diànnǎo chūguo shénme wèntí, dāngshí nǐ zěnme bàn?",
+          "ja": "あなたのパソコンはどんな問題が起きたことがありますか。そのときどうしましたか？"
+        },
+        {
+          "zh": "你多久备份一次重要的文件？",
+          "pinyin": "Nǐ duō jiǔ bèifèn yí cì zhòngyào de wénjiàn?",
+          "ja": "重要なファイルはどのくらいの頻度でバックアップしますか？"
+        },
+        {
+          "zh": "如果硬盘坏了，你最担心失去什么资料？",
+          "pinyin": "Rúguǒ yìngpán huài le, nǐ zuì dānxīn shīqù shénme zīliào?",
+          "ja": "ハードディスクが壊れたら、どんな資料を失うのが一番心配ですか？"
+        }
       ]
     },
     {
@@ -12113,6 +13184,23 @@
           "pinyin": "huásuàn",
           "ja": "お得である、割に合う",
           "hskLevel": "7-9"
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你在网上买过最划算的东西是什么？",
+          "pinyin": "Nǐ zài wǎngshàng mǎiguò zuì huásuàn de dōngxi shì shénme?",
+          "ja": "ネットで買った一番お得だった物は何ですか？"
+        },
+        {
+          "zh": "网上买衣服的时候，你怎么确认尺寸合适？",
+          "pinyin": "Wǎngshàng mǎi yīfu de shíhou, nǐ zěnme quèrèn chǐcùn héshì?",
+          "ja": "ネットで服を買うとき、サイズが合うかどうかをどう確認しますか？"
+        },
+        {
+          "zh": "你看评价的时候，最注意什么？",
+          "pinyin": "Nǐ kàn píngjià de shíhou, zuì zhùyì shénme?",
+          "ja": "レビューを見るとき、何に一番注目しますか？"
         }
       ]
     },
@@ -12303,6 +13391,23 @@
           "ja": "時々、たまに",
           "hskLevel": 4
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你每天花多长时间看社交媒体，主要看什么？",
+          "pinyin": "Nǐ měitiān huā duō cháng shíjiān kàn shèjiāo méitǐ, zhǔyào kàn shénme?",
+          "ja": "毎日どのくらいSNSを見ますか。主に何を見ますか？"
+        },
+        {
+          "zh": "短视频为什么容易让人上瘾，你觉得呢？",
+          "pinyin": "Duǎn shìpín wèishénme róngyì ràng rén shàngyǐn, nǐ juéde ne?",
+          "ja": "ショート動画はなぜ中毒になりやすいのでしょうか。どう思いますか？"
+        },
+        {
+          "zh": "你在网上分享照片的时候，怎么保护自己的隐私？",
+          "pinyin": "Nǐ zài wǎngshàng fēnxiǎng zhàopiàn de shíhou, zěnme bǎohù zìjǐ de yǐnsī?",
+          "ja": "ネットで写真を共有するとき、自分のプライバシーをどう守りますか？"
+        }
       ]
     },
     {
@@ -12491,6 +13596,23 @@
           "pinyin": "cāozuò",
           "ja": "操作する",
           "hskLevel": 5
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你通常和谁视频通话，多久通话一次？",
+          "pinyin": "Nǐ tōngcháng hé shéi shìpín tōnghuà, duō jiǔ tōnghuà yí cì?",
+          "ja": "ふだん誰とビデオ通話をしますか。どのくらいの頻度で通話しますか？"
+        },
+        {
+          "zh": "如果通话时画面很模糊，你会怎么办？",
+          "pinyin": "Rúguǒ tōnghuà shí huàmiàn hěn móhu, nǐ huì zěnme bàn?",
+          "ja": "通話中に画面がぼやけていたら、どうしますか？"
+        },
+        {
+          "zh": "和远方的家人视频见面，你最想聊什么？",
+          "pinyin": "Hé yuǎnfāng de jiārén shìpín jiànmiàn, nǐ zuì xiǎng liáo shénme?",
+          "ja": "遠方の家族とビデオで会うとき、何を一番話したいですか？"
         }
       ]
     },
@@ -12681,6 +13803,23 @@
           "ja": "けんかする",
           "hskLevel": 6
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你最近在玩什么游戏，为什么喜欢它？",
+          "pinyin": "Nǐ zuìjìn zài wán shénme yóuxì, wèishénme xǐhuan tā?",
+          "ja": "最近どんなゲームをしていますか。なぜそれが好きですか？"
+        },
+        {
+          "zh": "你喜欢一个人玩游戏，还是和朋友组队玩？",
+          "pinyin": "Nǐ xǐhuan yí ge rén wán yóuxì, háishi hé péngyou zǔduì wán?",
+          "ja": "一人でゲームをするのと、友達とチームを組んでするのと、どちらが好きですか？"
+        },
+        {
+          "zh": "玩游戏的时候，你怎么控制时间，不影响睡眠？",
+          "pinyin": "Wán yóuxì de shíhou, nǐ zěnme kòngzhì shíjiān, bù yǐngxiǎng shuìmián?",
+          "ja": "ゲームをするとき、睡眠に影響しないよう、時間をどう管理しますか？"
+        }
       ]
     },
     {
@@ -12869,6 +14008,23 @@
           "pinyin": "duànliàn",
           "ja": "鍛える、運動する",
           "hskLevel": 3
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你爬过哪座山，山顶的风景怎么样？",
+          "pinyin": "Nǐ páguo nǎ zuò shān, shāndǐng de fēngjǐng zěnmeyàng?",
+          "ja": "どの山に登ったことがありますか。山頂の景色はどうでしたか？"
+        },
+        {
+          "zh": "登山之前，你会准备什么装备？",
+          "pinyin": "Dēngshān zhīqián, nǐ huì zhǔnbèi shénme zhuāngbèi?",
+          "ja": "登山の前に、どんな装備を準備しますか？"
+        },
+        {
+          "zh": "如果登山那天可能下阵雨，你会改期还是带雨衣去？",
+          "pinyin": "Rúguǒ dēngshān nà tiān kěnéng xià zhènyǔ, nǐ huì gǎiqī háishi dài yǔyī qù?",
+          "ja": "登山の日ににわか雨が降るかもしれない場合、日程を変更しますか、それともレインコートを持って行きますか？"
         }
       ]
     },
@@ -13059,6 +14215,23 @@
           "ja": "状態",
           "hskLevel": 5
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你参加过跑步比赛吗，跑了多少公里？",
+          "pinyin": "Nǐ cānjiāguo pǎobù bǐsài ma, pǎole duōshao gōnglǐ?",
+          "ja": "ランニング大会に参加したことがありますか。何キロ走りましたか？"
+        },
+        {
+          "zh": "为了比赛，你每周怎么训练？",
+          "pinyin": "Wèile bǐsài, nǐ měi zhōu zěnme xùnliàn?",
+          "ja": "大会のために、毎週どうトレーニングしますか？"
+        },
+        {
+          "zh": "比赛的时候，朋友的加油对你有什么帮助？",
+          "pinyin": "Bǐsài de shíhou, péngyou de jiāyóu duì nǐ yǒu shénme bāngzhù?",
+          "ja": "大会のとき、友達の応援はあなたにどんな助けになりますか？"
+        }
       ]
     },
     {
@@ -13247,6 +14420,23 @@
           "pinyin": "jiānchí",
           "ja": "続ける、堅持する",
           "hskLevel": 3
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你会游泳吗，最喜欢自由泳还是蛙泳？",
+          "pinyin": "Nǐ huì yóuyǒng ma, zuì xǐhuan zìyóuyǒng háishi wāyǒng?",
+          "ja": "泳げますか。自由形と平泳ぎのどちらが一番好きですか？"
+        },
+        {
+          "zh": "你通常去哪个游泳池，什么时候人最少？",
+          "pinyin": "Nǐ tōngcháng qù nǎ ge yóuyǒngchí, shénme shíhou rén zuì shǎo?",
+          "ja": "ふだんどのプールへ行きますか。いつ人が一番少ないですか？"
+        },
+        {
+          "zh": "你觉得游泳为什么适合锻炼身体？",
+          "pinyin": "Nǐ juéde yóuyǒng wèishénme shìhé duànliàn shēntǐ?",
+          "ja": "水泳はなぜ体を鍛えるのに適していると思いますか？"
         }
       ]
     },
@@ -13437,6 +14627,23 @@
           "ja": "続ける、堅持する",
           "hskLevel": 3
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "工作压力大的时候，你怎么放松身心？",
+          "pinyin": "Gōngzuò yālì dà de shíhou, nǐ zěnme fàngsōng shēnxīn?",
+          "ja": "仕事のストレスが大きいとき、どうやって心身をリラックスさせますか？"
+        },
+        {
+          "zh": "你练过瑜伽吗，哪个动作最难？",
+          "pinyin": "Nǐ liànguo yújiā ma, nǎ ge dòngzuò zuì nán?",
+          "ja": "ヨガをしたことがありますか。どの動きが一番難しいですか？"
+        },
+        {
+          "zh": "你觉得呼吸对睡眠有什么影响？",
+          "pinyin": "Nǐ juéde hūxī duì shuìmián yǒu shénme yǐngxiǎng?",
+          "ja": "呼吸は睡眠にどんな影響があると思いますか？"
+        }
       ]
     },
     {
@@ -13625,6 +14832,23 @@
           "pinyin": "xiǎngshòu",
           "ja": "楽しむ、享受する",
           "hskLevel": 5
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你周末喜欢骑自行车去哪里？",
+          "pinyin": "Nǐ zhōumò xǐhuan qí zìxíngchē qù nǎlǐ?",
+          "ja": "週末、自転車でどこへ行くのが好きですか？"
+        },
+        {
+          "zh": "骑车之前，你会检查轮胎和刹车吗，怎么检查？",
+          "pinyin": "Qí chē zhīqián, nǐ huì jiǎnchá lúntāi hé shāchē ma, zěnme jiǎnchá?",
+          "ja": "自転車に乗る前に、タイヤとブレーキを点検しますか。どう点検しますか？"
+        },
+        {
+          "zh": "你觉得骑自行车比开车好在哪里？",
+          "pinyin": "Nǐ juéde qí zìxíngchē bǐ kāichē hǎo zài nǎlǐ?",
+          "ja": "自転車に乗ることは車を運転することより、どこが良いと思いますか？"
         }
       ]
     },
@@ -13815,6 +15039,23 @@
           "ja": "思い出、回想する",
           "hskLevel": 4
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你露营过吗，在哪里露营最难忘？",
+          "pinyin": "Nǐ lùyíngguo ma, zài nǎlǐ lùyíng zuì nánwàng?",
+          "ja": "キャンプをしたことがありますか。どこでのキャンプが一番忘れられませんか？"
+        },
+        {
+          "zh": "露营的时候，你最想吃什么，烧烤还是自己做饭？",
+          "pinyin": "Lùyíng de shíhou, nǐ zuì xiǎng chī shénme, shāokǎo háishi zìjǐ zuò fàn?",
+          "ja": "キャンプのとき、何を一番食べたいですか。バーベキューですか、それとも自分で料理しますか？"
+        },
+        {
+          "zh": "晚上在山里看星星，你会想到什么？",
+          "pinyin": "Wǎnshang zài shān lǐ kàn xīngxing, nǐ huì xiǎngdào shénme?",
+          "ja": "夜、山の中で星を見ると、何を思い浮かべますか？"
+        }
       ]
     },
     {
@@ -14003,6 +15244,23 @@
           "pinyin": "wúliáo",
           "ja": "退屈である",
           "hskLevel": 4
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你小时候钓过鱼吗，在哪里钓的？",
+          "pinyin": "Nǐ xiǎoshíhou diàoguo yú ma, zài nǎlǐ diào de?",
+          "ja": "子どもの頃、釣りをしたことがありますか。どこで釣りましたか？"
+        },
+        {
+          "zh": "钓鱼的时候，你怎么让自己有耐心？",
+          "pinyin": "Diàoyú de shíhou, nǐ zěnme ràng zìjǐ yǒu nàixīn?",
+          "ja": "釣りをするとき、どうやって忍耐力を保ちますか？"
+        },
+        {
+          "zh": "如果钓到一条小鱼，你会放回水里吗，为什么？",
+          "pinyin": "Rúguǒ diàodào yì tiáo xiǎo yú, nǐ huì fàng huí shuǐ lǐ ma, wèishénme?",
+          "ja": "小さな魚が釣れたら、水に戻しますか。なぜですか？"
         }
       ]
     },
@@ -14193,6 +15451,23 @@
           "ja": "種",
           "hskLevel": 5
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你在阳台上种过什么植物？",
+          "pinyin": "Nǐ zài yángtái shàng zhòngguo shénme zhíwù?",
+          "ja": "ベランダでどんな植物を育てたことがありますか？"
+        },
+        {
+          "zh": "如果你是新手，你会先种多肉植物还是番茄，为什么？",
+          "pinyin": "Rúguǒ nǐ shì xīnshǒu, nǐ huì xiān zhòng duōròu zhíwù háishi fānqié, wèishénme?",
+          "ja": "初心者だとしたら、まず多肉植物とトマトのどちらを育てますか。なぜですか？"
+        },
+        {
+          "zh": "照顾植物的时候，你最喜欢做什么？",
+          "pinyin": "Zhàogù zhíwù de shíhou, nǐ zuì xǐhuan zuò shénme?",
+          "ja": "植物の世話をするとき、何をするのが一番好きですか？"
+        }
       ]
     },
     {
@@ -14381,6 +15656,23 @@
           "pinyin": "fùzá",
           "ja": "複雑だ",
           "hskLevel": 4
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "如果你学绘画，你最想画什么题材？",
+          "pinyin": "Rúguǒ nǐ xué huìhuà, nǐ zuì xiǎng huà shénme tícái?",
+          "ja": "絵を学ぶなら、どんな題材を一番描きたいですか？"
+        },
+        {
+          "zh": "你觉得水彩画和油画哪一种更适合你，为什么？",
+          "pinyin": "Nǐ juéde shuǐcǎihuà hé yóuhuà nǎ yì zhǒng gèng shìhé nǐ, wèishénme?",
+          "ja": "水彩画と油絵では、どちらが自分に合っていると思いますか。なぜですか？"
+        },
+        {
+          "zh": "你小时候喜欢、后来放弃的事情是什么？",
+          "pinyin": "Nǐ xiǎoshíhou xǐhuan, hòulái fàngqì de shìqing shì shénme?",
+          "ja": "子どもの頃好きで、後になってやめてしまったことは何ですか？"
         }
       ]
     },
@@ -14571,6 +15863,23 @@
           "ja": "基礎",
           "hskLevel": 4
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "如果你练书法，你想在宣纸上写什么字？",
+          "pinyin": "Rúguǒ nǐ liàn shūfǎ, nǐ xiǎng zài xuānzhǐ shàng xiě shénme zì?",
+          "ja": "書道を練習するなら、宣紙にどんな字を書きたいですか？"
+        },
+        {
+          "zh": "你觉得坚持练书法最难的是什么？",
+          "pinyin": "Nǐ juéde jiānchí liàn shūfǎ zuì nán de shì shénme?",
+          "ja": "書道を続けるうえで一番難しいのは何だと思いますか？"
+        },
+        {
+          "zh": "烦恼很多的时候，你怎么让自己专注下来？",
+          "pinyin": "Fánnǎo hěn duō de shíhou, nǐ zěnme ràng zìjǐ zhuānzhù xiàlái?",
+          "ja": "悩みが多いとき、どうやって集中できるようにしますか？"
+        }
       ]
     },
     {
@@ -14759,6 +16068,23 @@
           "pinyin": "róuruǎn",
           "ja": "柔らかい",
           "hskLevel": 6
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "如果你学跳舞，你想学现代舞还是别的舞蹈？",
+          "pinyin": "Rúguǒ nǐ xué tiàowǔ, nǐ xiǎng xué xiàndài wǔ háishi bié de wǔdǎo?",
+          "ja": "ダンスを学ぶなら、現代舞踊と他のダンスのどちらを学びたいですか？"
+        },
+        {
+          "zh": "你在大家面前表演时会害羞吗，怎么放松？",
+          "pinyin": "Nǐ zài dàjiā miànqián biǎoyǎn shí huì hàixiū ma, zěnme fàngsōng?",
+          "ja": "みんなの前で披露するとき恥ずかしいですか。どうやってリラックスしますか？"
+        },
+        {
+          "zh": "你觉得跳舞减肥和跑步减肥哪种更适合你？",
+          "pinyin": "Nǐ juéde tiàowǔ jiǎnféi hé pǎobù jiǎnféi nǎ zhǒng gèng shìhé nǐ?",
+          "ja": "ダンスで痩せるのと走って痩せるのでは、どちらが自分に合っていると思いますか？"
         }
       ]
     },
@@ -14949,6 +16275,23 @@
           "ja": "容易だ、〜しやすい",
           "hskLevel": 3
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "和朋友去卡拉OK时，你最喜欢唱什么类型的歌？",
+          "pinyin": "Hé péngyou qù kǎlā OK shí, nǐ zuì xǐhuan chàng shénme lèixíng de gē?",
+          "ja": "友達とカラオケに行くとき、どんなタイプの歌を一番歌いたいですか？"
+        },
+        {
+          "zh": "你唱歌跑调的时候，心情会怎么样？",
+          "pinyin": "Nǐ chànggē pǎodiào de shíhou, xīnqíng huì zěnmeyàng?",
+          "ja": "歌が音程から外れたとき、どんな気持ちになりますか？"
+        },
+        {
+          "zh": "学中文歌时，你怎么记住歌词里的生词？",
+          "pinyin": "Xué Zhōngwén gē shí, nǐ zěnme jìzhù gēcí lǐ de shēngcí?",
+          "ja": "中国語の歌を学ぶとき、歌詞の中の新しい単語をどうやって覚えますか？"
+        }
       ]
     },
     {
@@ -15137,6 +16480,23 @@
           "pinyin": "jiǎngjiě",
           "ja": "解説する、説明する",
           "hskLevel": 6
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "如果周末去美术馆，你最想看什么主题的展览？",
+          "pinyin": "Rúguǒ zhōumò qù měishùguǎn, nǐ zuì xiǎng kàn shénme zhǔtí de zhǎnlǎn?",
+          "ja": "週末に美術館へ行くなら、どんなテーマの展覧会を一番見たいですか？"
+        },
+        {
+          "zh": "你看摄影作品时，最注意什么？",
+          "pinyin": "Nǐ kàn shèyǐng zuòpǐn shí, zuì zhùyì shénme?",
+          "ja": "写真作品を見るとき、何に一番注目しますか？"
+        },
+        {
+          "zh": "你喜欢工作日还是周末去看展览，为什么？",
+          "pinyin": "Nǐ xǐhuan gōngzuòrì háishi zhōumò qù kàn zhǎnlǎn, wèishénme?",
+          "ja": "展覧会は平日と週末のどちらに行くのが好きですか。なぜですか？"
         }
       ]
     },
@@ -15327,6 +16687,23 @@
           "ja": "規則、ルール",
           "hskLevel": 5
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你去博物馆时，最想看什么文物？",
+          "pinyin": "Nǐ qù bówùguǎn shí, zuì xiǎng kàn shénme wénwù?",
+          "ja": "博物館に行くとき、どんな文化財を一番見たいですか？"
+        },
+        {
+          "zh": "如果带孩子去博物馆，你想让他了解什么历史？",
+          "pinyin": "Rúguǒ dài háizi qù bówùguǎn, nǐ xiǎng ràng tā liǎojiě shénme lìshǐ?",
+          "ja": "子どもを博物館に連れて行くなら、どんな歴史を知ってほしいですか？"
+        },
+        {
+          "zh": "你觉得博物馆免费开放有什么好处？",
+          "pinyin": "Nǐ juéde bówùguǎn miǎnfèi kāifàng yǒu shénme hǎochu?",
+          "ja": "博物館が無料で開放されていることには、どんな良い点があると思いますか？"
+        }
       ]
     },
     {
@@ -15515,6 +16892,23 @@
           "pinyin": "qīdài",
           "ja": "期待する、楽しみに待つ",
           "hskLevel": 5
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "如果去古镇旅行，你最期待看什么夜景？",
+          "pinyin": "Rúguǒ qù gǔzhèn lǚxíng, nǐ zuì qīdài kàn shénme yèjǐng?",
+          "ja": "古い町を旅行するなら、どんな夜景を一番楽しみにしますか？"
+        },
+        {
+          "zh": "你在古镇会买什么纪念品送给朋友？",
+          "pinyin": "Nǐ zài gǔzhèn huì mǎi shénme jìniànpǐn sòng gěi péngyou?",
+          "ja": "古い町では、友達にどんなお土産を買いますか？"
+        },
+        {
+          "zh": "你喜欢节假日去旅行，还是避开游客的时候去，为什么？",
+          "pinyin": "Nǐ xǐhuan jiéjiàrì qù lǚxíng, háishi bìkāi yóukè de shíhou qù, wèishénme?",
+          "ja": "旅行は祝日・休暇中に行くのが好きですか、それとも観光客を避けられる時期ですか。なぜですか？"
         }
       ]
     },
@@ -15705,6 +17099,23 @@
           "ja": "手配する、予定を組む",
           "hskLevel": 4
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "去海边度假时，你最想在沙滩上做什么？",
+          "pinyin": "Qù hǎibiān dùjià shí, nǐ zuì xiǎng zài shātān shàng zuò shénme?",
+          "ja": "海辺で休暇を過ごすとき、砂浜で何を一番したいですか？"
+        },
+        {
+          "zh": "你觉得看日出和吃海鲜，哪一个更让你放松？",
+          "pinyin": "Nǐ juéde kàn rìchū hé chī hǎixiān, nǎ yí gè gèng ràng nǐ fàngsōng?",
+          "ja": "日の出を見るのと海鮮を食べるのでは、どちらがよりリラックスできると思いますか？"
+        },
+        {
+          "zh": "如果住带阳台的酒店，你早上想做什么？",
+          "pinyin": "Rúguǒ zhù dài yángtái de jiǔdiàn, nǐ zǎoshang xiǎng zuò shénme?",
+          "ja": "バルコニー付きのホテルに泊まるなら、朝は何をしたいですか？"
+        }
       ]
     },
     {
@@ -15893,6 +17304,23 @@
           "pinyin": "yùyuē",
           "ja": "予約する",
           "hskLevel": 5
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你喜欢露天温泉还是室内温泉，为什么？",
+          "pinyin": "Nǐ xǐhuan lùtiān wēnquán háishi shìnèi wēnquán, wèishénme?",
+          "ja": "露天温泉と室内温泉ではどちらが好きですか。なぜですか？"
+        },
+        {
+          "zh": "肩膀很酸的时候，你怎么缓解疲劳？",
+          "pinyin": "Jiānbǎng hěn suān de shíhou, nǐ zěnme huǎnjiě píláo?",
+          "ja": "肩がとても凝っているとき、どうやって疲れを和らげますか？"
+        },
+        {
+          "zh": "泡温泉以后，你最想吃什么、喝什么？",
+          "pinyin": "Pào wēnquán yǐhòu, nǐ zuì xiǎng chī shénme, hē shénme?",
+          "ja": "温泉に入った後、何を一番食べたり飲んだりしたいですか？"
         }
       ]
     },
@@ -16083,6 +17511,23 @@
           "ja": "安全だ",
           "hskLevel": 3
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "如果第一次滑雪，你最害怕什么？",
+          "pinyin": "Rúguǒ dì yí cì huáxuě, nǐ zuì hàipà shénme?",
+          "ja": "初めてスキーをするなら、何が一番怖いですか？"
+        },
+        {
+          "zh": "你觉得请教练学滑雪有什么好处？",
+          "pinyin": "Nǐ juéde qǐng jiàoliàn xué huáxuě yǒu shénme hǎochu?",
+          "ja": "コーチにスキーを教えてもらうことには、どんな良い点があると思いますか？"
+        },
+        {
+          "zh": "冬天去雪场时，你怎么保暖？",
+          "pinyin": "Dōngtiān qù xuěchǎng shí, nǐ zěnme bǎonuǎn?",
+          "ja": "冬にスキー場へ行くとき、どうやって防寒しますか？"
+        }
       ]
     },
     {
@@ -16271,6 +17716,23 @@
           "pinyin": "xiǎngshòu",
           "ja": "楽しむ、味わう",
           "hskLevel": 5
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "春天赏花时，你最喜欢看什么花？",
+          "pinyin": "Chūntiān shǎng huā shí, nǐ zuì xǐhuan kàn shénme huā?",
+          "ja": "春に花見をするとき、どんな花を見るのが一番好きですか？"
+        },
+        {
+          "zh": "如果去公园野餐，你负责带什么吃的？",
+          "pinyin": "Rúguǒ qù gōngyuán yěcān, nǐ fùzé dài shénme chī de?",
+          "ja": "公園へピクニックに行くなら、どんな食べ物を持っていく担当になりたいですか？"
+        },
+        {
+          "zh": "樱花开的时候，你想和谁一起拍照？",
+          "pinyin": "Yīnghuā kāi de shíhou, nǐ xiǎng hé shéi yìqǐ pāizhào?",
+          "ja": "桜が咲くとき、誰と一緒に写真を撮りたいですか？"
         }
       ]
     },
@@ -16461,6 +17923,23 @@
           "ja": "近所の人、隣人",
           "hskLevel": 3
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "节日的时候，你最想邀请谁来家里庆祝？",
+          "pinyin": "Jiérì de shíhou, nǐ zuì xiǎng yāoqǐng shéi lái jiālǐ qìngzhù?",
+          "ja": "祝日のとき、誰を家に招いてお祝いしたいですか？"
+        },
+        {
+          "zh": "你做大餐时，拿手菜是什么？",
+          "pinyin": "Nǐ zuò dàcān shí, náshǒucài shì shénme?",
+          "ja": "ごちそうを作るとき、得意料理は何ですか？"
+        },
+        {
+          "zh": "你觉得什么样的气氛最热闹？",
+          "pinyin": "Nǐ juéde shénmeyàng de qìfēn zuì rènào?",
+          "ja": "どんな雰囲気が一番にぎやかだと思いますか？"
+        }
       ]
     },
     {
@@ -16649,6 +18128,23 @@
           "pinyin": "jiàqī",
           "ja": "休暇",
           "hskLevel": 3
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "春节回老家时，你最期待吃什么年夜饭？",
+          "pinyin": "Chūnjié huí lǎojiā shí, nǐ zuì qīdài chī shénme niányèfàn?",
+          "ja": "春節に実家へ帰るとき、どんな年越し料理を一番楽しみにしますか？"
+        },
+        {
+          "zh": "如果你写春联，你想写什么祝福？",
+          "pinyin": "Rúguǒ nǐ xiě chūnlián, nǐ xiǎng xiě shénme zhùfú?",
+          "ja": "春聯を書くなら、どんな祝福の言葉を書きたいですか？"
+        },
+        {
+          "zh": "假期很长的时候，你喜欢在家陪老人还是出去旅行？",
+          "pinyin": "Jiàqī hěn cháng de shíhou, nǐ xǐhuan zài jiā péi lǎorén háishi chūqù lǚxíng?",
+          "ja": "休みが長いとき、家で年配の家族と過ごすのと旅行に出かけるのではどちらが好きですか？"
         }
       ]
     },
@@ -16839,6 +18335,23 @@
           "ja": "家が恋しくなる、ホームシックになる",
           "hskLevel": null
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "中秋节吃月饼时，你喜欢什么口味？",
+          "pinyin": "Zhōngqiūjié chī yuèbǐng shí, nǐ xǐhuan shénme kǒuwèi?",
+          "ja": "中秋節に月餅を食べるとき、どんな味が好きですか？"
+        },
+        {
+          "zh": "如果晚上赏月，你想和谁一起在阳台看月亮？",
+          "pinyin": "Rúguǒ wǎnshang shǎng yuè, nǐ xiǎng hé shéi yìqǐ zài yángtái kàn yuèliang?",
+          "ja": "夜に月見をするなら、誰と一緒にバルコニーで月を見たいですか？"
+        },
+        {
+          "zh": "你觉得团圆对你来说是什么意思？",
+          "pinyin": "Nǐ juéde tuányuán duì nǐ lái shuō shì shénme yìsi?",
+          "ja": "家族が集まることは、あなたにとってどんな意味があると思いますか？"
+        }
       ]
     },
     {
@@ -17027,6 +18540,23 @@
           "pinyin": "qìfēn",
           "ja": "雰囲気",
           "hskLevel": 6
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "圣诞节聚会时，你想交换什么礼物？",
+          "pinyin": "Shèngdànjié jùhuì shí, nǐ xiǎng jiāohuàn shénme lǐwù?",
+          "ja": "クリスマスの集まりでは、どんなプレゼントを交換したいですか？"
+        },
+        {
+          "zh": "如果装饰圣诞树，你想挂什么彩球？",
+          "pinyin": "Rúguǒ zhuāngshì Shèngdànshù, nǐ xiǎng guà shénme cǎiqiú?",
+          "ja": "クリスマスツリーを飾るなら、どんな飾り玉を掛けたいですか？"
+        },
+        {
+          "zh": "圣诞节的晚上，你想怎么度过才浪漫？",
+          "pinyin": "Shèngdànjié de wǎnshang, nǐ xiǎng zěnme dùguò cái làngmàn?",
+          "ja": "クリスマスの夜は、どう過ごすとロマンチックだと思いますか？"
         }
       ]
     },
@@ -17217,6 +18747,23 @@
           "ja": "進歩する",
           "hskLevel": 5
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "新的一年，你最想实现什么目标？",
+          "pinyin": "Xīn de yì nián, nǐ zuì xiǎng shíxiàn shénme mùbiāo?",
+          "ja": "新しい年には、どんな目標を一番実現したいですか？"
+        },
+        {
+          "zh": "你怎么坚持每天练习中文，不放弃？",
+          "pinyin": "Nǐ zěnme jiānchí měi tiān liànxí Zhōngwén, bù fàngqì?",
+          "ja": "毎日中国語を練習し続け、諦めないためにはどうしますか？"
+        },
+        {
+          "zh": "如果朋友的计划遇到困难，你会怎么鼓励他？",
+          "pinyin": "Rúguǒ péngyou de jìhuà yùdào kùnnan, nǐ huì zěnme gǔlì tā?",
+          "ja": "友達の計画が困難にぶつかったら、どうやって励ましますか？"
+        }
       ]
     },
     {
@@ -17405,6 +18952,23 @@
           "pinyin": "gǔlì",
           "ja": "励ます",
           "hskLevel": 4
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你小时候的梦想和现在的想法有什么不一样？",
+          "pinyin": "Nǐ xiǎoshíhou de mèngxiǎng hé xiànzài de xiǎngfǎ yǒu shénme bù yíyàng?",
+          "ja": "子どもの頃の夢と今の考えには、どんな違いがありますか？"
+        },
+        {
+          "zh": "如果开一家咖啡馆，你想把它开在哪里？",
+          "pinyin": "Rúguǒ kāi yì jiā kāfēiguǎn, nǐ xiǎng bǎ tā kāi zài nǎlǐ?",
+          "ja": "カフェを開くなら、どこに開きたいですか？"
+        },
+        {
+          "zh": "实现梦想需要别人的支持时，你会请谁帮助你？",
+          "pinyin": "Shíxiàn mèngxiǎng xūyào biérén de zhīchí shí, nǐ huì qǐng shéi bāngzhù nǐ?",
+          "ja": "夢の実現に他の人の支えが必要なとき、誰に助けをお願いしますか？"
         }
       ]
     },
@@ -17595,6 +19159,23 @@
           "ja": "続ける、堅持する",
           "hskLevel": 3
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你每个月存钱时，最难节约的是什么？",
+          "pinyin": "Nǐ měi gè yuè cún qián shí, zuì nán jiéyuē de shì shénme?",
+          "ja": "毎月貯金するとき、一番節約しにくいのは何ですか？"
+        },
+        {
+          "zh": "购物冲动的时候，你怎么决定真的需要不需要？",
+          "pinyin": "Gòuwù chōngdòng de shíhou, nǐ zěnme juédìng zhēn de xūyào bù xūyào?",
+          "ja": "買い物で衝動的になったとき、本当に必要かどうかをどう判断しますか？"
+        },
+        {
+          "zh": "如果少点外卖，你想自己做什么健康菜？",
+          "pinyin": "Rúguǒ shǎo diǎn wàimài, nǐ xiǎng zìjǐ zuò shénme jiànkāng cài?",
+          "ja": "出前を減らすなら、自分でどんな健康的な料理を作りたいですか？"
+        }
       ]
     },
     {
@@ -17783,6 +19364,23 @@
           "pinyin": "rēngdiào",
           "ja": "捨てる",
           "hskLevel": null
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你出门买菜时，怎么减少塑料袋的使用？",
+          "pinyin": "Nǐ chūmén mǎi cài shí, zěnme jiǎnshǎo sùliàodài de shǐyòng?",
+          "ja": "買い物に出かけるとき、ビニール袋の使用をどう減らしますか？"
+        },
+        {
+          "zh": "家里的垃圾分类，你觉得哪一种最麻烦？",
+          "pinyin": "Jiālǐ de lājī fēnlèi, nǐ juéde nǎ yì zhǒng zuì máfan?",
+          "ja": "家庭ごみの分別では、どれが一番面倒だと思いますか？"
+        },
+        {
+          "zh": "如果捐旧衣服，你想捐给什么样的人？",
+          "pinyin": "Rúguǒ juān jiù yīfu, nǐ xiǎng juān gěi shénmeyàng de rén?",
+          "ja": "古い服を寄付するなら、どんな人に寄付したいですか？"
         }
       ]
     },
@@ -17973,6 +19571,23 @@
           "ja": "付き添う、一緒にいる",
           "hskLevel": 4
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "如果做志愿者，你想参加什么活动？",
+          "pinyin": "Rúguǒ zuò zhìyuànzhě, nǐ xiǎng cānjiā shénme huódòng?",
+          "ja": "ボランティアをするなら、どんな活動に参加したいですか？"
+        },
+        {
+          "zh": "教老人用手机时，你怎么耐心地陪他们练习？",
+          "pinyin": "Jiāo lǎorén yòng shǒujī shí, nǐ zěnme nàixīn de péi tāmen liànxí?",
+          "ja": "年配の方にスマホの使い方を教えるとき、どうやって根気よく一緒に練習しますか？"
+        },
+        {
+          "zh": "你觉得志愿者活动对社区有什么影响？",
+          "pinyin": "Nǐ juéde zhìyuànzhě huódòng duì shèqū yǒu shénme yǐngxiǎng?",
+          "ja": "ボランティア活動は地域社会にどんな影響があると思いますか？"
+        }
       ]
     },
     {
@@ -18161,6 +19776,23 @@
           "pinyin": "xìxīn",
           "ja": "細やかだ、注意深い",
           "hskLevel": 4
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你平时怎么陪伴家里的老人？",
+          "pinyin": "Nǐ píngshí zěnme péibàn jiālǐ de lǎorén?",
+          "ja": "普段、家族の年配の方とどうやって一緒に過ごしますか？"
+        },
+        {
+          "zh": "老人定期检查身体时，你最担心什么？",
+          "pinyin": "Lǎorén dìngqī jiǎnchá shēntǐ shí, nǐ zuì dānxīn shénme?",
+          "ja": "年配の方が定期的に健康診断を受けるとき、何が一番心配ですか？"
+        },
+        {
+          "zh": "如果家里装扶手，你觉得装在哪里最方便？",
+          "pinyin": "Rúguǒ jiālǐ zhuāng fúshǒu, nǐ juéde zhuāng zài nǎlǐ zuì fāngbiàn?",
+          "ja": "家に手すりを取り付けるなら、どこに付けると一番便利だと思いますか？"
         }
       ]
     },
@@ -18351,6 +19983,23 @@
           "ja": "成長する",
           "hskLevel": 5
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "你觉得培养孩子的好习惯，为什么比成绩重要？",
+          "pinyin": "Nǐ juéde péiyǎng háizi de hǎo xíguàn, wèishénme bǐ chéngjì zhòngyào?",
+          "ja": "子どもの良い習慣を育てることは、なぜ成績より大切だと思いますか？"
+        },
+        {
+          "zh": "孩子犯错时，父母怎么批评才好？",
+          "pinyin": "Háizi fàncuò shí, fùmǔ zěnme pīpíng cái hǎo?",
+          "ja": "子どもが間違えたとき、親はどう叱るのがよいですか？"
+        },
+        {
+          "zh": "如果陪孩子读书，你想每天读多久？",
+          "pinyin": "Rúguǒ péi háizi dúshū, nǐ xiǎng měi tiān dú duō jiǔ?",
+          "ja": "子どもと一緒に本を読むなら、毎日どれくらい読みたいですか？"
+        }
       ]
     },
     {
@@ -18539,6 +20188,23 @@
           "pinyin": "zhījiān",
           "ja": "〜の間、〜同士",
           "hskLevel": 4
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "好久没见朋友时，你想怎么聚会？",
+          "pinyin": "Hǎojiǔ méi jiàn péngyou shí, nǐ xiǎng zěnme jùhuì?",
+          "ja": "久しぶりに友達に会うとき、どんな集まりにしたいですか？"
+        },
+        {
+          "zh": "在家吃火锅聚会，你负责准备什么食材？",
+          "pinyin": "Zài jiā chī huǒguō jùhuì, nǐ fùzé zhǔnbèi shénme shícái?",
+          "ja": "家で火鍋パーティーをするなら、どんな食材を準備する担当になりたいですか？"
+        },
+        {
+          "zh": "你和朋友见面时，最想聊什么近况？",
+          "pinyin": "Nǐ hé péngyou jiànmiàn shí, zuì xiǎng liáo shénme jìnkuàng?",
+          "ja": "友達と会うとき、どんな近況を一番話したいですか？"
         }
       ]
     },
@@ -18729,6 +20395,23 @@
           "ja": "道中無事で、気をつけて行ってください",
           "hskLevel": null
         }
+      ],
+      "freeTalk": [
+        {
+          "zh": "如果朋友搬到另一个城市，你最舍不得什么？",
+          "pinyin": "Rúguǒ péngyou bān dào lìng yí gè chéngshì, nǐ zuì shěbude shénme?",
+          "ja": "友達が別の町へ引っ越すなら、何が一番名残惜しいですか？"
+        },
+        {
+          "zh": "告别的时候，你想送什么礼物给朋友？",
+          "pinyin": "Gàobié de shíhou, nǐ xiǎng sòng shénme lǐwù gěi péngyou?",
+          "ja": "お別れのとき、友達にどんなプレゼントを贈りたいですか？"
+        },
+        {
+          "zh": "距离很远的时候，你怎么保持友谊？",
+          "pinyin": "Jùlí hěn yuǎn de shíhou, nǐ zěnme bǎochí yǒuyì?",
+          "ja": "距離が遠いとき、どうやって友情を保ちますか？"
+        }
       ]
     },
     {
@@ -18917,6 +20600,23 @@
           "pinyin": "mùbiāo",
           "ja": "目標",
           "hskLevel": 4
+        }
+      ],
+      "freeTalk": [
+        {
+          "zh": "五年后，你想过什么样的稳定生活？",
+          "pinyin": "Wǔ nián hòu, nǐ xiǎng guò shénmeyàng de wěndìng shēnghuó?",
+          "ja": "5年後、どんな安定した生活を送りたいですか？"
+        },
+        {
+          "zh": "如果工作有挑战性，你愿意尝试提高什么能力？",
+          "pinyin": "Rúguǒ gōngzuò yǒu tiǎozhànxìng, nǐ yuànyì chángshì tígāo shénme nénglì?",
+          "ja": "仕事に挑戦しがいがあるなら、どんな能力を高めることに挑戦したいですか？"
+        },
+        {
+          "zh": "未来不确定的时候，你怎么灵活调整目标？",
+          "pinyin": "Wèilái bù quèdìng de shíhou, nǐ zěnme línghuó tiáozhěng mùbiāo?",
+          "ja": "未来が不確かなとき、目標をどう柔軟に調整しますか？"
         }
       ]
     }

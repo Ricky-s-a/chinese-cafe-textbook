@@ -5,7 +5,7 @@ const STORAGE_KEYS = {
   category: "chinese-cafe-textbook:category",
 };
 
-const DATA_VERSION = "c2f589042c06";
+const DATA_VERSION = "7ff302c2f68d";
 
 // Traditional conversion exceptions. OpenCC sometimes picks the wrong
 // Traditional form for a Simplified character whose correct form depends on
@@ -135,6 +135,7 @@ const SEARCH_FIELD_TYPES = [
   { type: "vocabulary", label: "単語", rank: 1 },
   { type: "category", label: "カテゴリー", rank: 2 },
   { type: "dialogue", label: "会話", rank: 3 },
+  { type: "freeTalk", label: "フリートーク", rank: 3 },
   { type: "pinyin", label: "ピンイン", rank: 3 },
   { type: "japanese", label: "日本語", rank: 3 },
 ];
@@ -162,10 +163,13 @@ function buildSearchIndex() {
       lesson.vocabulary.forEach((item) => addChineseField("vocabulary", item.zh));
       addTextField("category", lesson.category || "");
       lesson.dialogue.forEach((item) => addChineseField("dialogue", item.zh));
+      (lesson.freeTalk || []).forEach((item) => addChineseField("freeTalk", item.zh));
       lesson.vocabulary.forEach((item) => addPinyinField(item.pinyin));
       lesson.dialogue.forEach((item) => addPinyinField(item.pinyin));
+      (lesson.freeTalk || []).forEach((item) => addPinyinField(item.pinyin));
       lesson.vocabulary.forEach((item) => addTextField("japanese", item.ja));
       lesson.dialogue.forEach((item) => addTextField("japanese", item.ja));
+      (lesson.freeTalk || []).forEach((item) => addTextField("japanese", item.ja));
 
       return [lesson.id, fields];
     }),
@@ -637,6 +641,53 @@ function vocabularyHtml(lesson) {
   return `<div class="vocabulary-grid">${cards}</div>${detail}`;
 }
 
+// Free-talk questions follow the same difficulty rules as dialogue:
+// beginner shows zh+pinyin+ja, intermediate hides Japanese until tap,
+// advanced shows Chinese only until tap. The whole card is the tap target,
+// reusing the utterance reveal handler via data-utterance-key.
+function freeTalkHtml(lesson) {
+  const questions = lesson.freeTalk || [];
+  if (!questions.length) return "";
+  const cards = questions
+    .map((item, index) => {
+      const key = `${lesson.id}:free:${index}`;
+      const revealed = state.revealed.has(key);
+      const showPinyin = state.difficulty !== "advanced" || revealed;
+      const showJapanese = state.difficulty === "beginner" || revealed;
+      const toggleable = state.difficulty !== "beginner";
+      const hint =
+        toggleable && !revealed
+          ? `<span class="reveal-hint">タップで${state.difficulty === "advanced" ? "ピンインと日本語訳" : "日本語訳"}を表示</span>`
+          : "";
+      return `
+        <button
+          type="button"
+          class="utterance free-talk-question ${toggleable ? "is-toggleable" : ""}"
+          data-utterance-key="${escapeHtml(key)}"
+          aria-expanded="${toggleable ? String(revealed) : "true"}"
+          ${toggleable ? "" : "disabled"}
+        >
+          <span class="speaker-row">
+            <span class="speaker free-talk-mark" aria-hidden="true">Q${index + 1}</span>
+            <span>
+              <span class="zh" lang="zh">${escapeHtml(convertChinese(item.zh))}</span>
+              ${showPinyin ? `<span class="pinyin">${escapeHtml(item.pinyin)}</span>` : ""}
+              ${showJapanese ? `<span class="ja">${escapeHtml(item.ja)}</span>` : ""}
+              ${hint}
+            </span>
+          </span>
+        </button>
+      `;
+    })
+    .join("");
+  return `
+    <h2 class="section-title">フリートーク</h2>
+    <section class="dialogue free-talk" aria-label="フリートーク">
+      ${cards}
+    </section>
+  `;
+}
+
 function renderLesson(id) {
   const lesson = lessonById(id);
   if (!lesson) {
@@ -671,6 +722,8 @@ function renderLesson(id) {
 
       <h2 class="section-title">単語</h2>
       ${vocabularyHtml(lesson)}
+
+      ${freeTalkHtml(lesson)}
     </article>
 
     <nav class="detail-nav" aria-label="レッスン移動">
