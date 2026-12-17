@@ -16,6 +16,7 @@ const state = {
   converterFailed: false,
   revealed: new Set(),
   selectedVocab: null,
+  searchIndex: new Map(),
 };
 
 const app = document.querySelector("#app");
@@ -30,8 +31,7 @@ function escapeHtml(value) {
     .replaceAll("'", "&#039;");
 }
 
-function convertChinese(text) {
-  if (state.scriptMode !== "traditional") return text;
+function toTraditional(text) {
   if (!state.converter) return text;
   try {
     return state.converter(text);
@@ -40,6 +40,62 @@ function convertChinese(text) {
     updateNotice();
     return text;
   }
+}
+
+function convertChinese(text) {
+  if (state.scriptMode !== "traditional") return text;
+  return toTraditional(text);
+}
+
+function normalizeSearchText(text) {
+  return String(text).normalize("NFKC").toLowerCase().trim();
+}
+
+function normalizePinyin(text) {
+  return String(text)
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replaceAll("v", "u")
+    .replace(/[^a-z0-9]/g, "");
+}
+
+function buildSearchIndex() {
+  state.searchIndex = new Map(
+    state.lessons.map((lesson) => {
+      const chineseFields = [
+        lesson.title,
+        ...lesson.vocabulary.map((item) => item.zh),
+        ...lesson.dialogue.map((item) => item.zh),
+      ];
+      const traditionalFields = toTraditional(chineseFields.join("\n")).split("\n");
+      const textFields = [
+        lesson.id,
+        lesson.category || "",
+        ...chineseFields,
+        ...traditionalFields,
+        ...lesson.vocabulary.map((item) => item.ja),
+        ...lesson.dialogue.map((item) => item.ja),
+      ].map(normalizeSearchText);
+      const pinyinFields = [
+        ...lesson.vocabulary.map((item) => item.pinyin),
+        ...lesson.dialogue.map((item) => item.pinyin),
+      ].map(normalizePinyin);
+      return [lesson.id, { textFields, pinyinFields }];
+    }),
+  );
+}
+
+function lessonMatchesSearch(lesson, query) {
+  if (!query) return true;
+  const index = state.searchIndex.get(lesson.id);
+  if (!index) return false;
+  const textQuery = normalizeSearchText(query);
+  if (textQuery && index.textFields.some((field) => field.includes(textQuery))) return true;
+  const pinyinQuery = normalizePinyin(query);
+  return Boolean(
+    pinyinQuery && index.pinyinFields.some((field) => field.includes(pinyinQuery)),
+  );
 }
 
 function updateNotice() {
@@ -68,8 +124,17 @@ async function loadConverter() {
     state.converter = null;
     state.converterFailed = true;
   }
+  buildSearchIndex();
   syncControls();
+  const activeSearch = document.querySelector("#searchInput");
+  const restoreSearchFocus = document.activeElement === activeSearch;
+  const cursor = restoreSearchFocus ? activeSearch.selectionStart : null;
   render();
+  if (restoreSearchFocus) {
+    const nextInput = document.querySelector("#searchInput");
+    nextInput?.focus();
+    if (cursor !== null) nextInput?.setSelectionRange(cursor, cursor);
+  }
 }
 
 function currentRoute() {
@@ -133,22 +198,12 @@ function difficultyNote() {
 }
 
 function renderList() {
-  const query = state.search.trim().toLowerCase();
+  const query = state.search.trim();
   const lastLessonId = localStorage.getItem(STORAGE_KEYS.lastLesson);
   const lastLesson = lastLessonId ? lessonById(lastLessonId) : null;
   const filtered = state.lessons.filter((lesson) => {
     if (state.category !== "all" && lesson.category !== state.category) return false;
-    if (!query) return true;
-    const haystack = [
-      lesson.id,
-      lesson.title,
-      lesson.category || "",
-      convertChinese(lesson.title),
-      ...lesson.vocabulary.map((item) => item.zh),
-    ]
-      .join(" ")
-      .toLowerCase();
-    return haystack.includes(query);
+    return lessonMatchesSearch(lesson, query);
   });
 
   app.innerHTML = `
@@ -178,7 +233,7 @@ function renderList() {
         ${categoryFilterHtml()}
         <label class="search">
           <span class="sr-only">レッスンを検索</span>
-          <input id="searchInput" type="search" placeholder="番号・タイトルで検索" value="${escapeHtml(state.search)}">
+          <input id="searchInput" type="search" placeholder="番号・タイトル・単語・ピンイン・日本語で検索" value="${escapeHtml(state.search)}">
         </label>
       </div>
     </div>
@@ -499,11 +554,12 @@ async function init() {
   syncControls();
   loadConverter();
   try {
-    const response = await fetch("data/lessons.json?v=20261217-0903", { cache: "no-cache" });
+    const response = await fetch("data/lessons.json?v=20261217-0909", { cache: "no-cache" });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
     state.lessons = data.lessons || [];
     state.categories = data.categories || [];
+    buildSearchIndex();
     if (
       state.category !== "all" &&
       !state.lessons.some((lesson) => lesson.category === state.category)
