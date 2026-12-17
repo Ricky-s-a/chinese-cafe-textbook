@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import argparse
 import hashlib
 import json
 from collections import Counter
@@ -253,27 +254,27 @@ def replace_once(pattern: re.Pattern[str], replacement: str, text: str, label: s
     return updated
 
 
-def update_asset_versions() -> dict[str, str]:
-    """Update CSS/JS/data cache versions from content hashes.
+def render_asset_versions(
+    data_bytes: bytes, app_text: str, index_text: str
+) -> tuple[dict[str, str], str, str]:
+    """Return (versions, expected app.js, expected index.html).
 
-    Run this script after editing lessons, app.js, or styles.css. It is the
-    single place that writes ?v= values, so the three asset versions cannot
-    drift through manual edits. The app.js hash is calculated with the
-    DATA_VERSION value normalized, which makes repeated runs idempotent.
+    Cache versions come from content hashes. This is the single place that
+    computes ?v= values, so the three asset versions cannot drift through
+    manual edits. The app.js hash is calculated with the DATA_VERSION value
+    normalized, which makes repeated runs idempotent.
     """
-    data_version = content_version(OUTPUT.read_bytes())
+    data_version = content_version(data_bytes)
 
-    app_text = APP_JS.read_text(encoding="utf-8")
-    app_text = replace_once(
+    expected_app = replace_once(
         DATA_VERSION_RE,
         f'const DATA_VERSION = "{data_version}";',
         app_text,
         "data/lessons.json",
     )
-    APP_JS.write_text(app_text, encoding="utf-8")
 
     normalized_app = DATA_VERSION_RE.sub(
-        'const DATA_VERSION = "<generated>";', app_text, count=1
+        'const DATA_VERSION = "<generated>";', expected_app, count=1
     )
     versions = {
         "styles.css": content_version(STYLES.read_bytes()),
@@ -281,19 +282,18 @@ def update_asset_versions() -> dict[str, str]:
         "data/lessons.json": data_version,
     }
 
-    index_text = INDEX.read_text(encoding="utf-8")
+    expected_index = index_text
     for asset in ("styles.css", "app.js"):
-        index_text = replace_once(
+        expected_index = replace_once(
             INDEX_ASSET_RE[asset],
             rf"\g<1>{versions[asset]}\g<2>",
-            index_text,
+            expected_index,
             asset,
         )
-    INDEX.write_text(index_text, encoding="utf-8")
-    return versions
+    return versions, expected_app, expected_index
 
 
-def main() -> int:
+def main(check: bool = False) -> int:
     lesson_paths = sorted(LESSONS_DIR.glob("*.md"))
     if not lesson_paths:
         raise ValidationError("no lesson files found")
@@ -334,8 +334,7 @@ def main() -> int:
     if readme_links != expected_links:
         raise ValidationError("README lesson links do not match lesson files in order")
 
-    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
-    OUTPUT.write_text(
+    expected_output = (
         json.dumps(
             {
                 "categories": [
@@ -347,11 +346,39 @@ def main() -> int:
             ensure_ascii=False,
             indent=2,
         )
-        + "\n",
-        encoding="utf-8",
+        + "\n"
     )
-    versions = update_asset_versions()
-    print(f"Wrote {OUTPUT.relative_to(ROOT)}: {len(lessons)} lessons")
+    versions, expected_app, expected_index = render_asset_versions(
+        expected_output.encode("utf-8"),
+        APP_JS.read_text(encoding="utf-8"),
+        INDEX.read_text(encoding="utf-8"),
+    )
+    expected_files = {
+        OUTPUT: expected_output,
+        APP_JS: expected_app,
+        INDEX: expected_index,
+    }
+    if check:
+        stale = [
+            str(path.relative_to(ROOT))
+            for path, expected in expected_files.items()
+            if not path.exists() or path.read_text(encoding="utf-8") != expected
+        ]
+        if stale:
+            print(
+                "Generated files are out of date: "
+                + ", ".join(stale)
+                + ". Run: python3 scripts/build_lessons_json.py",
+                file=sys.stderr,
+            )
+            return 1
+        print(f"Check OK: generated files are up to date ({len(lessons)} lessons)")
+    else:
+        OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+        for path, expected in expected_files.items():
+            if not path.exists() or path.read_text(encoding="utf-8") != expected:
+                path.write_text(expected, encoding="utf-8")
+        print(f"Wrote {OUTPUT.relative_to(ROOT)}: {len(lessons)} lessons")
     print(
         "Asset versions: "
         + ", ".join(f"{asset}={version}" for asset, version in versions.items())
@@ -369,8 +396,17 @@ def main() -> int:
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(
+        description="Build data/lessons.json and update asset cache versions."
+    )
+    parser.add_argument(
+        "--check",
+        action="store_true",
+        help="only verify generated files and asset versions are up to date; write nothing",
+    )
+    args = parser.parse_args()
     try:
-        raise SystemExit(main())
+        raise SystemExit(main(check=args.check))
     except ValidationError as error:
         print(f"Validation failed: {error}", file=sys.stderr)
         raise SystemExit(1)

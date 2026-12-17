@@ -342,6 +342,7 @@ function filteredLessons() {
 function resumeCardHtml() {
   const lastLessonId = storageGet(STORAGE_KEYS.lastLesson);
   const lastLesson = lastLessonId ? lessonById(lastLessonId) : null;
+  const firstLesson = state.lessons[0] || null;
   return `
         <p class="eyebrow">Continue</p>
         ${
@@ -349,9 +350,11 @@ function resumeCardHtml() {
             ? `<h2>${escapeHtml(lastLesson.id)} ${escapeHtml(convertChinese(lastLesson.title))}</h2>
                <p>前回読んだレッスンから続けられます。</p>
                <a href="#/lesson/${escapeHtml(lastLesson.id)}">続きを読む</a>`
-            : `<h2>まずは001から</h2>
-               <p>减肥の会話から始めましょう。</p>
-               <a href="#/lesson/001">001を開く</a>`
+            : firstLesson
+              ? `<h2>まずは${escapeHtml(firstLesson.id)}から</h2>
+               <p>${escapeHtml(convertChinese(firstLesson.title))}の会話から始めましょう。</p>
+               <a href="#/lesson/${escapeHtml(firstLesson.id)}">${escapeHtml(firstLesson.id)}を開く</a>`
+              : `<h2>レッスンを読み込んでいます</h2>`
         }
   `;
 }
