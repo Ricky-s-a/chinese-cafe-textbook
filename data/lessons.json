@@ -1744,7 +1744,7 @@
         {
           "speaker": "B",
           "zh": "我们先在网上买票吧。",
-          "pinyin": "Wǒmen xiān zài wǎngshàng mǎi piào ba.",
+          "pinyin": "Wǒmen xiān zài wǎngshang mǎi piào ba.",
           "ja": "まずネットでチケットを買いましょう。"
         },
         {
@@ -1870,7 +1870,7 @@
         },
         {
           "zh": "位置",
-          "pinyin": "wèizhì",
+          "pinyin": "wèizhi",
           "ja": "位置・席",
           "hskLevel": 5
         },
@@ -3450,7 +3450,7 @@
         {
           "speaker": "A",
           "zh": "请把下载链接发给我。",
-          "pinyin": "Qǐng bǎ xiàzǎi liànjiē fā gěi wǒ.",
+          "pinyin": "Qǐng bǎ xiàzài liànjiē fā gěi wǒ.",
           "ja": "ダウンロードリンクを送ってください。"
         },
         {
@@ -4702,7 +4702,7 @@
         {
           "speaker": "B",
           "zh": "对，免得到时候拍到一半没空间了。",
-          "pinyin": "Duì, miǎndé dào shíhou pāi dào yíbàn méi kōngjiān le.",
+          "pinyin": "Duì, miǎnde dào shíhou pāi dào yíbàn méi kōngjiān le.",
           "ja": "そうだね。途中で容量がなくなったら困るから。"
         }
       ],
@@ -5049,7 +5049,7 @@
         {
           "speaker": "B",
           "zh": "好，我先列个购物清单，免得漏买。",
-          "pinyin": "Hǎo, wǒ xiān liè ge gòuwù qīngdān, miǎndé lòu mǎi.",
+          "pinyin": "Hǎo, wǒ xiān liè ge gòuwù qīngdān, miǎnde lòu mǎi.",
           "ja": "いいよ。買い忘れがないように、まず買い物リストを作るね。"
         },
         {
@@ -5677,7 +5677,7 @@
         {
           "speaker": "B",
           "zh": "差不多，早上不喝一杯就没精神。",
-          "pinyin": "Chàbuduō, zǎoshang bù hē yì bēi jiù méi jīngshén.",
+          "pinyin": "Chàbuduō, zǎoshang bù hē yì bēi jiù méi jīngshen.",
           "ja": "ほぼね。朝一杯飲まないと元気が出ないんだ。"
         },
         {
@@ -5858,7 +5858,7 @@
       "freeTalk": [
         {
           "zh": "你早上喝咖啡以后，精神会有什么变化？",
-          "pinyin": "Nǐ zǎoshang hē kāfēi yǐhòu, jīngshén huì yǒu shénme biànhuà?",
+          "pinyin": "Nǐ zǎoshang hē kāfēi yǐhòu, jīngshen huì yǒu shénme biànhuà?",
           "ja": "朝コーヒーを飲んだ後、気分や元気さはどう変わりますか？"
         },
         {
@@ -6156,7 +6156,7 @@
         {
           "speaker": "B",
           "zh": "是啊，不吃的话上午容易没精神。",
-          "pinyin": "Shì a, bù chī de huà shàngwǔ róngyì méi jīngshén.",
+          "pinyin": "Shì a, bù chī de huà shàngwǔ róngyì méi jīngshen.",
           "ja": "そうだね。食べないと午前中元気が出にくい。"
         },
         {
@@ -8099,7 +8099,7 @@
         },
         {
           "zh": "关系",
-          "pinyin": "guānxì",
+          "pinyin": "guānxi",
           "ja": "関係",
           "hskLevel": 3
         },
@@ -8135,7 +8135,7 @@
         },
         {
           "zh": "熟悉",
-          "pinyin": "shúxi",
+          "pinyin": "shúxī",
           "ja": "親しくなる、よく知っている",
           "hskLevel": 4
         },
@@ -8159,7 +8159,7 @@
         },
         {
           "zh": "你羡慕什么样的邻居关系？",
-          "pinyin": "Nǐ xiànmù shénme yàng de línjū guānxì?",
+          "pinyin": "Nǐ xiànmù shénme yàng de línjū guānxi?",
           "ja": "どんな近所付き合いがうらやましいですか？"
         }
       ]
@@ -9231,7 +9231,7 @@
         {
           "speaker": "B",
           "zh": "是的，您可以在网上查询进度。",
-          "pinyin": "Shì de, nín kěyǐ zài wǎngshàng cháxún jìndù.",
+          "pinyin": "Shì de, nín kěyǐ zài wǎngshang cháxún jìndù.",
           "ja": "はい。ネットで配達状況を確認できます。"
         },
         {
@@ -10512,7 +10512,7 @@
         {
           "speaker": "A",
           "zh": "难怪你最近看起来更精神了。",
-          "pinyin": "Nánguài nǐ zuìjìn kàn qǐlái gèng jīngshén le.",
+          "pinyin": "Nánguài nǐ zuìjìn kàn qǐlái gèng jīngshen le.",
           "ja": "どうりで最近元気そうに見えるはずです。"
         },
         {
@@ -10898,7 +10898,7 @@
         {
           "speaker": "B",
           "zh": "一个月，到期前可以在网上续借。",
-          "pinyin": "Yí ge yuè, dàoqī qián kěyǐ zài wǎngshàng xùjiè.",
+          "pinyin": "Yí ge yuè, dàoqī qián kěyǐ zài wǎngshang xùjiè.",
           "ja": "1か月です。期限前にネットで延長できます。"
         },
         {
@@ -11136,7 +11136,7 @@
         {
           "speaker": "A",
           "zh": "课程费用贵吗？",
-          "pinyin": "Kèchéng fèiyòng guì ma?",
+          "pinyin": "Kèchéng fèiyong guì ma?",
           "ja": "講座の費用は高いですか？"
         },
         {
@@ -12166,13 +12166,13 @@
         {
           "speaker": "A",
           "zh": "我已经装进行李箱了。",
-          "pinyin": "Wǒ yǐjīng zhuāng jìn xínglixīang le.",
+          "pinyin": "Wǒ yǐjīng zhuāng jìn xínglixiāng le.",
           "ja": "すでにスーツケースに入れました。"
         },
         {
           "speaker": "B",
           "zh": "出差的费用可以报销吗？",
-          "pinyin": "Chūchāi de fèiyòng kěyǐ bàoxiāo ma?",
+          "pinyin": "Chūchāi de fèiyong kěyǐ bàoxiāo ma?",
           "ja": "出張費用は経費精算できますか？"
         },
         {
@@ -12402,7 +12402,7 @@
         {
           "speaker": "B",
           "zh": "希望和市场水平差不多，可以商量。",
-          "pinyin": "Xīwàng hé shìchǎng shuǐpíng chàbuduō, kěyǐ shāngliáng.",
+          "pinyin": "Xīwàng hé shìchǎng shuǐpíng chàbuduō, kěyǐ shāngliang.",
           "ja": "市場水準と同程度を希望します。相談可能です。"
         },
         {
@@ -12707,7 +12707,7 @@
         },
         {
           "zh": "熟悉",
-          "pinyin": "shúxi",
+          "pinyin": "shúxī",
           "ja": "慣れている、詳しい",
           "hskLevel": 4
         },
@@ -13163,7 +13163,7 @@
         {
           "speaker": "A",
           "zh": "我昨天在网上买了一件外套，今天就收到了。",
-          "pinyin": "Wǒ zuótiān zài wǎngshàng mǎi le yí jiàn wàitào, jīntiān jiù shōudào le.",
+          "pinyin": "Wǒ zuótiān zài wǎngshang mǎi le yí jiàn wàitào, jīntiān jiù shōudào le.",
           "ja": "昨日ネットでコートを買ったら、今日もう届きました。"
         },
         {
@@ -13199,7 +13199,7 @@
         {
           "speaker": "A",
           "zh": "那太好了。我平时很少在网上买衣服。",
-          "pinyin": "Nà tài hǎo le. Wǒ píngshí hěn shǎo zài wǎngshàng mǎi yīfu.",
+          "pinyin": "Nà tài hǎo le. Wǒ píngshí hěn shǎo zài wǎngshang mǎi yīfu.",
           "ja": "それはよかったです。私は普段あまりネットで服を買いません。"
         },
         {
@@ -13349,7 +13349,7 @@
       "freeTalk": [
         {
           "zh": "你在网上买过最划算的东西是什么？",
-          "pinyin": "Nǐ zài wǎngshàng mǎiguò zuì huásuàn de dōngxi shì shénme?",
+          "pinyin": "Nǐ zài wǎngshang mǎiguò zuì huásuàn de dōngxi shì shénme?",
           "ja": "ネットで買った一番お得だった物は何ですか？"
         },
         {
@@ -13420,7 +13420,7 @@
         {
           "speaker": "A",
           "zh": "不过网上的信息不一定可靠，要注意分辨。",
-          "pinyin": "Búguò wǎngshàng de xìnxī bù yídìng kěkào, yào zhùyì fēnbiàn.",
+          "pinyin": "Búguò wǎngshang de xìnxī bù yídìng kěkào, yào zhùyì fēnbiàn.",
           "ja": "ただネットの情報は必ずしも信頼できるとは限らないので、見分ける必要があります。"
         },
         {
@@ -13432,7 +13432,7 @@
         {
           "speaker": "A",
           "zh": "你会在网上分享自己的生活照片吗？",
-          "pinyin": "Nǐ huì zài wǎngshàng fēnxiǎng zìjǐ de shēnghuó zhàopiàn ma?",
+          "pinyin": "Nǐ huì zài wǎngshang fēnxiǎng zìjǐ de shēnghuó zhàopiàn ma?",
           "ja": "ネットで自分の生活の写真を共有しますか。"
         },
         {
@@ -13567,7 +13567,7 @@
         },
         {
           "zh": "你在网上分享照片的时候，怎么保护自己的隐私？",
-          "pinyin": "Nǐ zài wǎngshàng fēnxiǎng zhàopiàn de shíhou, zěnme bǎohù zìjǐ de yǐnsī?",
+          "pinyin": "Nǐ zài wǎngshang fēnxiǎng zhàopiàn de shíhou, zěnme bǎohù zìjǐ de yǐnsī?",
           "ja": "ネットで写真を共有するとき、自分のプライバシーをどう守りますか？"
         }
       ]
@@ -13935,7 +13935,7 @@
         },
         {
           "zh": "熟悉",
-          "pinyin": "shúxi",
+          "pinyin": "shúxī",
           "ja": "慣れている、詳しい",
           "hskLevel": 4
         },
@@ -15508,7 +15508,7 @@
         {
           "speaker": "B",
           "zh": "花店和网上都有，记得选适合季节的。",
-          "pinyin": "Huādiàn hé wǎngshàng dōu yǒu, jìde xuǎn shìhé jìjié de.",
+          "pinyin": "Huādiàn hé wǎngshang dōu yǒu, jìde xuǎn shìhé jìjié de.",
           "ja": "花屋にもネットにもあります。季節に合ったものを選んでください。"
         },
         {
@@ -16504,7 +16504,7 @@
         {
           "speaker": "A",
           "zh": "到这个月底，门票可以在网上预订。",
-          "pinyin": "Dào zhège yuèdǐ, ménpiào kěyǐ zài wǎngshàng yùdìng.",
+          "pinyin": "Dào zhège yuèdǐ, ménpiào kěyǐ zài wǎngshang yùdìng.",
           "ja": "今月末までで、チケットはネットで予約できます。"
         },
         {
@@ -16728,7 +16728,7 @@
         {
           "speaker": "B",
           "zh": "免费开放，但要在网上预约。",
-          "pinyin": "Miǎnfèi kāifàng, dàn yào zài wǎngshàng yùyuē.",
+          "pinyin": "Miǎnfèi kāifàng, dàn yào zài wǎngshang yùyuē.",
           "ja": "無料で開放されていますが、ネットで予約しなければなりません。"
         },
         {
@@ -17390,7 +17390,7 @@
         {
           "speaker": "B",
           "zh": "那我们提前预约，免得排队。",
-          "pinyin": "Nà wǒmen tíqián yùyuē, miǎndé páiduì.",
+          "pinyin": "Nà wǒmen tíqián yùyuē, miǎnde páiduì.",
           "ja": "では並ばないように事前に予約しましょう。"
         },
         {
@@ -17898,7 +17898,7 @@
         },
         {
           "zh": "位置",
-          "pinyin": "wèizhì",
+          "pinyin": "wèizhi",
           "ja": "位置、場所",
           "hskLevel": 5
         },

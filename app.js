@@ -5,7 +5,7 @@ const STORAGE_KEYS = {
   category: "chinese-cafe-textbook:category",
 };
 
-const DATA_VERSION = "cc0dd130f1f1";
+const DATA_VERSION = "2b3e4206eed0";
 
 // Traditional conversion exceptions. OpenCC sometimes picks the wrong
 // Traditional form for a Simplified character whose correct form depends on
@@ -107,6 +107,10 @@ function toTraditional(text) {
     updateNotice();
     return text;
   }
+}
+
+function zhLang() {
+  return state.scriptMode === "traditional" ? "zh-Hant" : "zh-Hans";
 }
 
 function convertChinese(text) {
@@ -746,7 +750,7 @@ function utteranceHtml(lesson, item, index) {
         <span class="speaker-row">
           <span class="speaker" aria-hidden="true">${escapeHtml(item.speaker)}</span>
           <span>
-            <span class="zh" lang="zh">${escapeHtml(item.speaker)}：${escapeHtml(convertChinese(item.zh))}</span>
+            <span class="zh" lang="${zhLang()}">${escapeHtml(convertChinese(item.zh))}</span>
             ${showPinyin ? `<span class="pinyin">${escapeHtml(item.pinyin)}</span>` : ""}
             ${showJapanese ? `<span class="ja">${escapeHtml(item.ja)}</span>` : ""}
             ${hint}
@@ -802,7 +806,7 @@ function vocabDetailHtml(lesson) {
     <section class="vocab-detail" aria-label="単語の詳細">
       <div class="vocab-detail-head">
         <div>
-          <strong lang="zh">${escapeHtml(convertChinese(item.zh))}</strong>
+          <strong lang="${zhLang()}">${escapeHtml(convertChinese(item.zh))}</strong>
           <span class="pinyin">${escapeHtml(item.pinyin)}</span>
           <span class="ja">${escapeHtml(item.ja)}</span>
           <span class="hsk-badge">${escapeHtml(hskLevelLabel(item))}</span>
@@ -820,7 +824,7 @@ function vocabDetailHtml(lesson) {
               .map(
                 ({ lesson: exampleLesson, utterance }) => `
                   <article class="vocab-example">
-                    <p class="zh" lang="zh">${escapeHtml(utterance.speaker)}：${highlightedChinese(utterance.zh, item.zh)}</p>
+                    <p class="zh" lang="${zhLang()}">${escapeHtml(utterance.speaker)}：${highlightedChinese(utterance.zh, item.zh)}</p>
                     <p class="pinyin">${escapeHtml(utterance.pinyin)}</p>
                     <p class="ja">${escapeHtml(utterance.ja)}</p>
                     ${
@@ -855,7 +859,7 @@ function vocabularyHtml(lesson) {
             data-vocab-index="${index}"
             aria-expanded="${String(selected)}"
           >
-            <strong lang="zh">${escapeHtml(convertChinese(item.zh))}</strong>
+            <strong lang="${zhLang()}">${escapeHtml(convertChinese(item.zh))}</strong>
             <span class="pinyin">${escapeHtml(item.pinyin)}</span>
             <span class="ja">${escapeHtml(item.ja)}</span>
           </button>
@@ -908,7 +912,7 @@ function freeTalkHtml(lesson) {
           <span class="speaker-row">
             <span class="speaker free-talk-mark" aria-hidden="true">Q${index + 1}</span>
             <span>
-              <span class="zh" lang="zh">${escapeHtml(convertChinese(item.zh))}</span>
+              <span class="zh" lang="${zhLang()}">${escapeHtml(convertChinese(item.zh))}</span>
               ${showPinyin ? `<span class="pinyin">${escapeHtml(item.pinyin)}</span>` : ""}
               ${showJapanese ? `<span class="ja">${escapeHtml(item.ja)}</span>` : ""}
               ${hint}
@@ -949,7 +953,7 @@ function renderLesson(id) {
 
     <article class="detail-card">
       <p class="eyebrow">Lesson ${escapeHtml(lesson.id)}</p>
-      <h1 class="detail-title" lang="zh">${escapeHtml(convertChinese(lesson.title))}</h1>
+      <h1 class="detail-title" lang="${zhLang()}">${escapeHtml(convertChinese(lesson.title))}</h1>
       <p class="detail-category"><span class="category-badge">${escapeHtml(lesson.category || "未分類")}</span></p>
       <p class="mode-note">${escapeHtml(difficultyNote())}</p>
       <p id="audioStatus" class="audio-status" role="status" aria-live="polite" ${speechState.message ? "" : "hidden"}>${escapeHtml(speechState.message)}</p>
