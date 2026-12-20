@@ -73,6 +73,7 @@ const state = {
   revealed: new Set(),
   selectedVocab: null,
   searchIndex: new Map(),
+  audioManifest: null,
   isComposingSearch: false,
   pendingConverterListUpdate: false,
 };
@@ -113,18 +114,29 @@ function convertChinese(text) {
   return toTraditional(text);
 }
 
-// Audio playback uses the device speech synthesizer with a mainland
-// Mandarin (zh-CN) voice only: Taiwan, Hong Kong, and Cantonese voices are
-// never selected. The spoken text is always the original Simplified form,
-// even when Traditional characters are displayed, so pronunciation does not
-// depend on the display conversion. Pitch is left at 1 for both speakers;
-// differentiating A/B by pitch sounded unnatural.
+// Audio playback prefers pre-generated audio files (audio/, mapped by
+// data/audio-manifest.json) so every device hears the same mainland
+// Mandarin voices: A and vocabulary use a feminine voice, B a masculine
+// one. When a file is missing or fails to load, playback falls back to
+// the device speech synthesizer with a mainland Mandarin (zh-CN) voice
+// only: Taiwan, Hong Kong, and Cantonese voices are never selected. The
+// spoken text is always the original Simplified form, even when
+// Traditional characters are displayed.
 const speechState = {
   activeKey: null,
   queueKey: null,
   token: 0,
   message: "",
+  currentAudio: null,
+  preloadedAudio: null,
 };
+
+function audioFileFor(kind, lessonId, index) {
+  const entry = state.audioManifest?.[lessonId];
+  if (!entry) return null;
+  const files = kind === "dialogue" ? entry.dialogue : entry.vocabulary;
+  return files?.[index] || null;
+}
 
 function audioKey(kind, lessonId, index) {
   return `${lessonId}:${kind}:${index}`;
@@ -204,30 +216,41 @@ function stopSpeech() {
   speechState.token += 1;
   speechState.activeKey = null;
   speechState.queueKey = null;
+  if (speechState.currentAudio) {
+    speechState.currentAudio.pause();
+    speechState.currentAudio = null;
+  }
   if ("speechSynthesis" in window) window.speechSynthesis.cancel();
   updateAudioButtons();
 }
 
-// items: [{ key, text, rate }]. A queueKey marks play-all mode so its button
-// can toggle the whole queue; single items toggle by their own key.
+// items: [{ key, text, rate, file }]. A queueKey marks play-all mode so its
+// button can toggle the whole queue; single items toggle by their own key.
+// Items with a pre-generated file play that file; the rest (and any file
+// that fails to load) fall back to device speech synthesis.
 function speakItems(items, queueKey = null) {
-  if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
-    setAudioMessage("このブラウザでは音声読み上げを使えません。");
-    return;
-  }
-  const voices = window.speechSynthesis.getVoices();
-  const voice = mainlandVoice(voices);
-  if (voices.length && !voice) {
-    setAudioMessage(
-      "大陸の普通话（zh-CN）音声が見つかりません。端末の読み上げ設定で中国語（簡体字・中国）の音声を追加してください。",
-    );
-    return;
+  const needsSynthesis = items.some((item) => !item.file);
+  let voice = null;
+  if (needsSynthesis) {
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+      setAudioMessage("このブラウザでは音声読み上げを使えません。");
+      return;
+    }
+    const voices = window.speechSynthesis.getVoices();
+    voice = mainlandVoice(voices);
+    if (voices.length && !voice) {
+      setAudioMessage(
+        "大陸の普通话（zh-CN）音声が見つかりません。端末の読み上げ設定で中国語（簡体字・中国）の音声を追加してください。",
+      );
+      return;
+    }
   }
 
   const token = ++speechState.token;
   speechState.queueKey = queueKey;
   setAudioMessage("");
-  window.speechSynthesis.cancel();
+  if (speechState.currentAudio) speechState.currentAudio.pause();
+  if ("speechSynthesis" in window) window.speechSynthesis.cancel();
 
   let position = 0;
   const speakNext = () => {
@@ -235,6 +258,7 @@ function speakItems(items, queueKey = null) {
     if (position >= items.length) {
       speechState.activeKey = null;
       speechState.queueKey = null;
+      speechState.currentAudio = null;
       updateAudioButtons();
       return;
     }
@@ -246,23 +270,53 @@ function speakItems(items, queueKey = null) {
       .querySelector(`[data-audio-row-key="${CSS.escape(item.key)}"]`)
       ?.scrollIntoView({ block: "nearest", behavior: "smooth" });
 
-    const utterance = new SpeechSynthesisUtterance(item.text);
-    utterance.lang = "zh-CN";
-    if (voice) utterance.voice = voice;
-    utterance.rate = item.rate;
-    utterance.pitch = 1;
+    // Warm the next file while this one plays so play-all has no gaps.
+    const nextItem = items[position];
+    if (nextItem?.file) {
+      speechState.preloadedAudio = new Audio(`audio/${nextItem.file}`);
+      speechState.preloadedAudio.preload = "auto";
+    }
+
     let advanced = false;
     const advance = () => {
       if (advanced || token !== speechState.token) return;
       advanced = true;
       window.setTimeout(speakNext, position < items.length ? 280 : 0);
     };
-    utterance.onend = advance;
-    utterance.onerror = (event) => {
-      if (event.error === "interrupted" || event.error === "canceled") return;
-      advance();
+
+    const speakWithSynthesis = () => {
+      if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        advance();
+        return;
+      }
+      const utterance = new SpeechSynthesisUtterance(item.text);
+      utterance.lang = "zh-CN";
+      if (voice) utterance.voice = voice;
+      utterance.rate = item.rate;
+      utterance.pitch = 1;
+      utterance.onend = advance;
+      utterance.onerror = (event) => {
+        if (event.error === "interrupted" || event.error === "canceled") return;
+        advance();
+      };
+      window.speechSynthesis.speak(utterance);
     };
-    window.speechSynthesis.speak(utterance);
+
+    if (item.file) {
+      const audio = new Audio(`audio/${item.file}`);
+      speechState.currentAudio = audio;
+      audio.onended = advance;
+      audio.onerror = () => {
+        if (token !== speechState.token) return;
+        speakWithSynthesis();
+      };
+      audio.play().catch(() => {
+        if (token !== speechState.token) return;
+        speakWithSynthesis();
+      });
+    } else {
+      speakWithSynthesis();
+    }
   };
   speakNext();
 }
@@ -956,6 +1010,7 @@ function renderLesson(id) {
         key: audioKey("dialogue", lesson.id, itemIndex),
         text: item.zh,
         rate: 0.92,
+        file: audioFileFor("dialogue", lesson.id, itemIndex),
       })),
       `${lesson.id}:all`,
     );
@@ -972,6 +1027,7 @@ function renderLesson(id) {
           key: audioKey(kind, lesson.id, index),
           text: item.zh,
           rate: kind === "vocab" ? 0.85 : 0.92,
+          file: audioFileFor(kind, lesson.id, index),
         },
       ]);
     });
@@ -1054,6 +1110,15 @@ async function init() {
     const data = await response.json();
     state.lessons = data.lessons || [];
     state.categories = data.categories || [];
+    try {
+      const manifestResponse = await fetch(`data/audio-manifest.json?v=${DATA_VERSION}`, {
+        cache: "no-cache",
+      });
+      if (manifestResponse.ok) state.audioManifest = await manifestResponse.json();
+    } catch {
+      // No manifest: playback falls back to device speech synthesis.
+      state.audioManifest = null;
+    }
     const lessonCount = document.querySelector("#lessonCount");
     if (lessonCount) lessonCount.textContent = `${state.lessons.length} lessons`;
     buildSearchIndex();
