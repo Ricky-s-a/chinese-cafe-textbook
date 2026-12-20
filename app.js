@@ -844,6 +844,17 @@ function vocabDetailHtml(lesson) {
 
 function vocabularyHtml(lesson) {
   const detail = vocabDetailHtml(lesson);
+  // On the two-column phone layout, opening the full-width detail right
+  // after a left-column card would leave the right cell empty. Insert it
+  // after the row is filled instead.
+  const selectedIndex =
+    state.selectedVocab?.lessonId === lesson.id ? state.selectedVocab.index : -1;
+  const detailAfterIndex =
+    window.innerWidth <= 760 &&
+    selectedIndex % 2 === 0 &&
+    selectedIndex + 1 < lesson.vocabulary.length
+      ? selectedIndex + 1
+      : selectedIndex;
   const cards = lesson.vocabulary
     .map((item, index) => {
       const selected =
@@ -866,7 +877,7 @@ function vocabularyHtml(lesson) {
           </button>
           ${audioButtonHtml("vocab", lesson, index, "この単語を再生")}
         </div>
-        ${selected ? detail : ""}
+        ${index === detailAfterIndex ? detail : ""}
       `;
     })
     .join("");
