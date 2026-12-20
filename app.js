@@ -5,7 +5,7 @@ const STORAGE_KEYS = {
   category: "chinese-cafe-textbook:category",
 };
 
-const DATA_VERSION = "7ff302c2f68d";
+const DATA_VERSION = "cc0dd130f1f1";
 
 // Traditional conversion exceptions. OpenCC sometimes picks the wrong
 // Traditional form for a Simplified character whose correct form depends on
@@ -787,7 +787,8 @@ function highlightedChinese(text, word) {
 }
 
 function hskLevelLabel(item) {
-  return item.hskLevel ? `新HSK ${item.hskLevel}級` : "HSK語彙表外";
+  if (!item.hskLevel) return "HSK語彙表外";
+  return item.hskEstimated ? `新HSK ${item.hskLevel}級（推定）` : `新HSK ${item.hskLevel}級`;
 }
 
 function vocabDetailHtml(lesson) {

@@ -288,7 +288,9 @@ def apply_hsk_levels(lessons: list[dict]) -> Counter:
     ship without a classification.
     """
     try:
-        mapping = json.loads(HSK_LEVELS.read_text(encoding="utf-8"))["levels"]
+        hsk_data = json.loads(HSK_LEVELS.read_text(encoding="utf-8"))
+        mapping = hsk_data["levels"]
+        estimated = hsk_data.get("estimated", {})
     except (OSError, ValueError, KeyError, TypeError) as exc:
         raise ValidationError(f"could not read {HSK_LEVELS.name}: {exc}") from exc
     if not isinstance(mapping, dict):
@@ -309,9 +311,18 @@ def apply_hsk_levels(lessons: list[dict]) -> Counter:
                 raise ValidationError(
                     f"data/hsk_levels.json: invalid level {level!r} for {word!r}"
                 )
+            if level is None and word in estimated:
+                level = estimated[word]["level"]
+                if level not in HSK_LEVEL_VALUES or level is None:
+                    raise ValidationError(
+                        f"data/hsk_levels.json: invalid estimated level {level!r} for {word!r}"
+                    )
+                item["hskEstimated"] = True
+                counts[f"{level} (estimated)"] += 1
+            else:
+                counts[str(level)] += 1
             item["hskLevel"] = level
             used.add(word)
-            counts[str(level)] += 1
     stale = sorted(set(mapping) - used)
     if stale:
         raise ValidationError(
