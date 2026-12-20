@@ -843,6 +843,7 @@ function vocabDetailHtml(lesson) {
 }
 
 function vocabularyHtml(lesson) {
+  const detail = vocabDetailHtml(lesson);
   const cards = lesson.vocabulary
     .map((item, index) => {
       const selected =
@@ -865,22 +866,21 @@ function vocabularyHtml(lesson) {
           </button>
           ${audioButtonHtml("vocab", lesson, index, "この単語を再生")}
         </div>
+        ${selected ? detail : ""}
       `;
     })
     .join("");
-  const detail = vocabDetailHtml(lesson);
 
   if (state.difficulty === "advanced") {
     return `
       <details class="vocabulary-details" ${detail ? "open" : ""}>
         <summary>単語を表示する</summary>
         <div class="vocabulary-grid">${cards}</div>
-        ${detail}
       </details>
     `;
   }
 
-  return `<div class="vocabulary-grid">${cards}</div>${detail}`;
+  return `<div class="vocabulary-grid">${cards}</div>`;
 }
 
 // Free-talk questions follow the same difficulty rules as dialogue:

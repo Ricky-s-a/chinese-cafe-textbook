@@ -1158,3 +1158,8 @@ h3 {
   align-items: center;
   gap: 0.45rem;
 }
+
+
+.vocabulary-grid .vocab-detail {
+  grid-column: 1 / -1;
+}
