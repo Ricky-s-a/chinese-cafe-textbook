@@ -33,6 +33,14 @@ a {
   color: inherit;
 }
 
+:lang(zh-Hans) {
+  font-family: "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+}
+
+:lang(zh-Hant) {
+  font-family: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+}
+
 .site-header {
   position: sticky;
   top: 0;
@@ -768,7 +776,35 @@ h3 {
   }
 
   .vocabulary-grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    gap: 0.6rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .hero-card {
+    padding: 0.9rem 1rem;
+  }
+
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+
+  .hero p {
+    margin: 0.4rem 0 0;
+    font-size: 0.9rem;
+  }
+
+  .resume-card {
+    padding: 0.9rem 1rem;
+    gap: 0.45rem;
+  }
+
+  .resume-card h2 {
+    margin: 0;
+    font-size: 1.05rem;
   }
 }
 

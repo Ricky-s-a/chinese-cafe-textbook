@@ -143,6 +143,9 @@ LESSON_CATEGORIES = {
 }
 
 
+PINYIN_SANDHI_EXEMPT = {"要不要"}
+
+
 class ValidationError(Exception):
     pass
 
@@ -258,6 +261,25 @@ def parse_lesson(path: Path) -> dict:
     if missing_vocab:
         raise ValidationError(
             f"{path.name}: vocabulary not in own dialogue: {', '.join(missing_vocab)}"
+        )
+
+    # Vocabulary pinyin (with tones) must appear in the dialogue pinyin so
+    # the word list and the dialogue cannot drift apart. Tone-sandhi forms
+    # spoken in dialogue (要不要 -> yào bú yào) are exempt.
+    def normalize_pinyin(text: str) -> str:
+        return re.sub(r"[^a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]", "", text.lower())
+
+    dialogue_pinyin = normalize_pinyin(" ".join(item["pinyin"] for item in dialogue))
+    pinyin_mismatch = [
+        item["zh"]
+        for item in vocabulary
+        if item["zh"] not in PINYIN_SANDHI_EXEMPT
+        and normalize_pinyin(item["pinyin"]) not in dialogue_pinyin
+    ]
+    if pinyin_mismatch:
+        raise ValidationError(
+            f"{path.name}: vocabulary pinyin not found in dialogue pinyin: "
+            f"{chr(44).join(pinyin_mismatch)}"
         )
 
     category = LESSON_CATEGORIES.get(lesson_id)
