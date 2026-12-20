@@ -963,3 +963,162 @@ h3 {
   border-radius: 999px;
   font-size: 0.78rem;
 }
+
+/* Audio playback: per-utterance and per-vocabulary buttons, play-all, and
+   the currently spoken row highlight. The reveal/detail tap targets are
+   separate buttons so audio never toggles hidden text. */
+.section-head {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin: 0.7rem 0 0.35rem;
+}
+
+.section-head .section-title {
+  margin: 0;
+}
+
+.section-head .section-title::after {
+  display: none;
+}
+
+.section-head::after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  order: 2;
+  background: var(--line);
+}
+
+.play-all-button {
+  order: 3;
+  flex: 0 0 auto;
+  border: 1px solid rgba(49, 92, 77, 0.35);
+  border-radius: 999px;
+  background: var(--green-soft);
+  color: var(--green);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.84rem;
+  font-weight: 800;
+  padding: 0.28rem 0.7rem;
+}
+
+.play-all-button:hover,
+.play-all-button:focus-visible {
+  border-color: var(--green);
+  outline: none;
+}
+
+.play-all-button.is-playing {
+  background: var(--green);
+  color: #f4fbf7;
+}
+
+.audio-status {
+  color: var(--accent-dark);
+  font-size: 0.88rem;
+  margin: 0.25rem 0 0.45rem;
+}
+
+.dialogue-utterance {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.45rem;
+}
+
+.utterance-main {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: default;
+  font: inherit;
+  padding: 0;
+  text-align: left;
+}
+
+.utterance-main.is-toggleable {
+  cursor: pointer;
+}
+
+.utterance-main.is-toggleable:focus-visible {
+  outline: 2px solid rgba(154, 75, 47, 0.55);
+  outline-offset: 2px;
+}
+
+.utterance.is-playing {
+  border-color: var(--green);
+  background: linear-gradient(135deg, rgba(220, 235, 226, 0.9), rgba(255, 253, 248, 0.98));
+}
+
+.audio-button {
+  display: grid;
+  flex: 0 0 auto;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--surface-strong);
+  color: var(--accent-dark);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.72rem;
+  line-height: 1;
+  padding: 0;
+}
+
+.audio-button:hover,
+.audio-button:focus-visible {
+  border-color: var(--accent);
+  outline: none;
+}
+
+.audio-button.is-playing {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #fffaf2;
+}
+
+.vocab-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.4rem;
+  cursor: default;
+}
+
+.vocab-main {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  padding: 0;
+  text-align: left;
+}
+
+.vocab-main:focus-visible {
+  outline: 2px solid rgba(154, 75, 47, 0.55);
+  outline-offset: 2px;
+}
+
+.vocab-card.is-playing {
+  border-color: var(--green);
+  background: var(--green-soft);
+}
+
+.vocab-card .audio-button {
+  width: 1.8rem;
+  height: 1.8rem;
+}
+
+.vocab-detail-actions {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 0.45rem;
+}

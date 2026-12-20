@@ -113,6 +113,172 @@ function convertChinese(text) {
   return toTraditional(text);
 }
 
+// Audio playback uses the device speech synthesizer with a mainland
+// Mandarin (zh-CN) voice only: Taiwan, Hong Kong, and Cantonese voices are
+// never selected. The spoken text is always the original Simplified form,
+// even when Traditional characters are displayed, so pronunciation does not
+// depend on the display conversion. Pitch is left at 1 for both speakers;
+// differentiating A/B by pitch sounded unnatural.
+const speechState = {
+  activeKey: null,
+  queueKey: null,
+  token: 0,
+  message: "",
+};
+
+function audioKey(kind, lessonId, index) {
+  return `${lessonId}:${kind}:${index}`;
+}
+
+function audioButtonHtml(kind, lesson, index, label) {
+  const key = audioKey(kind, lesson.id, index);
+  const playing = speechState.activeKey === key;
+  return `
+    <button
+      type="button"
+      class="audio-button ${playing ? "is-playing" : ""}"
+      data-audio-kind="${escapeHtml(kind)}"
+      data-audio-index="${index}"
+      data-audio-key="${escapeHtml(key)}"
+      data-audio-label="${escapeHtml(label)}"
+      aria-label="${playing ? "停止" : escapeHtml(label)}"
+      aria-pressed="${String(playing)}"
+    ><span aria-hidden="true">${playing ? "■" : "▶"}</span></button>
+  `;
+}
+
+function mainlandVoice(voices) {
+  const eligible = voices.filter((voice) => {
+    const lang = voice.lang.toLowerCase().replaceAll("_", "-");
+    return (
+      lang === "zh-cn" ||
+      lang.startsWith("zh-cn-") ||
+      lang === "cmn-hans-cn" ||
+      lang.startsWith("cmn-hans-cn-") ||
+      lang === "zh-hans-cn"
+    );
+  });
+  if (!eligible.length) return null;
+  const preferredNames = ["xiaoxiao", "yunxi", "tingting", "ting-ting", "普通话", "简体"];
+  const score = (voice) => {
+    const name = voice.name.toLowerCase();
+    let value = voice.localService ? 1 : 0;
+    preferredNames.forEach((preferred, index) => {
+      if (name.includes(preferred)) value += preferredNames.length - index;
+    });
+    return value;
+  };
+  return [...eligible].sort((left, right) => score(right) - score(left))[0];
+}
+
+function setAudioMessage(message) {
+  speechState.message = message;
+  const status = document.querySelector("#audioStatus");
+  if (status) {
+    status.textContent = message;
+    status.hidden = !message;
+  }
+}
+
+function updateAudioButtons() {
+  document.querySelectorAll("[data-audio-key]").forEach((button) => {
+    const playing = button.dataset.audioKey === speechState.activeKey;
+    button.classList.toggle("is-playing", playing);
+    button.setAttribute("aria-pressed", String(playing));
+    button.setAttribute("aria-label", playing ? "停止" : button.dataset.audioLabel);
+    const icon = button.querySelector("span");
+    if (icon) icon.textContent = playing ? "■" : "▶";
+  });
+  document.querySelectorAll("[data-audio-row-key]").forEach((row) => {
+    row.classList.toggle("is-playing", row.dataset.audioRowKey === speechState.activeKey);
+  });
+  document.querySelectorAll("[data-audio-all]").forEach((button) => {
+    const playing = button.dataset.audioAll === speechState.queueKey;
+    button.classList.toggle("is-playing", playing);
+    button.setAttribute("aria-pressed", String(playing));
+    button.innerHTML = `<span aria-hidden="true">${playing ? "■" : "▶"}</span> ${playing ? "停止" : "通し再生"}`;
+  });
+}
+
+function stopSpeech() {
+  speechState.token += 1;
+  speechState.activeKey = null;
+  speechState.queueKey = null;
+  if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+  updateAudioButtons();
+}
+
+// items: [{ key, text, rate }]. A queueKey marks play-all mode so its button
+// can toggle the whole queue; single items toggle by their own key.
+function speakItems(items, queueKey = null) {
+  if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+    setAudioMessage("このブラウザでは音声読み上げを使えません。");
+    return;
+  }
+  const voices = window.speechSynthesis.getVoices();
+  const voice = mainlandVoice(voices);
+  if (voices.length && !voice) {
+    setAudioMessage(
+      "大陸の普通话（zh-CN）音声が見つかりません。端末の読み上げ設定で中国語（簡体字・中国）の音声を追加してください。",
+    );
+    return;
+  }
+
+  const token = ++speechState.token;
+  speechState.queueKey = queueKey;
+  setAudioMessage("");
+  window.speechSynthesis.cancel();
+
+  let position = 0;
+  const speakNext = () => {
+    if (token !== speechState.token) return;
+    if (position >= items.length) {
+      speechState.activeKey = null;
+      speechState.queueKey = null;
+      updateAudioButtons();
+      return;
+    }
+    const item = items[position];
+    position += 1;
+    speechState.activeKey = item.key;
+    updateAudioButtons();
+    document
+      .querySelector(`[data-audio-row-key="${CSS.escape(item.key)}"]`)
+      ?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+
+    const utterance = new SpeechSynthesisUtterance(item.text);
+    utterance.lang = "zh-CN";
+    if (voice) utterance.voice = voice;
+    utterance.rate = item.rate;
+    utterance.pitch = 1;
+    let advanced = false;
+    const advance = () => {
+      if (advanced || token !== speechState.token) return;
+      advanced = true;
+      window.setTimeout(speakNext, position < items.length ? 280 : 0);
+    };
+    utterance.onend = advance;
+    utterance.onerror = (event) => {
+      if (event.error === "interrupted" || event.error === "canceled") return;
+      advance();
+    };
+    window.speechSynthesis.speak(utterance);
+  };
+  speakNext();
+}
+
+function toggleSpeech(items, queueKey = null) {
+  const singleKey = items.length === 1 ? items[0].key : null;
+  if (
+    (queueKey && speechState.queueKey === queueKey) ||
+    (singleKey && speechState.activeKey === singleKey)
+  ) {
+    stopSpeech();
+    return;
+  }
+  speakItems(items, queueKey);
+}
+
 function normalizeSearchText(text) {
   return String(text).normalize("NFKC").toLowerCase().trim();
 }
@@ -509,25 +675,32 @@ function utteranceHtml(lesson, item, index) {
       ? `<span class="reveal-hint">タップで${state.difficulty === "advanced" ? "ピンインと日本語訳" : "日本語訳"}を表示</span>`
       : "";
 
+  const rowKey = audioKey("dialogue", lesson.id, index);
   return `
-    <button
-      type="button"
-      class="utterance ${toggleable ? "is-toggleable" : ""}"
+    <div
+      class="utterance dialogue-utterance ${speechState.activeKey === rowKey ? "is-playing" : ""}"
       data-speaker="${escapeHtml(item.speaker)}"
-      data-utterance-key="${escapeHtml(key)}"
-      aria-expanded="${toggleable ? String(revealed) : "true"}"
-      ${toggleable ? "" : "disabled"}
+      data-audio-row-key="${escapeHtml(rowKey)}"
     >
-      <span class="speaker-row">
-        <span class="speaker" aria-hidden="true">${escapeHtml(item.speaker)}</span>
-        <span>
-          <span class="zh" lang="zh">${escapeHtml(item.speaker)}：${escapeHtml(convertChinese(item.zh))}</span>
-          ${showPinyin ? `<span class="pinyin">${escapeHtml(item.pinyin)}</span>` : ""}
-          ${showJapanese ? `<span class="ja">${escapeHtml(item.ja)}</span>` : ""}
-          ${hint}
+      <button
+        type="button"
+        class="utterance-main ${toggleable ? "is-toggleable" : ""}"
+        data-utterance-key="${escapeHtml(key)}"
+        aria-expanded="${toggleable ? String(revealed) : "true"}"
+        ${toggleable ? "" : "disabled"}
+      >
+        <span class="speaker-row">
+          <span class="speaker" aria-hidden="true">${escapeHtml(item.speaker)}</span>
+          <span>
+            <span class="zh" lang="zh">${escapeHtml(item.speaker)}：${escapeHtml(convertChinese(item.zh))}</span>
+            ${showPinyin ? `<span class="pinyin">${escapeHtml(item.pinyin)}</span>` : ""}
+            ${showJapanese ? `<span class="ja">${escapeHtml(item.ja)}</span>` : ""}
+            ${hint}
+          </span>
         </span>
-      </span>
-    </button>
+      </button>
+      ${audioButtonHtml("dialogue", lesson, index, "この発話を再生")}
+    </div>
   `;
 }
 
@@ -579,7 +752,10 @@ function vocabDetailHtml(lesson) {
           <span class="ja">${escapeHtml(item.ja)}</span>
           <span class="hsk-badge">${escapeHtml(hskLevelLabel(item))}</span>
         </div>
-        <button type="button" class="vocab-close" data-vocab-close aria-label="単語の詳細を閉じる">閉じる</button>
+        <span class="vocab-detail-actions">
+          ${audioButtonHtml("vocab", lesson, selected.index, "この単語を再生")}
+          <button type="button" class="vocab-close" data-vocab-close aria-label="単語の詳細を閉じる">閉じる</button>
+        </span>
       </div>
       <p class="vocab-detail-meta">${escapeHtml(lesson.id)} ${escapeHtml(convertChinese(lesson.title))}・${escapeHtml(lesson.category || "未分類")}</p>
       <h3>例文</h3>
@@ -612,17 +788,24 @@ function vocabularyHtml(lesson) {
     .map((item, index) => {
       const selected =
         state.selectedVocab?.lessonId === lesson.id && state.selectedVocab?.index === index;
+      const rowKey = audioKey("vocab", lesson.id, index);
       return `
-        <button
-          type="button"
-          class="vocab-card ${selected ? "is-selected" : ""}"
-          data-vocab-index="${index}"
-          aria-expanded="${String(selected)}"
+        <div
+          class="vocab-card ${selected ? "is-selected" : ""} ${speechState.activeKey === rowKey ? "is-playing" : ""}"
+          data-audio-row-key="${escapeHtml(rowKey)}"
         >
-          <strong lang="zh">${escapeHtml(convertChinese(item.zh))}</strong>
-          <span class="pinyin">${escapeHtml(item.pinyin)}</span>
-          <span class="ja">${escapeHtml(item.ja)}</span>
-        </button>
+          <button
+            type="button"
+            class="vocab-main"
+            data-vocab-index="${index}"
+            aria-expanded="${String(selected)}"
+          >
+            <strong lang="zh">${escapeHtml(convertChinese(item.zh))}</strong>
+            <span class="pinyin">${escapeHtml(item.pinyin)}</span>
+            <span class="ja">${escapeHtml(item.ja)}</span>
+          </button>
+          ${audioButtonHtml("vocab", lesson, index, "この単語を再生")}
+        </div>
       `;
     })
     .join("");
@@ -714,8 +897,17 @@ function renderLesson(id) {
       <h1 class="detail-title" lang="zh">${escapeHtml(convertChinese(lesson.title))}</h1>
       <p class="detail-category"><span class="category-badge">${escapeHtml(lesson.category || "未分類")}</span></p>
       <p class="mode-note">${escapeHtml(difficultyNote())}</p>
+      <p id="audioStatus" class="audio-status" role="status" aria-live="polite" ${speechState.message ? "" : "hidden"}>${escapeHtml(speechState.message)}</p>
 
-      <h2 class="section-title">会話文</h2>
+      <div class="section-head">
+        <h2 class="section-title">会話文</h2>
+        <button
+          type="button"
+          class="play-all-button ${speechState.queueKey === `${lesson.id}:all` ? "is-playing" : ""}"
+          data-audio-all="${escapeHtml(lesson.id)}:all"
+          aria-pressed="${String(speechState.queueKey === `${lesson.id}:all`)}"
+        ><span aria-hidden="true">${speechState.queueKey === `${lesson.id}:all` ? "■" : "▶"}</span> ${speechState.queueKey === `${lesson.id}:all` ? "停止" : "通し再生"}</button>
+      </div>
       <section class="dialogue" aria-label="会話文">
         ${lesson.dialogue.map((item, itemIndex) => utteranceHtml(lesson, item, itemIndex)).join("")}
       </section>
@@ -757,6 +949,35 @@ function renderLesson(id) {
     state.selectedVocab = null;
     renderLesson(id);
   });
+
+  document.querySelector("[data-audio-all]")?.addEventListener("click", () => {
+    toggleSpeech(
+      lesson.dialogue.map((item, itemIndex) => ({
+        key: audioKey("dialogue", lesson.id, itemIndex),
+        text: item.zh,
+        rate: 0.92,
+      })),
+      `${lesson.id}:all`,
+    );
+  });
+
+  document.querySelectorAll("[data-audio-kind]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const kind = button.dataset.audioKind;
+      const index = Number(button.dataset.audioIndex);
+      const item = kind === "dialogue" ? lesson.dialogue[index] : lesson.vocabulary[index];
+      if (!item) return;
+      toggleSpeech([
+        {
+          key: audioKey(kind, lesson.id, index),
+          text: item.zh,
+          rate: kind === "vocab" ? 0.85 : 0.92,
+        },
+      ]);
+    });
+  });
+
+  updateAudioButtons();
 
   document.querySelectorAll("[data-utterance-key]").forEach((button) => {
     button.addEventListener("click", () => {
@@ -807,6 +1028,7 @@ document.querySelectorAll("[data-difficulty]").forEach((button) => {
 });
 
 window.addEventListener("hashchange", () => {
+  stopSpeech();
   state.revealed.clear();
   state.selectedVocab = null;
   render();
@@ -815,6 +1037,14 @@ window.addEventListener("hashchange", () => {
 
 async function init() {
   syncControls();
+  if ("speechSynthesis" in window) {
+    // Voice lists load asynchronously in some browsers; warm it up so the
+    // mainland voice can be picked on the first tap.
+    window.speechSynthesis.getVoices();
+    window.speechSynthesis.addEventListener?.("voiceschanged", () => {
+      window.speechSynthesis.getVoices();
+    });
+  }
   if (state.scriptMode === "traditional") {
     void ensureConverterLoaded();
   }
